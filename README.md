@@ -25,7 +25,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## İçerik
 
-- **431 konu, 46 bölüm, 88 çizim ve animasyon**
+- **442 konu, 46 bölüm, 109 çizim ve animasyon**
 - Elektriğe ulaşım ve üretim (DC/AC motor, su, rüzgâr, güneş, pedal, akü, diyot ve parça bulma rehberi)
 - Afet ve savaş, sığınak yapımı, nükleer ve kimyasal tehdit, korunma
 - İlk yardım, hastalıklar, bitkisel çözümler, psikolojik dayanıklılık, aile sağlığı
@@ -52,9 +52,10 @@ Rehber hiçbir kişisel veri toplamaz. Hesap, reklam, analiz ya da takip aracı 
 
 ## Kaynaklar ve teşekkür
 
-İçerik, kamuya açık kaynaklardaki bilgiler esas alınarak sade Türkçeyle yeniden yazılmıştır. Tam liste uygulamadaki **Bu rehberin dayandığı kaynaklar** konusunda yer alır ve her güncellemede yenilenir (son güncelleme: 22 Kasım 2026).
+İçerik, kamuya açık kaynaklardaki bilgiler esas alınarak sade Türkçeyle yeniden yazılmıştır. Tam liste uygulamadaki **Bu rehberin dayandığı kaynaklar** konusunda yer alır ve her güncellemede yenilenir (son güncelleme: 29 Kasım 2026).
 
 - **Genel hayatta kalma:** ABD Kara Kuvvetleri ATP 3-50.21, FM 21-76 ve FM 21-76-1; FEMA "Are You Ready?" ve Ready.gov
+- **Doğada hayatta kalma ve bushcraft:** FM 21-76 (1957, 1992), ABD Hava Kuvvetleri Basic Survival Training ders notları (1950–51), FAA CAMI Basic Survival Skills for Aviation, SAS Survival Handbook (Wiseman), Northern Bushcraft (Kochanski), Essential Survival (Towell), 365 Essential Survival Skills (Stewart), U.S. Navy SEAL Survival Handbook, Australian Bushcraft ve The Ten Bushcraft Books (Graves), Bushcraft 101 (Canterbury), Jack Mountain Bushcraft (Smith), Scouting America Wilderness Survival (2026), You Alone in the Maine Woods (2020), Envirothon 2022, Portland Polisi Emergency Survival Handbook (2012)
 - **Afet, sığınak ve nükleer tehdit:** AFAD, Sığınak Yönetmeliği, Nuclear War Survival Skills (Kearny, 1979), FDA ve CDC potasyum iyodür rehberleri
 - **İlk yardım ve sağlık:** Avrupa Resüsitasyon Konseyi (ERC) İlk Yardım Kılavuzları 2021 ve 2025, ILCOR değerlendirmeleri, Amerikan Kalp Derneği ve Amerikan Kızılhaçı İlk Yardım Kılavuzu (2024), Birleşik Krallık Resüsitasyon Konseyi anafilaksi kılavuzu, NHS ve Asthma + Lung UK, Dünya Sağlık Örgütü, Ulusal Zehir Danışma Merkezi (114)
 - **Su:** ABD Çevre Koruma Ajansı (EPA), Hacettepe Üniversitesi Halk Sağlığı Anabilim Dalı afet bilgi notu
@@ -94,7 +95,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## What's inside
 
-- **431 articles in 46 sections, 88 illustrations and animations**
+- **442 articles in 46 sections, 109 illustrations and animations**
 - Getting and generating electricity (DC/AC motors, water, wind, solar, pedal power, batteries, diodes, scavenging parts)
 - Disasters and war, building shelters, nuclear and chemical threats, protection
 - First aid, illnesses, herbal remedies, psychological resilience, family health
@@ -121,9 +122,10 @@ The guide collects no personal data. There are no accounts, ads, analytics or tr
 
 ## Sources
 
-Content is based on information from public sources, rewritten in plain language. It was originally written in Turkish and translated into English. The full list is in the app's **Sources this guide is based on** article and is updated with every release (last updated: 22 November 2026).
+Content is based on information from public sources, rewritten in plain language. It was originally written in Turkish and translated into English. The full list is in the app's **Sources this guide is based on** article and is updated with every release (last updated: 29 November 2026).
 
 - **General survival:** US Army ATP 3-50.21, FM 21-76 and FM 21-76-1; FEMA "Are You Ready?" and Ready.gov
+- **Wilderness survival and bushcraft:** FM 21-76 (1957, 1992), US Air Force Basic Survival Training lecture notes (1950–51), FAA CAMI Basic Survival Skills for Aviation, SAS Survival Handbook (Wiseman), Northern Bushcraft (Kochanski), Essential Survival (Towell), 365 Essential Survival Skills (Stewart), U.S. Navy SEAL Survival Handbook, Australian Bushcraft and The Ten Bushcraft Books (Graves), Bushcraft 101 (Canterbury), Jack Mountain Bushcraft (Smith), Scouting America Wilderness Survival (2026), You Alone in the Maine Woods (2020), Envirothon 2022, Portland Police Emergency Survival Handbook (2012)
 - **Disasters, shelters and nuclear threats:** AFAD, Türkiye's Shelter Regulation, Nuclear War Survival Skills (Kearny, 1979), FDA and CDC potassium iodide guidance
 - **First aid and health:** European Resuscitation Council (ERC) First Aid Guidelines 2021 and 2025, ILCOR reviews, American Heart Association and American Red Cross First Aid Guidelines (2024), Resuscitation Council UK anaphylaxis guidance, NHS and Asthma + Lung UK, World Health Organization, National Poison Information Center of Türkiye (114)
 - **Water:** US Environmental Protection Agency (EPA), Hacettepe University Department of Public Health disaster note
