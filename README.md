@@ -2,7 +2,7 @@
 
 **İnternet olmadan çalışan, Türkçe, ücretsiz hayatta kalma ve afet rehberi.**
 
-Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuzda, internete ihtiyaç duymadan açabileceğiniz bir el kitabı. Tek bir HTML dosyasından oluşur, kurulum gerektirmez, reklam ve takip içermez.
+Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuzda, internete ihtiyaç duymadan açabileceğiniz bir el kitabı. Bir HTML dosyası ve resim klasöründen oluşur, kurulum gerektirmez, reklam ve takip içermez.
 
 👉 **Uygulamayı açın:** https://hayattakal.github.io/hayatta-kalma-rehberi/
 
@@ -21,11 +21,11 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 **Android (Chrome):** Adresi açın → ⋮ menüsü → **Ana ekrana ekle / Uygulamayı yükle**.
 
-**Bilgisayar veya internet hiç yoksa:** `index.html` dosyasını indirip telefona veya bilgisayara kopyalayın ve tarayıcıda açın.
+**Bilgisayar veya internet hiç yoksa:** `index.html` dosyasını ve `img` klasörünü indirip telefona veya bilgisayara aynı yere kopyalayın, sonra `index.html` dosyasını tarayıcıda açın. `img` klasörü olmadan da çalışır ama resimler görünmez.
 
 ## İçerik
 
-- **442 konu, 46 bölüm, 109 çizim ve animasyon**
+- **442 konu, 46 bölüm, 277 çizim ve animasyon**
 - Elektriğe ulaşım ve üretim (DC/AC motor, su, rüzgâr, güneş, pedal, akü, diyot ve parça bulma rehberi)
 - Afet ve savaş, sığınak yapımı, nükleer ve kimyasal tehdit, korunma
 - İlk yardım, hastalıklar, bitkisel çözümler, psikolojik dayanıklılık, aile sağlığı
@@ -60,7 +60,7 @@ Rehber hiçbir kişisel veri toplamaz. Hesap, reklam, analiz ya da takip aracı 
 - **İlk yardım ve sağlık:** Avrupa Resüsitasyon Konseyi (ERC) İlk Yardım Kılavuzları 2021 ve 2025, ILCOR değerlendirmeleri, Amerikan Kalp Derneği ve Amerikan Kızılhaçı İlk Yardım Kılavuzu (2024), Birleşik Krallık Resüsitasyon Konseyi anafilaksi kılavuzu, NHS ve Asthma + Lung UK, Dünya Sağlık Örgütü, Ulusal Zehir Danışma Merkezi (114)
 - **Su:** ABD Çevre Koruma Ajansı (EPA), Hacettepe Üniversitesi Halk Sağlığı Anabilim Dalı afet bilgi notu
 - **Çocuk köşesi:** Telif süresi dolmuş Grimm, Andersen, Perrault, Binbir Gece, Dede Korkut, Ezop ve Collodi eserleri; Keloğlan masalları ve Nasreddin Hoca fıkraları
-- **Harita:** turkey-map-react (MIT), memleketim-tr-cities (MIT). Bütün çizimler bu proje için hazırlanmıştır.
+- **Harita:** turkey-map-react (MIT), memleketim-tr-cities (MIT). Konulardaki resimli çizimler bu proje için Google Gemini ile çizdirilmiş ve tek tek kontrol edilmiştir. Animasyonlar ve diğer çizimler bu proje için hazırlanmıştır.
 
 ## Katkı ve hata bildirimi
 
@@ -74,7 +74,7 @@ Uygulamadaki her konunun altında bir **Hata bildir** düğmesi var. Düğme, ko
 
 **A free survival and disaster guide that works without the internet.**
 
-A handbook you can open on your phone with no connection during an earthquake, war, flood or long power cut. It is a single HTML file: no install, no ads, no tracking.
+A handbook you can open on your phone with no connection during an earthquake, war, flood or long power cut. It is one HTML file plus a folder of pictures: no install, no ads, no tracking.
 
 👉 **Open the app:** https://hayattakal.github.io/hayatta-kalma-rehberi/en/
 
@@ -91,11 +91,11 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 **Android (Chrome):** open the link → ⋮ menu → **Add to Home screen / Install app**.
 
-**No internet at all:** download `en/index.html`, copy it to your phone or computer and open it in a browser.
+**No internet at all:** download the `en` and `img` folders, copy them side by side to your phone or computer and open `en/index.html` in a browser. It also works without `img`, but the pictures won't show.
 
 ## What's inside
 
-- **442 articles in 46 sections, 109 illustrations and animations**
+- **442 articles in 46 sections, 277 illustrations and animations**
 - Getting and generating electricity (DC/AC motors, water, wind, solar, pedal power, batteries, diodes, scavenging parts)
 - Disasters and war, building shelters, nuclear and chemical threats, protection
 - First aid, illnesses, herbal remedies, psychological resilience, family health
@@ -130,7 +130,7 @@ Content is based on information from public sources, rewritten in plain language
 - **First aid and health:** European Resuscitation Council (ERC) First Aid Guidelines 2021 and 2025, ILCOR reviews, American Heart Association and American Red Cross First Aid Guidelines (2024), Resuscitation Council UK anaphylaxis guidance, NHS and Asthma + Lung UK, World Health Organization, National Poison Information Center of Türkiye (114)
 - **Water:** US Environmental Protection Agency (EPA), Hacettepe University Department of Public Health disaster note
 - **Kids' Corner:** public-domain works by the Brothers Grimm, Andersen, Perrault, the Arabian Nights, Dede Korkut, Aesop and Collodi; Keloğlan tales and Nasreddin Hodja stories
-- **Maps:** turkey-map-react (MIT), memleketim-tr-cities (MIT). All illustrations were made for this project.
+- **Maps:** turkey-map-react (MIT), memleketim-tr-cities (MIT). The picture illustrations were generated for this project with Google Gemini and checked one by one. The animations and other drawings were made for this project.
 
 ## Contributing and reporting mistakes
 
