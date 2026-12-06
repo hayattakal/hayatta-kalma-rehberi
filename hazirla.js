@@ -9,6 +9,8 @@ fs.mkdirSync(path.join(OUT, 'en'), { recursive: true });
 
 const kopyala = f => fs.copyFileSync(path.join(SRC, f), path.join(OUT, f));
 ['icon.png', 'gizlilik.html', 'en/icon.png', 'en/privacy.html'].forEach(kopyala);
+// Gemini çizimleri (img/*.webp): TR ve EN sürümü aynı klasörü kullanır.
+if (fs.existsSync(path.join(SRC, 'img'))) fs.cpSync(path.join(SRC, 'img'), path.join(OUT, 'img'), { recursive: true });
 
 // Dil seçimi: ilk açılışta telefon Türkçe değilse İngilizce sürüm açılır,
 // kullanıcı dil bağlantısına dokununca seçimi hatırlanır.
