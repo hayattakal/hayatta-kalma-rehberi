@@ -5,5 +5,11 @@
   "android": {
     "allowMixedContent": false,
     "backgroundColor": "#14171a"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_bildirim",
+      "iconColor": "#E0913B"
+    }
   }
 }
