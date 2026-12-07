@@ -25,18 +25,18 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## İçerik
 
-- **442 konu, 46 bölüm, 277 çizim ve animasyon**
+- **520 konu, 46 bölüm, 346 çizim ve animasyon**
 - Elektriğe ulaşım ve üretim (DC/AC motor, su, rüzgâr, güneş, pedal, akü, diyot ve parça bulma rehberi)
 - Afet ve savaş, sığınak yapımı, nükleer ve kimyasal tehdit, korunma
-- İlk yardım, hastalıklar, bitkisel çözümler, psikolojik dayanıklılık, aile sağlığı
+- İlk yardım, hastalıklar, bitkisel çözümler (şifalı bitki toplama ve saklama, uçucu yağ güvenliği), psikolojik dayanıklılık, aile sağlığı, hijyen (az suyla temizlik, kamp hijyeni, gri su, haşere)
 - Su bulma ve arıtma, ateş, barınak, iklim, dağ ve su kenarı
-- Yenen ve zehirli bitkiler, av ve tuzaklar, beslenme, bahçe, hayvancılık, gıda saklama
-- İlkel yaşam, düğümler, inşaat, tamir, dokuma, basit makineler
-- Haberleşme, yön bulma, harita okuma, topluluk düzeni
+- Yenen ve zehirli bitkiler, av ve balıkçılıkta yasal kurallar, olta, yaban hayatı gözlemi, beslenme, bahçe, hayvancılık, gıda saklama
+- İlkel yaşam, düğümler, inşaat, tamir ve bakım (alet çantası, yapıştırma, bisiklet, gözlük, telefon, tamir edilmemesi gerekenler), dokuma ve örgü (tığ, çorap tamiri, bitki lifinden ip, yorgan), basit makineler (dişli, çıkrık, pres, su çarkı, pedal gücü), basit kimya (tuz, fermantasyon, yağ, tutkal, badana, biyogaz)
+- Haberleşme (şebeke çökünce, acil uyarılar, uydu ve konum bildirimi, işitme engelliler için iletişim), yön bulma, harita okuma, topluluk düzeni
 
 ## Araçlar
 
-El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, Türkiye haritası, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), sınavlar, senaryolar ve sesli okuma.
+El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, Türkiye haritası, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 761 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
 
 ## Çocuk köşesi
 
@@ -95,18 +95,18 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## What's inside
 
-- **442 articles in 46 sections, 277 illustrations and animations**
+- **520 articles in 46 sections, 346 illustrations and animations**
 - Getting and generating electricity (DC/AC motors, water, wind, solar, pedal power, batteries, diodes, scavenging parts)
 - Disasters and war, building shelters, nuclear and chemical threats, protection
-- First aid, illnesses, herbal remedies, psychological resilience, family health
+- First aid, illnesses, herbal remedies (gathering and storing herbs, essential oil safety), psychological resilience, family health, hygiene (washing with little water, camp hygiene, greywater, pests)
 - Finding and purifying water, fire, shelter, climate, mountains and water safety
-- Edible and poisonous plants, hunting and trapping, nutrition, gardening, livestock, food storage
-- Primitive skills, knots, building, repairs, weaving, simple machines
-- Communication, navigation, map reading, community organization
+- Edible and poisonous plants, hunting and fishing laws, rod fishing, wildlife watching, nutrition, gardening, livestock, food storage
+- Primitive skills, knots, building, repair and maintenance (repair kit, gluing, bicycles, glasses, phones, things never to repair), weaving and knitting (crochet, darning, plant-fibre cord, quilts), simple machines (gears, windlass, press, water wheel, pedal power), basic chemistry (salt, fermentation, oil, glue, limewash, biogas)
+- Communication (when networks fail, emergency alerts, satellite messengers and sharing your location, communicating with deaf people), navigation, map reading, community organization
 
 ## Tools
 
-Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, world and Türkiye maps, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), quizzes, scenarios and read-aloud.
+Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, world and Türkiye maps, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 761-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
 
 ## Kids' Corner
 
