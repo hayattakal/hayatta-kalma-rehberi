@@ -1,5 +1,5 @@
 // Haftalık test hatırlatması (yalnızca Android uygulamasında çalışır).
-// Salı 20:00 ve cumartesi 11:00, telefonun yerel saatiyle. Dokununca "Kendini Dene" açılır.
+// Pazartesi 20:30, perşembe 20:30 ve cumartesi 11:00, telefonun yerel saatiyle. Dokununca "Kendini Dene" açılır.
 (function(){
  var C=window.Capacitor; if(!C||!C.isNativePlatform||!C.isNativePlatform())return;
  var LN=C.Plugins&&C.Plugins.LocalNotifications; if(!LN)return;
@@ -8,17 +8,18 @@
  function get(){try{return localStorage.getItem(K)}catch(e){return null}}
  function set(v){try{localStorage.setItem(K,v)}catch(e){}}
  function plan(){
-  return LN.cancel({notifications:[{id:101},{id:102}]}).catch(function(){}).then(function(){
+  return LN.cancel({notifications:[{id:101},{id:102},{id:103}]}).catch(function(){}).then(function(){
    return LN.schedule({notifications:[
-    {id:101,title:T.t1,body:T.b1,schedule:{on:{weekday:3,hour:20,minute:0},allowWhileIdle:true},isExactNotification:false,extra:{go:"sinav"}},
-    {id:102,title:T.t2,body:T.b2,schedule:{on:{weekday:7,hour:11,minute:0},allowWhileIdle:true},isExactNotification:false,extra:{go:"sinav"}}]});});
+    {id:101,title:T.t1,body:T.b1,schedule:{on:{weekday:2,hour:20,minute:30},allowWhileIdle:true},isExactNotification:false,extra:{go:"sinav"}},
+    {id:102,title:T.t3,body:T.b3,schedule:{on:{weekday:5,hour:20,minute:30},allowWhileIdle:true},isExactNotification:false,extra:{go:"sinav"}},
+    {id:103,title:T.t2,body:T.b2,schedule:{on:{weekday:7,hour:11,minute:0},allowWhileIdle:true},isExactNotification:false,extra:{go:"sinav"}}]});});
  }
  function ac(){
   return LN.checkPermissions().then(function(p){return p.display==="granted"?p:LN.requestPermissions();})
    .then(function(p){if(p.display==="granted"){set("acik");return plan().then(function(){return true;});}set("kapali");return false;})
    .catch(function(){set("kapali");return false;});
  }
- function kapat(){set("kapali");return LN.cancel({notifications:[{id:101},{id:102}]}).catch(function(){});}
+ function kapat(){set("kapali");return LN.cancel({notifications:[{id:101},{id:102},{id:103}]}).catch(function(){});}
  LN.addListener("localNotificationActionPerformed",function(){location.hash="sinav";});
  window.__bildirim={acik:function(){return get()==="acik";},ac:ac,kapat:kapat,T:T};
  var v=get();
