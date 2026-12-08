@@ -25,7 +25,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## İçerik
 
-- **520 konu, 46 bölüm, 346 çizim ve animasyon**
+- **569 konu, 46 bölüm, 395 çizim ve animasyon**
 - Elektriğe ulaşım ve üretim (DC/AC motor, su, rüzgâr, güneş, pedal, akü, diyot ve parça bulma rehberi)
 - Afet ve savaş, sığınak yapımı, nükleer ve kimyasal tehdit, korunma
 - İlk yardım, hastalıklar, bitkisel çözümler (şifalı bitki toplama ve saklama, uçucu yağ güvenliği), psikolojik dayanıklılık, aile sağlığı, hijyen (az suyla temizlik, kamp hijyeni, gri su, haşere)
@@ -36,7 +36,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## Araçlar
 
-El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, Türkiye haritası, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 761 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
+El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, Türkiye haritası, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 822 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
 
 ## Çocuk köşesi
 
@@ -95,7 +95,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## What's inside
 
-- **520 articles in 46 sections, 346 illustrations and animations**
+- **569 articles in 46 sections, 395 illustrations and animations**
 - Getting and generating electricity (DC/AC motors, water, wind, solar, pedal power, batteries, diodes, scavenging parts)
 - Disasters and war, building shelters, nuclear and chemical threats, protection
 - First aid, illnesses, herbal remedies (gathering and storing herbs, essential oil safety), psychological resilience, family health, hygiene (washing with little water, camp hygiene, greywater, pests)
@@ -106,7 +106,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## Tools
 
-Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, world and Türkiye maps, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 761-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
+Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, world and Türkiye maps, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 822-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
 
 ## Kids' Corner
 
