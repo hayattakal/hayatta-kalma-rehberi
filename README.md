@@ -25,7 +25,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## İçerik
 
-- **569 konu, 46 bölüm, 395 çizim ve animasyon**
+- **570 konu, 46 bölüm, 401 çizim ve animasyon**
 - Elektriğe ulaşım ve üretim (DC/AC motor, su, rüzgâr, güneş, pedal, akü, diyot ve parça bulma rehberi)
 - Afet ve savaş, sığınak yapımı, nükleer ve kimyasal tehdit, korunma
 - İlk yardım, hastalıklar, bitkisel çözümler (şifalı bitki toplama ve saklama, uçucu yağ güvenliği), psikolojik dayanıklılık, aile sağlığı, hijyen (az suyla temizlik, kamp hijyeni, gri su, haşere)
@@ -36,7 +36,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## Araçlar
 
-El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, Türkiye haritası, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 822 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
+El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, dünya haritası (ülke bilgi kartları, şehirler, nehirler, dağlar), Türkiye haritası (illere göre ürünler, bölgelere göre yabani yenebilir bitkiler), teknik kelimeler için terimler sözlüğü, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 822 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
 
 ## Çocuk köşesi
 
@@ -60,7 +60,7 @@ Rehber hiçbir kişisel veri toplamaz. Hesap, reklam, analiz ya da takip aracı 
 - **İlk yardım ve sağlık:** Avrupa Resüsitasyon Konseyi (ERC) İlk Yardım Kılavuzları 2021 ve 2025, ILCOR değerlendirmeleri, Amerikan Kalp Derneği ve Amerikan Kızılhaçı İlk Yardım Kılavuzu (2024), Birleşik Krallık Resüsitasyon Konseyi anafilaksi kılavuzu, NHS ve Asthma + Lung UK, Dünya Sağlık Örgütü, Ulusal Zehir Danışma Merkezi (114)
 - **Su:** ABD Çevre Koruma Ajansı (EPA), Hacettepe Üniversitesi Halk Sağlığı Anabilim Dalı afet bilgi notu
 - **Çocuk köşesi:** Telif süresi dolmuş Grimm, Andersen, Perrault, Binbir Gece, Dede Korkut, Ezop ve Collodi eserleri; Keloğlan masalları ve Nasreddin Hoca fıkraları
-- **Harita:** turkey-map-react (MIT), memleketim-tr-cities (MIT). Konulardaki resimli çizimler bu proje için Google Gemini ile çizdirilmiş ve tek tek kontrol edilmiştir. Animasyonlar ve diğer çizimler bu proje için hazırlanmıştır.
+- **Harita:** turkey-map-react (MIT), memleketim-tr-cities (MIT), Natural Earth (kamu malı), world-atlas (ISC), mledoze/countries (ODbL). Ürün haritası: TÜİK Bitkisel Üretim İstatistikleri (2024) ve TEPGE Tarım Ürünleri Piyasaları raporları. Konulardaki resimli çizimler ve adım adım gösterimlerin çoğu bu proje için Google Gemini ile çizdirilmiş ve tek tek kontrol edilmiştir. Düğüm animasyonları ve diğer çizimler bu proje için hazırlanmıştır.
 
 ## Katkı ve hata bildirimi
 
@@ -95,7 +95,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## What's inside
 
-- **569 articles in 46 sections, 395 illustrations and animations**
+- **570 articles in 46 sections, 401 illustrations and animations**
 - Getting and generating electricity (DC/AC motors, water, wind, solar, pedal power, batteries, diodes, scavenging parts)
 - Disasters and war, building shelters, nuclear and chemical threats, protection
 - First aid, illnesses, herbal remedies (gathering and storing herbs, essential oil safety), psychological resilience, family health, hygiene (washing with little water, camp hygiene, greywater, pests)
@@ -106,7 +106,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## Tools
 
-Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, world and Türkiye maps, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 822-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
+Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, a world map (country fact cards, cities, rivers, mountains), a Türkiye map (crops by province, edible wild plants by region), a glossary of technical words, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 822-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
 
 ## Kids' Corner
 
@@ -130,7 +130,7 @@ Content is based on information from public sources, rewritten in plain language
 - **First aid and health:** European Resuscitation Council (ERC) First Aid Guidelines 2021 and 2025, ILCOR reviews, American Heart Association and American Red Cross First Aid Guidelines (2024), Resuscitation Council UK anaphylaxis guidance, NHS and Asthma + Lung UK, World Health Organization, National Poison Information Center of Türkiye (114)
 - **Water:** US Environmental Protection Agency (EPA), Hacettepe University Department of Public Health disaster note
 - **Kids' Corner:** public-domain works by the Brothers Grimm, Andersen, Perrault, the Arabian Nights, Dede Korkut, Aesop and Collodi; Keloğlan tales and Nasreddin Hodja stories
-- **Maps:** turkey-map-react (MIT), memleketim-tr-cities (MIT). The picture illustrations were generated for this project with Google Gemini and checked one by one. The animations and other drawings were made for this project.
+- **Maps:** turkey-map-react (MIT), memleketim-tr-cities (MIT), Natural Earth (public domain), world-atlas (ISC), mledoze/countries (ODbL). Crop map: TurkStat crop production statistics (2024) and TEPGE agricultural market reports. The picture illustrations and most of the step-by-step pictures were generated for this project with Google Gemini and checked one by one. The knot animations and other drawings were made for this project.
 
 ## Contributing and reporting mistakes
 
