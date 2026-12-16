@@ -62,6 +62,10 @@ Rehber hiçbir kişisel veri toplamaz. Hesap, reklam, analiz ya da takip aracı 
 - **Çocuk köşesi:** Telif süresi dolmuş Grimm, Andersen, Perrault, Binbir Gece, Dede Korkut, Ezop ve Collodi eserleri; Keloğlan masalları ve Nasreddin Hoca fıkraları
 - **Harita:** turkey-map-react (MIT), memleketim-tr-cities (MIT), Natural Earth (kamu malı), world-atlas (ISC), mledoze/countries (ODbL). Ürün haritası: TÜİK Bitkisel Üretim İstatistikleri (2024) ve TEPGE Tarım Ürünleri Piyasaları raporları. Konulardaki resimli çizimler ve adım adım gösterimlerin çoğu bu proje için Google Gemini ile çizdirilmiş ve tek tek kontrol edilmiştir. Düğüm animasyonları ve diğer çizimler bu proje için hazırlanmıştır.
 
+## Telif hakkı ve lisans
+
+© 2026 Mustafa Ali Özay (dr.ozayapps). Rehberin metinleri, çizimleri ve kodu [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.tr) lisansıyla paylaşılır. Rehberi kişisel olarak kullanabilir, değiştirmeden ve ücretsiz olarak paylaşabilirsiniz. Satmak, reklamlı ya da ücretli bir ürüne koymak, değiştirip başka bir uygulama, kitap veya sitede yayınlamak yasaktır. "Hayatta Kalma Rehberi" adı ve uygulama simgesi lisansa dahil değildir. Ayrıntılar [LICENSE](LICENSE) dosyasında. Başka bir kullanım için izin: dr.ozayapps@gmail.com
+
 ## Katkı ve hata bildirimi
 
 Uygulamadaki her konunun altında bir **Hata bildir** düğmesi var. Düğme, konu adını içeren hazır bir e-posta açar. Hata ve önerilerinizi doğrudan **dr.ozayapps@gmail.com** adresine de yazabilir ya da [Issues](../../issues) bölümünü kullanabilirsiniz.
@@ -135,3 +139,7 @@ Content is based on information from public sources, rewritten in plain language
 ## Contributing and reporting mistakes
 
 Every article in the app has a **Report a mistake** button that opens a ready-made email with the article name. You can also write directly to **dr.ozayapps@gmail.com** or use [Issues](../../issues).
+
+## Copyright and license
+
+© 2026 Mustafa Ali Özay (dr.ozayapps). The guide's texts, illustrations and code are shared under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may use it personally and share it unchanged and free of charge. Selling it, putting it in a paid or ad-supported product, or publishing modified versions in another app, book or website is not allowed. The name "Survival Guide / Hayatta Kalma Rehberi" and the app icon are not covered by the license. See [LICENSE](LICENSE) for details. For any other use, ask: dr.ozayapps@gmail.com
