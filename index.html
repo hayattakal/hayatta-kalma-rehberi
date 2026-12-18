@@ -281,6 +281,62 @@ dl.sozluk dd{margin:2px 0 0 0;line-height:1.5}
 @keyframes anff{0%{opacity:0}4%{opacity:1}33%{opacity:1}37%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.anf img,.anfc span{animation-duration:21s}}
 .animbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;margin:-4px 0 14px}
+
+#altbar{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:6px 10px calc(env(safe-area-inset-bottom) + 8px);background:linear-gradient(to top,var(--bg) 62%,transparent);pointer-events:none}
+#altbar nav{pointer-events:auto;max-width:560px;margin:0 auto;display:flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:5px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#altbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px 6px;border-radius:24px;color:var(--mut);text-decoration:none;font-size:11.5px;font-weight:600;line-height:1.1;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
+#altbar a.on{background:var(--card2);color:var(--tx)}
+#altbar a.acil{color:var(--bad)}#altbar a.acil.on{background:rgba(229,83,75,.16);color:var(--bad)}
+#altbar a.acil svg{stroke-width:2.2}
+body.light #altbar nav{box-shadow:0 6px 20px rgba(0,0,0,.12)}
+main{padding-bottom:calc(env(safe-area-inset-bottom) + 110px)!important}
+#home,#setb{display:none!important}
+body.asmode main{max-width:760px;padding:0!important}
+body.asmode #q{display:none}
+body.asmode{overflow:hidden;height:100dvh}
+#asv{height:calc(100dvh - var(--hh,64px) - var(--bh,86px));display:flex;flex-direction:column}
+#asv .asbox{display:flex;flex-direction:column;height:100%}
+#asv .aslog{flex:1;overflow-y:auto;padding:12px 12px 6px;display:flex;flex-direction:column;gap:10px;position:relative}
+.asm{display:flex}.asm.me{justify-content:flex-end}
+.asm .asbub{max-width:88%;padding:10px 12px;border-radius:16px;line-height:1.45;font-size:calc(var(--fs) - 1.5px)}
+.asm.me .asbub{background:var(--acc);color:#1a1205;border-bottom-right-radius:5px;font-weight:500}
+.asm.bot .asbub{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px;max-width:94%}
+.asnote{margin-top:8px;font-size:13px;color:var(--mut);background:var(--card2);border-radius:10px;padding:8px 10px}
+.aschips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.aschips.col{flex-direction:column;align-items:stretch}
+.asc{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:8px 11px;font:inherit;font-size:14px;text-align:left;cursor:pointer}
+.asc.q{border-radius:18px;padding:6px 11px;font-size:13.5px}
+.asttl{font-size:13px;color:var(--mut);margin:2px 0 6px}
+.ascard{background:var(--card2);border-radius:12px;padding:11px 12px;margin-bottom:10px;border:1px solid var(--line)}
+.ash{font-weight:700;font-size:16px;margin-bottom:6px}
+.asbasit{background:rgba(242,163,58,.12);border-left:3px solid var(--acc);padding:7px 9px;border-radius:6px;font-size:14.5px;margin:6px 0 8px}.asbasit b{color:var(--acc)}
+.assec{font-weight:600;color:var(--acc);font-size:14px;margin:8px 0 2px}
+.asli{margin:4px 0;padding-left:20px;font-size:14.5px}.asli li{margin:4px 0}
+.asmore{color:var(--mut);font-size:13px;font-style:italic}
+.asopen{display:block;width:100%;margin-top:10px;background:var(--acc);color:#1a1205;border:0;border-radius:10px;padding:10px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.asacil{display:flex;align-items:center;gap:10px;justify-content:space-between;background:rgba(229,83,75,.14);border:1px solid var(--bad);border-radius:12px;padding:9px 10px;margin-bottom:10px;font-size:14px;font-weight:600}
+.asacil a{flex:none;background:var(--bad);color:#fff;text-decoration:none;border-radius:10px;padding:7px 11px;font-weight:700}
+.asfix{font-size:12.5px;color:var(--mut);margin-bottom:6px}.asfix b{color:var(--tx)}
+.asstep{display:flex;gap:5px;margin:8px 0 2px}.asstep figure{flex:1;margin:0}.asstep img{width:100%;border-radius:7px;display:block}
+.asstep figcaption{font-size:11px;line-height:1.25;color:var(--mut);margin-top:3px}.asstep b{color:var(--acc)}
+.asform{display:flex;gap:8px;padding:8px 10px;border-top:1px solid var(--line);background:var(--bg)}
+.asform input{flex:1;min-width:0;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:22px;padding:11px 15px;font:inherit;font-size:16px;outline:none}
+.asform input:focus{border-color:var(--acc)}
+.asform button{width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#1a1205;font-size:19px;cursor:pointer;flex:none}
+.typing{display:flex;gap:4px;padding:13px 14px!important}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:astp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes astp{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.acall{display:flex;align-items:center;gap:14px;padding:16px;border-radius:16px;text-decoration:none;color:#fff;background:var(--bad);margin-bottom:10px}
+.acall.z{background:#8e4bb0}.acall .n{font-size:34px;font-weight:800;line-height:1}.acall b{display:block;font-size:17px}.acall small{opacity:.9;font-size:13.5px}
+.acall .ph{margin-left:auto;font-size:26px}
+.acrit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.acrit a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--tx);text-decoration:none;font-weight:600;font-size:15px}
+.sosl{display:flex;flex-direction:column;gap:8px}
+.sosl a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--tx);text-decoration:none}
+.sosl a svg{flex:none;color:var(--acc)}.sosl b{display:block}.sosl small{color:var(--mut)}.sosl .go{margin-left:auto;color:var(--mut);font-size:20px}
+.sosb{display:flex;gap:8px;margin-top:12px}.sosb button,.sosb a{flex:1;background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:15px;text-align:center;text-decoration:none;cursor:pointer}
+.setpage #settings{display:block!important;margin-top:0}
+.setabout{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 12px}
+.setabout a,.setabout div{display:flex;justify-content:space-between;padding:11px 0;color:var(--tx);text-decoration:none;border-bottom:1px solid var(--line)}
+.setabout>*:last-child{border-bottom:0}.setabout span{color:var(--mut)}
 </style>
 </head>
 <body>
@@ -1119,6 +1175,396 @@ var _v=viewArt; viewArt=function(id){ _v(id); try{
   b.onclick=function(){ var on=box.style.display==="none"; if(on){ box.innerHTML=AN[id]; box.style.display=""; b.textContent=T2; } else { box.innerHTML=""; box.style.display="none"; b.textContent=T1; } };
   f.after(b); b.after(box);
  }catch(e){} };
+})();
+</script><script>/* Hayatta Kalma Rehberi – internetsiz asistan
+   Soruyu rehberdeki konular içinde arar, en uygun konunun ilgili kısmını gösterir.
+   Yapay zekâ modeli kullanmaz, metin uydurmaz: yalnızca rehberdeki metni gösterir. */
+var DBG; var ASISTAN = (function () {
+  var TRC = /[çğıöşüâîû]/;
+  var FM = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
+  function low(s) { return String(s).replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase(); }
+  function fold(s) { return s.replace(/[çğıöşüâîû]/g, function (c) { return FM[c]; }); }
+  function toks(s) { return low(s).replace(/([a-z])['’](t|m|s|re|ve|ll|d)\b/g, '$1$2').replace(/['’`]/g, ' ').replace(/[^a-z0-9çğıöşüâîû]+/g, ' ').split(' ').filter(Boolean); }
+  function strip(h) { return String(h).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var STOP = ('ve veya ile bir bu şu o ne neden nasıl niye nerede nereye hangi hangisi kaç kadar için icin gibi mi mı mu mü misin musun mısın miyim ' +
+    'ben sen biz siz onlar bana beni benim bize bizim sana seni senin ona onu onun var yok çok cok daha en de da ki ya ise ama fakat şey sey ' +
+    'help yardim oldum olduk olmuş olmus söylüyor soyluyor söyledi diyor dedi şimdi simdi lütfen lutfen acaba yapmalıyım yapmaliyim yapayım yapayim yapılır yapilir yapmak yapılmalı yapilmali olur olursa oldu oluyor ' +
+    'ediyor etmek etmeliyim lazım lazim gerek gerekir gerekiyor nedir neler mümkün mumkun peki hemen biraz tane kere ' +
+    'the a an and or of to in on for what how is are was were be been do does did i my me it its im ive we our us you your he she his her they them their this that these those there here should can could would will shall must need get got have has had at with from about into just so if but please which who whom whose why where when then than also very really some any one something someone somebody thing things way ok okay').split(' ');
+  var STOPS = {}; STOP.forEach(function (w) { STOPS[fold(w)] = 1; });
+
+  var A = [], BYID = {}, BASIT = {}, N = [], ACIL = {}, OPT = {};
+  var PRE5 = {}, DF = {}, POST = [], AVGL = {}, VOC = {}, NDOC = 0, SKIPCAT = {};
+  var FIELDS = [['t', 3.2], ['tags', 2.4], ['basit', 1.4], ['body', 1]];
+  function term(w) { var f = fold(w); return f.length > 6 ? f.slice(0, 6) : f; }
+
+  function init(o) {
+    A = o.A; BASIT = o.BASIT || {}; ACIL = o.ACIL || {}; OPT = o;
+    SKIPCAT = o.skipCat || {};
+    A.forEach(function (a) { BYID[a.id] = a; });
+    N = (o.N || []).map(function (n) {
+      return { cues: n[0].map(function (c) { return toks(c.replace(/=/g, ' =')).reduce(function (r, w) { if (w === '=') { if (r.length) r[r.length - 1] += '='; } else r.push(w); return r; }, []); }),
+        ids: n[1].filter(function (id) { return BYID[id]; }), acil: n[2] };
+    });
+    // BM25 dizini
+    var tot = {}; NDOC = A.length;
+    A.forEach(function (a, i) {
+      var doc = {}, len = {};
+      var src = { t: a.t, tags: a.tags || '', basit: BASIT[a.id] || '', body: strip(a.body) };
+      FIELDS.forEach(function (f) {
+        var tf = {}, n = 0;
+        toks(src[f[0]]).forEach(function (w) {
+          var fw = fold(w); if (STOPS[fw] || fw.length < 2) return;
+          var t = term(w); tf[t] = (tf[t] || 0) + 1; n++;
+          if (f[0] !== 'body' || fw.length > 3) VOC[fw] = (VOC[fw] || 0) + (f[0] === 'body' ? 1 : 5);
+        });
+        doc[f[0]] = tf; len[f[0]] = n; tot[f[0]] = (tot[f[0]] || 0) + n;
+      });
+      var seen = {};
+      FIELDS.forEach(function (f) { for (var t in doc[f[0]]) if (!seen[t]) { seen[t] = 1; DF[t] = (DF[t] || 0) + 1; } });
+      POST[i] = { doc: doc, len: len };
+    });
+    FIELDS.forEach(function (f) { AVGL[f[0]] = tot[f[0]] / NDOC; });
+    for (var v in VOC) if (v.length >= 5) PRE5[v.slice(0, 5)] = 1;
+  }
+
+  function lev(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var p = [], c, i, j;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i]; var mn = i;
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+        if (c[j] < mn) mn = c[j];
+      }
+      if (mn > max) return max + 1;
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  var pp = [];
+
+  // Yazım hatası düzeltme: dizinde olmayan kelimeyi en yakın bilinen kelimeyle değiştir
+  function fix(w) {
+    var fw = fold(w);
+    if (fw.length < 6 || STOPS[fw] || /^(anne|baba|kiz|ogl|esim|esin|dede|nine|karde|arkad|komsu|cocug|bebeg|kocam|karim)/.test(fw) || DF[term(w)] || PRE5[fw.slice(0, 5)]) return null;
+    var max = fw.length >= 8 ? 2 : 1, best = null, bs = 99, bf = 0;
+    for (var v in VOC) {
+      if (VOC[v] < 5 || (v[0] !== fw[0] && max === 1)) continue;
+      var d = lev(fw, v, max);
+      if (d <= max && (d < bs || (d === bs && VOC[v] > bf))) { best = v; bs = d; bf = VOC[v]; }
+    }
+    return best;
+  }
+
+  function stemHit(stem, tokens) {
+    var ex = stem.slice(-1) === '=', s = ex ? stem.slice(0, -1) : stem, fs = fold(s);
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      if (ex ? (t === s || (!TRC.test(t) && fold(t) === fs)) :
+        (t.indexOf(s) === 0 || (!TRC.test(t) && (fs.length >= 4 || fs === s) && fold(t).indexOf(fs) === 0))) return i;
+    }
+    return -1;
+  }
+
+  function intents(tokens, used) {
+    var hits = [];
+    N.forEach(function (n) {
+      var best = 0, ix = null;
+      n.cues.forEach(function (c) {
+        var got = c.map(function (s) { return stemHit(s, tokens); });
+        var w = c.filter(function (x) { return !STOPS[fold(x.replace('=', ''))]; }).join('').replace(/=/g, '').length / 5;
+        if (got.every(function (g) { return g >= 0; }) && w > best) { best = w; ix = got; }
+      });
+      if (best) { hits.push({ n: n, w: best }); if (used) ix.forEach(function (g) { used[g] = 1; }); }
+    });
+    return hits;
+  }
+
+  function bm25(qterms) {
+    var k1 = 1.2, b = 0.72, sc = new Float32Array(NDOC);
+    qterms.forEach(function (qt) {
+      var df = DF[qt]; if (!df) return;
+      var idf = Math.log(1 + (NDOC - df + 0.5) / (df + 0.5));
+      for (var i = 0; i < NDOC; i++) {
+        var P = POST[i], s = 0;
+        for (var f = 0; f < FIELDS.length; f++) {
+          var fn = FIELDS[f][0], tf = P.doc[fn][qt]; if (!tf) continue;
+          s += FIELDS[f][1] * tf * (k1 + 1) / (tf + k1 * (1 - b + b * P.len[fn] / AVGL[fn]));
+        }
+        if (s) sc[i] += idf * s;
+      }
+    });
+    return sc;
+  }
+
+  // Konunun soruya en uygun kısmını bul (başlık altındaki bölümler)
+  function sections(body) {
+    var parts = body.split(/(?=<h3>)/), out = [];
+    parts.forEach(function (p, i) {
+      var m = p.match(/^<h3>(.*?)<\/h3>/), h = m ? strip(m[1]) : '';
+      out.push({ h: h, html: m ? p.slice(m[0].length) : p, i: i });
+    });
+    return out;
+  }
+  function items(html, n) {
+    var tb = html.match(/<table[^>]*>([\s\S]*?)<\/table>/), li0 = html.search(/<(ol|ul)[\s>]/);
+    if (tb && (li0 < 0 || html.indexOf(tb[0]) < li0)) {
+      var rows = (tb[1].match(/<tr[^>]*>[\s\S]*?<\/tr>/g) || []).filter(function (r) { return !/<th/.test(r); });
+      return { list: 'ul', li: rows.slice(0, n).map(function (r) { var c = (r.match(/<td[^>]*>[\s\S]*?<\/td>/g) || []).map(strip); return '<b>' + esc(c[0] || '') + '</b>' + (c[1] ? ': ' + esc(c[1]) : ''); }), more: rows.length > n };
+    }
+    var m = html.match(/<(ol|ul)[^>]*>([\s\S]*?)<\/\1>/);
+    if (m) {
+      var li = m[2].match(/<li[^>]*>[\s\S]*?<\/li>/g) || [];
+      return { list: m[1], li: li.slice(0, n).map(function (x) { return x.replace(/^<li[^>]*>|<\/li>$/g, '').replace(/<(?!\/?(b|strong)\b)[^>]+>/g, ''); }), more: li.length > n };
+    }
+    var p = html.match(/<p[^>]*>([\s\S]*?)<\/p>/);
+    var txt = strip(p ? p[1] : html);
+    return { list: null, txt: txt.length > 320 ? txt.slice(0, 320).replace(/\s\S*$/, '') + '…' : txt };
+  }
+  function pickSection(a, qterms) {
+    var S = sections(a.body), d0 = S[0];
+    var hasL = function (x) { return /<(ol|ul|table)[\s>]/.test(x.html); };
+    if (!hasL(d0) && S.length > 1) {
+      var n1 = S.filter(function (x) { return /^1[.)]/.test(x.h); })[0], fl = S.filter(hasL)[0];
+      d0 = n1 || fl || S[1];
+    }
+    d0.def = true;
+    if (S.length < 2 || !qterms.length) return d0;
+    var tw = toks(a.t).filter(function (w) { return !STOPS[fold(w)]; }), own = {};
+    var t0 = tw.length ? fold(tw[0]).slice(0, 4) : '#', tp = {};
+    if (tw.length) tp[fold(tw[0]).slice(0, 4)] = 1;
+    var dq = qterms.filter(function (q, i) { return qterms.indexOf(q) === i && q.slice(0, 4) !== t0 && q.length > 2 && ((DF[q] || 0) < 90 || /^(sirasi|anind|sonra|olursa|during|after)$/.test(q)); });
+    if (!dq.length) return d0;
+    function score(s) {
+      var ht = {}; toks(s.h).forEach(function (w) { var t = term(w); ht[t] = 1; if (t.length >= 4) ht['#' + t.slice(0, 4)] = 1; });
+      var hks = Object.keys(ht);
+      var hh = dq.filter(function (q) { return ht[q] || (q.length >= 4 && hks.some(function (k) { return k[0] !== '#' && k.indexOf(q) === 0; })); }).length;
+      if (!hh) hh = 0.45 * dq.filter(function (q) { return q.length >= 4 && !tp[q.slice(0, 4)] && ht['#' + q.slice(0, 4)]; }).length;
+      if (!hh) return 0;
+      var tt = {}; toks(strip(s.html)).forEach(function (w) { tt[term(w)] = 1; });
+      return 2 * hh + 0.5 * dq.filter(function (q) { return tt[q]; }).length;
+    }
+    var best = d0, bs = score(d0) + 1;
+    S.forEach(function (s) {
+      if (s === d0 || !strip(s.html)) return;
+      var sc = score(s);
+      if (sc > bs) { bs = sc; best = s; }
+    });
+    return best;
+  }
+
+  var SMALL = [
+    [/(teşekkür|tesekkur|sağ ?ol|sag ?ol|eyvallah|harika|süper|super|eline sağlık|thanks|thank you|thx|cheers|great|awesome)/, 'tesekkur'],
+    [/^(merhaba|selam|selamlar|sa|slm|günaydın|gunaydin|iyi akşamlar|iyi aksamlar|hey|hello|hi|hiya|good morning|good evening)([\s!.,]|$)/, 'selam'],
+    [/(sen kimsin|kimsin|ne yapabilirsin|nasıl çalışıyorsun|nasil calisiyorsun|neler yapabilirsin|ne işe yarıyorsun|yapay zeka mısın|yapay zeka misin|who are you|what can you do|what are you|are you an ai|are you a bot|how do you work)/, 'kim'],
+    [/^(nasılsın|nasilsin|naber|ne haber|how are you|how r u)/, 'nasil']
+  ];
+  var MORE = /^(devam|devamı|devami|daha fazla|tamamı|tamami|hepsi|ayrıntı|ayrinti|detay)/;
+
+  var last = null, lastQ = '';
+  var FOLLOW = /^(what about|and if|what if|and for|for a baby|for a child|and a baby|and a child|and kids|peki|ya |ya\?|ama |bebek(se|te|lerde)|çocuk(sa|ta|larda)|cocuk(sa|ta)|yaşlı(ysa|da)|ya bebek|ya çocuk|ya yaşlı)/;
+  function ask(q) {
+    var r = ask1(q, false);
+    var fol = FOLLOW.test(low(q));
+    if (lastQ && r && (fol || ((r.type === 'choose' || (r.type === 'answer' && r.unsure)) && toks(q).length <= 3))) {
+      var r2 = ask1(lastQ + ' ' + q, true);
+      if (r2 && r2.type === 'answer' && !r2.unsure && (r.type !== 'answer' || fol)) { r2.ctx = true; r = r2; }
+    }
+    if (r && r.type === 'answer' && !r.ctx) lastQ = q;
+    return r;
+  }
+  function ask1(q, isCtx) {
+    var raw = String(q).trim(), lq = low(raw);
+    if (!raw) return null;
+    var nt = toks(raw).length;
+    for (var i = 0; i < SMALL.length; i++) if (SMALL[i][0].test(lq) && (nt <= 3 || SMALL[i][1] === 'kim')) return { type: 'small', key: SMALL[i][1] };
+    if (last && MORE.test(lq)) return { type: 'open', id: last };
+    var tokens = toks(raw), used = {};
+    if (OPT.ES) tokens.slice().forEach(function (w) { var e = OPT.ES[w] || OPT.ES[fold(w)]; if (e) toks(e).forEach(function (x) { tokens.push(x); }); });
+    var ih = intents(tokens, used);
+    var fixes = [], qt = [], extra = [];
+    tokens.forEach(function (w, i) {
+      var fw = fold(w); if (STOPS[fw] || fw.length < 2) return;
+      var f = used[i] ? null : fix(w);
+      if (f) { fixes.push([w, f]); qt.push(term(f)); extra.push(f); } else qt.push(term(w));
+    });
+    if (extra.length) { tokens = tokens.concat(extra); ih = intents(tokens); }
+    var known = 0; tokens.forEach(function (w, i) { var fw = fold(w); if (!STOPS[fw] && fw.length > 2 && DF[term(w)]) known++; });
+    var unk = 0; tokens.forEach(function (w) { var fw = fold(w); if (!STOPS[fw] && fw.length > 2 && !DF[term(w)]) unk++; });
+    if (!ih.length && ((extra.length && known <= extra.length) || (unk && known <= unk))) return { type: 'none', fixes: [] };
+    var sc = bm25(qt), boost = {}, acil = null;
+    ih.forEach(function (h) {
+      if (h.n.acil && (!acil || h.n.acil === '114')) acil = h.n.acil === '114' ? '114' : (acil || '112');
+      h.n.ids.forEach(function (id, k) { var v = [14, 6, 3.5, 2][k] * Math.pow(h.w, 1.3), o = boost[id] || [0, 0]; boost[id] = [Math.max(o[0], v), o[1] + v]; });
+    });
+    for (var bk in boost) boost[bk] = boost[bk][0] + 0.35 * (boost[bk][1] - boost[bk][0]);
+    var maxb = 0; for (var i2 = 0; i2 < NDOC; i2++) if (sc[i2] > maxb) maxb = sc[i2];
+    var res = A.map(function (a, i) {
+      var s = sc[i] + (boost[a.id] || 0) * Math.max(1, maxb / 6);
+      if (SKIPCAT[a.cat] && !boost[a.id]) s *= 0.3;
+      return { a: a, s: s, b: boost[a.id] || 0 };
+    }).filter(function (r) { return r.s > 0; }).sort(function (x, y) { return y.s - x.s; });
+    if (!res.length) return { type: 'none', fixes: fixes };
+    var top = res[0], conf = top.b > 0 || (res.length === 1) || (top.s > 6 && top.s > 1.25 * (res[1] ? res[1].s : 0));
+    if (!conf && top.s < 3.5) return { type: 'choose', list: res.slice(0, 5).map(function (r) { return r.a.id; }), fixes: fixes, acil: acil };
+    last = top.a.id;
+    var sq = qt.slice();
+    var aft = /(^| )(bitti|geçti|gecti|sonra|sonrası|sonrasi|durdu|after|over|stopped|ended|afterwards)( |$)/.test(lq);
+    if (!aft && /(^| )(oldu|oluyor|sallanıyor|sallaniyor|şu an|su an|şimdi|simdi|başladı|basladi|geliyor|çıktı|cikti|now|happening|just happened|is shaking|right now|started|coming)( |$)/.test(lq)) sq.push('sirasi', 'anind', 'olursa', 'during');
+    if (aft) sq.push('sonra', 'after');
+    var sec = pickSection(top.a, sq);
+    return {
+      type: 'answer', id: top.a.id, sec: sec, it: items(sec.html, 6), basit: BASIT[top.a.id] || '',
+      rel: res.slice(1, 8).filter(function (r) { return r.b > 0 || r.s > top.s * 0.5; }).sort(function (x, y) { return (y.b > 0) - (x.b > 0); }).slice(0, 3).map(function (r) { return r.a.id; }),
+      fixes: fixes, acil: acil, unsure: !conf
+    };
+  }
+  return { init: init, ask: ask, byId: function (id) { return BYID[id]; }, esc: esc, ACIL: function () { return ACIL; }, reset: function () { last = null; lastQ = ''; } };
+})();
+
+/* Sohbet ekranı */
+var ASISTAN_UI = (function () {
+  var box, log, inp, opt, T;
+  function el(h) { var d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; }
+  function add(node) { log.appendChild(node); setTimeout(function () { log.scrollTo({ top: node.offsetTop - log.offsetTop - 8, behavior: 'smooth' }); }, 30); return node; }
+  function me(t) { add(el('<div class="asm me"><div class="asbub">' + ASISTAN.esc(t) + '</div></div>')); }
+  function bot(h) { return add(el('<div class="asm bot"><div class="asbub">' + h + '</div></div>')); }
+  function chip(id, label) { var a = ASISTAN.byId(id); return '<button class="asc" data-open="' + id + '">' + ASISTAN.esc(label || a.t) + '</button>'; }
+  function qchip(q) { return '<button class="asc q" data-ask="' + ASISTAN.esc(q) + '">' + ASISTAN.esc(q) + '</button>'; }
+  function acil(k) {
+    if (!k) return '';
+    var m = ASISTAN.ACIL()[k], num = k === '114' ? '114' : '112';
+    return '<div class="asacil"><span>⚠️ ' + ASISTAN.esc(m) + '</span><a href="tel:' + num + '">📞 ' + num + '</a></div>';
+  }
+  function fixes(f) {
+    if (!f || !f.length) return '';
+    return '<div class="asfix">' + T.fixed + ' ' + f.map(function (x) { return '<b>' + ASISTAN.esc(x[1]) + '</b>'; }).join(', ') + '</div>';
+  }
+  function render(r, q) {
+    if (!r) return;
+    if (r.type === 'small') {
+      var h = T.small[r.key];
+      if (r.key === 'selam' || r.key === 'kim') h += '<div class="aschips">' + T.starters.slice(0, 4).map(qchip).join('') + '</div>';
+      return bot(h);
+    }
+    if (r.type === 'open') { opt.open(r.id); return; }
+    if (r.type === 'none') {
+      return bot(fixes(r.fixes) + T.none + '<div class="aschips">' + T.starters.slice(0, 6).map(qchip).join('') + '</div>');
+    }
+    if (r.type === 'choose') {
+      return bot(acil(r.acil) + fixes(r.fixes) + T.choose + '<div class="aschips col">' + r.list.map(function (id) { return chip(id); }).join('') + '</div>');
+    }
+    var a = ASISTAN.byId(r.id), it = r.it, h2 = '';
+    h2 += acil(r.acil) + fixes(r.fixes);
+    h2 += '<div class="asttl">' + (r.unsure ? T.maybe : T.found) + '</div>';
+    h2 += '<div class="ascard"><div class="ash">' + ASISTAN.esc(a.t) + '</div>';
+    var showBasit = r.basit && r.sec.def;
+    if (showBasit) h2 += '<div class="asbasit"><b>' + T.basit + '</b> ' + ASISTAN.esc(r.basit) + '</div>';
+    if (r.sec.h && !(r.sec.def && r.sec.i > 0 && false)) h2 += '<div class="assec">' + ASISTAN.esc(r.sec.h) + '</div>';
+    if (it.list) h2 += '<' + it.list + ' class="asli">' + it.li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</' + it.list + '>' + (it.more ? '<div class="asmore">' + T.more + '</div>' : '');
+    else if (it.txt && !showBasit) h2 += '<p>' + ASISTAN.esc(it.txt) + '</p>';
+    if (opt.steps && opt.steps[r.id]) h2 += opt.steps[r.id];
+    h2 += '<button class="asopen" data-open="' + r.id + '">' + T.open + ' ›</button></div>';
+    if (r.rel.length) h2 += '<div class="asttl">' + T.rel + '</div><div class="aschips col">' + r.rel.map(function (id) { return chip(id); }).join('') + '</div>';
+    return bot(h2);
+  }
+  function send(q) {
+    q = (q || inp.value).trim(); if (!q) return;
+    inp.value = ''; me(q);
+    var r = ASISTAN.ask(q);
+    var tp = add(el('<div class="asm bot"><div class="asbub typing"><i></i><i></i><i></i></div></div>'));
+    setTimeout(function () { tp.remove(); render(r, q); }, 380);
+  }
+  function mount(container, o) {
+    opt = o; T = o.T; box = container;
+    box.innerHTML = '<div class="asbox"><div class="aslog"></div><form class="asform"><input type="text" placeholder="' + T.ph + '" autocomplete="off" enterkeyhint="send"><button type="submit" aria-label="' + T.send + '">➤</button></form></div>';
+    log = box.querySelector('.aslog'); inp = box.querySelector('input');
+    box.querySelector('form').onsubmit = function (e) { e.preventDefault(); send(); };
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-open],[data-ask]'); if (!b) return;
+      if (b.dataset.open) opt.open(b.dataset.open); else send(b.dataset.ask);
+    });
+    bot(T.hello + '<div class="asnote">' + T.note + '</div><div class="aschips">' + T.starters.map(qchip).join('') + '</div>');
+  }
+  return { mount: mount, send: send };
+})();
+
+
+(function(){
+var L={"bar": ["Ana sayfa", "Asistan", "Acil", "Takip et", "Ayarlar"], "tAs": "💬 Asistan", "tAcil": "🆘 Acil", "tSos": "📱 Bizi takip et", "tSet": "⚙️ Ayarlar", "call112": "Acil çağrı", "call114": "Zehir danışma", "call112s": "Ambulans, itfaiye, polis", "call114s": "Zehirlenmede", "tools": "Acil araçlar", "crit": "Hemen aç", "allTools": "Tüm acil araçlar ›", "kart": ["kartim", "🪪", "Acil durum kartım", "Kan grubu, ilaçlar, yakın telefonları"], "acilNote": "Telefonun kilitliyken de acil arama yapabilirsin. Konuşamıyorsan bile hattı açık tut, ekip konumunu bulmaya çalışır.", "sosInfo": "Hayatta kalma ipuçlarını kısa videolarla paylaşıyoruz. Bizi takip etmek için bir hesaba dokun.", "net": "🌐 Bu sayfadaki bağlantılar internet ister. Rehberin geri kalanı internetsiz çalışır.", "share": "📤 Uygulamayı paylaş", "rate": "⭐ Uygulamayı değerlendir", "shareText": "Hayatta Kalma Rehberi: İnternetsiz çalışan ücretsiz hayatta kalma rehberi.", "copied": "Bağlantı kopyalandı", "about": "Hakkında", "ver": "Sürüm", "lic": "Kaynaklar, telif ve lisans", "gloss": "Terimler sözlüğü"}, AS={"N": [[["yandı", "yanık", "yanığ", "yanmış", "haşlan", "kaynar su", "sıcak su dökül", "yağ sıçra", "ütü değ", "elimi yak", "ateş değ"], ["yanik", "gunes-yanigi", "carpma"], null], [["yanıyor üst", "giysi tutuş", "üstü tutuş", "elbise yan"], ["yanik", "ev-yangini"], "112"], [["boğaz kaç", "boğazına kaç", "lokma kaç", "yemek kaçtı", "boğulu yemek kaç", "boğazına bir şey", "nefes alamı", "nefesi kesil", "tıkan", "heimlich", "yutkun", "boğulu yemek", "kılçık"], ["bogulma", "kpr"], "112"], [["kalp masaj", "kalbi dur", "nefes almıyor", "kalbi atmıyor", "nabız yok", "nefes yok", "kpr", "cpr", "suni solunum", "canlandırma", "kalp dur"], ["kpr", "ilk-kontrol", "koma"], "112"], [["bayıl", "bilinci kapa", "bilinçsiz", "kendinde değil", "ayılmıyor", "cevap vermiyor", "tepki vermiyor", "uyanmıyor"], ["ilk-kontrol", "koma", "kpr"], "112"], [["kanıyor", "kanama", "kan akıyor", "kan fışkır", "elim kesil", "parmağım kesil", "kestim", "kesik", "derin kesik", "turnike", "kan durmuyor", "kanı durdur"], ["kanama", "yara", "yara-kapatma"], null], [["kan fışkır", "kan durmuyor", "çok kan", "kol koptu", "bacak koptu", "uzuv"], ["kanama", "sok"], "112"], [["kurşun", "şarapnel", "vuruldu", "silah yara"], ["sav-yarali", "kanama"], "112"], [["yara", "sıyrık", "iltihap", "mikrop kap", "cerahat", "dikiş at", "kelebek bant"], ["yara", "yara-kapatma", "has-tetanoz"], null], [["şişti", "şişlik", "şişmiş", "düştü kol", "düştü ayak", "kırık", "kemik kırıl", "kolu kırıl", "bacağı kırıl", "kırdım", "çıkık", "burkul", "burktum", "incindi", "atel", "bilek", "bileğ"], ["kirik", "ilk-sargi"], null], [["askı", "sargı", "bandaj", "sarmak"], ["ilk-sargi", "kirik"], null], [["şok", "soğuk terle", "beti benzi", "solgun"], ["sok", "kanama"], "112"], [["kalp kriz", "göğüs ağrı", "göğs ağrı", "göğsüm ağrı", "kalbim ağrı", "kalp ağrı", "kol uyuş"], ["ilk-kalp", "kpr"], "112"], [["felç", "inme", "yüzü kay", "ağzı kay", "konuşamıyor", "dili dolaş", "bir tarafı tutmuyor"], ["ilk-kalp"], "112"], [["havale", "nöbet", "sara", "kasıl", "epilep", "titreyerek"], ["ilk-nobet", "cocuk-ates"], "112"], [["şeker düş", "şekeri düş", "hipoglisemi", "diyabet", "insülin", "şeker hasta"], ["ilk-nobet", "kronik"], null], [["alerjim var", "alerjisi var", "alerji", "anafilaksi", "kurdeşen", "boğazı şiş", "dili şiş", "yüzü şiş", "epipen", "adrenalin kalem"], ["ilk-alerji", "sokma"], "112"], [["astım", "hırıltı", "nefes darlığı", "fısfıs", "inhaler"], ["ilk-alerji", "psi-nefes"], "112"], [["zehirlen", "zehir içti", "zehir yuttu", "yuttu", "yutmuş", "içmiş deterjan", "deterjan yut", "ilaç içti", "ilaç yuttu", "pil yuttu", "çamaşır suyu iç", "kimyasal iç", "deterjan iç", "yanlış ilaç"], ["ilk-zehir", "kim-ev", "bit-komur"], "114"], [["karbonmonoksit", "karbon monoksit", "soba zehir", "soba çarp", "şofben", "mangal kömür", "baş ağrısı soba"], ["ilk-zehir", "ins-baca", "ev-isinma"], "112"], [["mantar yedi", "mantar zehir", "mantar yedik", "mantardan"], ["mantar", "ilk-zehir"], "114"], [["mantar topla", "mantar yenir", "hangi mantar", "mantar"], ["mantar", "yenen-bitki"], null], [["yılan", "engerek", "akrep", "arı sok", "arı soktu", "böcek sok", "örümcek", "kene", "eşek arı", "sokuldu", "soktu"], ["sokma", "ilk-alerji"], null], [["köpek saldır", "saldırgan", "köpek kovala", "köpek ısır", "kedi ısır", "ısırdı", "kuduz", "ayı=", "ayıya", "kurt=", "kurtlar", "yaban domuz", "saldırgan köpek"], ["sav-hayvan", "has-tetanoz", "yara"], null], [["ishal", "kusma", "kusuyor", "sıvı kayb", "susuz kal", "ors", "tuzlu şekerli su", "karın ağrı"], ["ishal", "has-sro", "has-kolera"], null], [["ateşi var", "ateşi çık", "ateş düşür", "ateşlen", "yüksek ateş", "ateşim", "ateşi yüksel", "ateş 38", "ateş 39", "ateş 40", "ateşi 38", "ateşi yüksek", "ateşi 39", "ateşi 40", "titreme ateş"], ["has-ates", "cocuk-ates", "ilk-vital"], null], [["bebeğin ateş", "bebek ateş", "çocuğun ateş", "çocuk ateş", "çocuğum ateş"], ["cocuk-ates", "has-ates"], null], [["gözüne kimyasal", "gözüme kimyasal", "göze kimyasal", "gözüne", "göze kaç", "gözü yan", "göz yara", "gözüme"], ["goz", "goz-kulak"], null], [["gözlük", "kulak ağrı", "kulağı", "duyamıyor"], ["goz-kulak", "gozluk"], null], [["diş ağrı", "dişim ağrı", "diş kırıl", "diş düş", "dolgu düş", "apse"], ["dis", "bit-karanfil", "hij-dis"], null], [["su topla", "kabarcık", "ayağım", "ayak yara", "nasır"], ["ayak", "goc-yuruyus"], null], [["nabız", "tansiyon", "ateş ölç", "solunum say", "derece"], ["ilk-vital", "kronik"], null], [["ilaç çanta", "ecza dolab", "ilk yardım çanta", "hangi ilaç"], ["ilac-cantasi", "ilac-omur"], null], [["son kullanma", "tarihi geç", "raf ömr", "ilaç bozul"], ["ilac-omur", "yiyecek-stok"], null], [["çok yaralı", "triyaj", "kime önce"], ["triyaj", "ilk-kontrol"], "112"], [["yan yat", "koma pozisyon", "kusmuk", "derlenme"], ["koma", "ilk-kontrol"], null], [["yaralı var", "kaza oldu", "kaza geçir"], ["ilk-kontrol", "triyaj"], "112"], [["ilk yardım"], ["ilk-kontrol", "ilac-cantasi"], null], [["elektrik çarp", "cereyan çarp", "çarpıldı", "akım çarp"], ["carpma", "kpr"], "112"], [["donuyor", "dondum", "hipotermi", "üşüyorum", "üşüyor", "titriyor", "soğuk", "buz gibi", "donma"], ["hipotermi", "isi-kaybi", "donma-onleme"], null], [["parmak don", "kulak don", "uyuşma soğuk", "morarmış parmak"], ["donma-onleme", "hipotermi"], null], [["güneş çarp", "sıcak çarp", "sıcaktan bayıl", "bunalım sıcak", "çok sıcak", "sıcak hava", "sıcakta"], ["sicak", "sicak-hava", "serinleme"], null], [["güneş yanığ", "güneşte yandı", "derim yandı güneş"], ["gunes-yanigi", "yanik"], null], [["hamile sancı", "doğum", "doğuruyor", "doğurmak üzere", "suyu geldi", "sancı başla", "sancısı başla", "doğum başla", "sancı"], ["dogum", "hamile"], "112"], [["hamile", "gebe"], ["hamile", "dogum"], null], [["bebek mama", "bebek besle", "emzir", "anne sütü", "mama yok"], ["bebek-beslenme", "bebek-bez"], null], [["bez=", "bezi", "pişik"], ["bebek-bez", "regl"], null], [["regl", "adet dönem", "adetim", "ped=", "hijyenik ped"], ["regl", "hij-vucut"], null], [["yaşlı", "yatalak", "yaşlıya bakım"], ["yasli", "kronik"], null], [["engelli", "tekerlekli sandalye", "görme engel", "işitme engel"], ["engelli", "hab-isitme"], null], [["ilaçlarım bitti", "ilacım bitti", "tansiyon ilac", "kronik", "kalp hasta"], ["kronik", "ilac-omur"], null], [["öldü", "cenaze", "ölü", "vefat"], ["cenaze", "psi-yas"], null], [["tetanoz", "paslı", "çivi bat"], ["has-tetanoz", "yara"], null], [["grip", "öksür", "nezle", "boğaz ağrı", "zatürre", "soğuk algınl"], ["has-solunum", "has-ates"], null], [["salgın", "bulaşıcı", "kolera", "tifo", "karantina", "tecrit", "maske"], ["has-korunma", "has-bakim", "has-maske"], null], [["uyuz", "kaşıntı", "bit=", "bitlen", "pire", "tahtakurusu"], ["has-uyuz", "bit"], null], [["panik", "kalbim çarp", "korkuyorum", "çok korktum", "nefesim daral", "sakinleş", "kaygı", "endişe"], ["panik", "psi-nefes", "stres"], null], [["uyuyamıyor", "uykusuz", "uyku"], ["psi-uyku", "uyku-duzen"], null], [["yas=", "yastayım", "kayıp acı", "çok üzgün"], ["psi-yas", "psi-uzman"], null], [["travma", "kabus", "aklımdan çıkmıyor", "sürekli hatırl"], ["travma", "psi-uzman"], null], [["çocuğa nasıl anlat", "çocuk korkuyor", "çocuğum korkuyor", "çocukla konuş"], ["cocukla-konusmak", "psi-cocuk-tepki"], null], [["moral", "umutsuz", "bunaldım", "dayanamıyorum", "stres"], ["stres", "psi-beceri", "psi-uzman"], null], [["deprem", "sarsıntı", "zelzele", "yer sallan", "artçı"], ["deprem", "ins-hasar", "seh-bina"], null], [["enkaz", "göçük altı", "mahsur kaldım", "altında kaldım", "altında kaldı"], ["deprem", "sinyal", "arama-kurtarma"], "112"], [["içeri girelim", "içeri gir", "bina hasar", "çatlak", "eve girebilir", "evime gir", "eve gir", "eve dön", "binaya gir", "eve girmek güvenli", "hasar tespit", "kolon", "bina sağlam", "bina güvenli"], ["ins-hasar", "seh-bina", "ins-destek"], null], [["yangın", "ev yan", "duman", "yangın çık", "alev"], ["ev-yangini", "orman-yangini", "kim-fabrika"], "112"], [["yağ yan", "tava yan", "tencere yan", "yağ tutuş", "tava tutuş", "tavada alev", "tavada yağ", "yağ alev", "kızartma yan"], ["yag-yangini", "ev-yangini"], null], [["yangın söndür", "tüp söndür", "söndürücü"], ["ev-yangini", "yag-yangini"], null], [["orman yangın", "ormanda yangın", "yangın orman"], ["orman-yangini"], "112"], [["sel=", "selde", "sele", "su bask", "taşkın", "dere taştı", "ev su bas"], ["sel", "arac-acil"], null], [["fırtına", "hortum", "dolu=", "kasırga", "şiddetli rüzgar"], ["firtina", "yildirim"], null], [["yıldırım", "şimşek", "gök gürül"], ["yildirim", "firtina"], null], [["heyelan", "toprak kay", "kaya düş"], ["heyelan", "yamac"], null], [["tsunami", "deniz çekil", "dev dalga"], ["tsunami", "deprem"], null], [["çığ"], ["cig", "kar-hareket"], null], [["savaş", "bomba", "hava saldırı", "siren", "füze", "drone", "bombardıman"], ["savas", "siginak-tur", "sav-patlama"], null], [["sığınak", "sığın", "nereye saklan"], ["siginak-tur", "siginak-ev", "siginak-bodrum"], null], [["sığınak hazırla", "sığınak yap", "sığınak kur", "evde sığınak", "sığınak oda"], ["siginak-ev", "siginak-bodrum", "siginak-liste"], null], [["nükleer", "atom bomb", "radyasyon", "serpinti", "çernobil", "mantar bulut", "radyoaktif"], ["nuk-an", "nuk-serpinti", "radyasyon"], null], [["iyot", "potasyum iyodür"], ["nuk-iyot", "nuk-santral"], null], [["kimyasal", "gaz sızın", "klor", "amonyak", "zehirli gaz"], ["kim-sizinti", "kim-guvenli-oda", "kim-klor"], "112"], [["gaz kok", "doğalgaz kaç", "tüp kaç", "gaz kaçağı", "gaz kaçak"], ["kim-dogalgaz"], "112"], [["civa", "termometre kırıl", "ampul kırıl"], ["kim-civa"], null], [["mayın", "patlamamış", "bomba buldum"], ["sav-mayin"], "112"], [["kontrol nokta", "silahlı", "asker durdur"], ["sav-kontrol", "sav-catisma"], null], [["tahliye", "evden kaç", "evi terk", "hemen çıkmam"], ["sav-tahliye", "liste-5dk", "canta"], null], [["göç", "yaya git", "uzun yol yürü", "yürüyerek"], ["goc-plan", "goc-yuruyus", "goc-yuk"], null], [["sınır", "mülteci", "kamp=", "kampta"], ["goc-sinir", "goc-kamp"], null], [["belge", "kimlik kart", "pasaport", "tapu", "evrak"], ["goc-belge", "kart-ac"], null], [["afet çanta", "deprem çanta", "acil çanta", "çantaya ne", "72 saat"], ["canta", "liste-ev", "arac-kit"], null], [["hazırlık", "önceden ne", "stok yap", "ne almalı"], ["liste-ev", "canta", "yiyecek-stok"], null], [["öncelik", "ilk ne yap", "önce ne yap", "nereden başla", "3 kural", "üçler kural"], ["oncelik", "ilk-kontrol"], null], [["yağma", "hırsız", "ev güvenliğ", "kapı kilit"], ["sav-ev", "sav-farkindalik"], null], [["su arıt", "suyu temizle", "su temizle", "suyu nasıl iç", "içme suyu yap", "su kaynat", "suyu iç", "içilir mi su", "su güvenli", "klor tablet", "çamaşır suyu ile su"], ["su-aritma", "filtre", "su-saklama"], null], [["su yok", "su bul", "suyum bitti", "susadım", "susuz", "su nerede"], ["su-bulma", "seh-gizli-su", "gunes-damitici"], null], [["filtre", "süz"], ["filtre", "su-aritma"], null], [["yağmur suyu", "su topla", "su biriktir"], ["yagmur-depo", "su-saklama"], null], [["su sakla", "su depola", "bidon su", "su ne kadar"], ["su-saklama", "yiyecek-stok"], null], [["kuyu"], ["kuyu", "pompa"], null], [["deniz suyu", "tuzlu su iç"], ["gunes-damitici", "kmy-tuz", "bot"], null], [["ateş yak", "ateşi yak", "kamp ateş", "ateş nasıl", "odun yak"], ["ates-temel", "ates-dizilim", "ates-kav"], null], [["çakmağ yok", "çakmağım yok", "kibritim yok", "kibrit ıslan", "kibrit yok ateş", "kibritsiz ateş", "kibrit yok", "kibritsiz", "çakmak yok", "çakmaksız", "çakmaksız ateş", "sürtünme", "çakmak taş", "yay matkab"], ["ates-yontem", "ates-kav"], null], [["ıslak odun", "yağmurda ateş", "karda ateş", "odun ıslak"], ["ates-islak", "tuy-cubuk"], null], [["ısın", "evde ısın", "kalorifer yok", "doğalgaz yok", "soba yok", "ev soğuk", "ısıtma"], ["ev-isinma", "isi-kaybi", "soba"], null], [["soba", "ocak yap"], ["soba", "ins-baca", "odun-sec"], null], [["barınak", "çadır", "branda", "dışarıda uyu", "gece geçir", "sığınacak yer"], ["barinak-kurma", "branda-sekil", "goc-kamp"], null], [["kar mağara", "kar oyu", "karda barın", "kar barın", "iglo"], ["kar-barinagi", "barinak-kurma"], null], [["uyku tulum", "soğukta uyu", "yatak"], ["uyku-duzen", "yatak-rulosu"], null], [["giysi", "ne giy", "katman", "mont="], ["dag-giyim", "giysi"], null], [["yolumu bul", "yolumu kaybet", "yolu bulamı", "kayboldum", "kayboldu", "yolu kaybet", "yolumu kaybet", "kayıp", "nerdeyim", "neredeyim"], ["orman-kaybolma", "kayip-karar", "sinyal"], null], [["yön bul", "yönü bul", "kuzey", "güney", "doğu=", "doğuyu", "batı=", "batıyı", "yönümü"], ["golge", "yildiz", "pusula-kullan", "kucuk-isaret"], null], [["pusula"], ["pusula-kullan", "pusula-yap"], null], [["saatle yön", "saat ile yön", "saatle", "saat ile", "kol saat", "akrep yelkovan"], ["saat", "yildiz"], null], [["kutup yıldız", "yıldızlar", "gece yön"], ["yildiz"], null], [["harita"], ["harita-okuma", "harita-tr", "harita-dunya"], null], [["konum", "koordinat", "gps"], ["hab-konum", "sinyal"], null], [["yardım çağır", "işaret ver", "helikopter", "kurtarıl", "sos", "beni bul"], ["sinyal", "arama-kurtarma", "hab-ses"], null], [["telefon çekmiyor", "şebeke yok", "hat yok", "arayamıyorum", "mesaj gitmiyor", "şebeke"], ["hab-sebeke", "hab-mesh", "telsiz"], null], [["internet yok", "internetsiz", "bluetooth"], ["hab-mesh", "hab-sebeke"], null], [["telsiz", "pmr", "walkie", "frekans", "kanal"], ["telsiz", "hab-telsiz-kural", "amator"], null], [["radyo yap", "kristal radyo", "pilsiz radyo"], ["radyo", "radyo-dinleme"], null], [["radyo"], ["radyo-dinleme", "radyo"], null], [["mors"], ["mors", "isik-haber"], null], [["ailemi bul", "ailemle buluş", "aileme ulaş", "buluşma nokta", "aile plan"], ["aile-iletisim", "hab-cocuk"], null], [["sahte", "dolandır", "yalan haber"], ["hab-yanlis", "radyo-dinleme"], null], [["düdük"], ["hab-ses", "sinyal"], null], [["elektrik kesil", "elektrik yok", "elektrikler git", "cereyan yok", "karanlıkta kaldık"], ["elektrik-kesinti", "en-oncelik", "isik"], null], [["powerbank", "taşınabilir şarj", "şarj", "telefon bit", "telefonum bit", "pil bit", "şarjım", "batarya bit", "telefonu şarj"], ["en-oncelik", "sarj", "en-tasarruf"], null], [["güneş panel", "solar"], ["en-gunes", "gunes", "gunes-bakim"], null], [["elektrik üret", "dinamo", "alternatör"], ["en-secim", "dinamo", "jenerator"], null], [["jeneratör"], ["jenerator", "en-secim"], null], [["akü"], ["aku", "en-mal-aku", "arac-takviye"], null], [["rüzgar türbin", "rüzgarla elektrik"], ["en-ruzgar", "ruzgar"], null], [["limon pil", "patates pil"], ["limon"], null], [["fener", "mum=", "mumu", "ışık yok", "aydınlat", "kandil"], ["isik", "mum", "siginak-isik"], null], [["kablo", "tel=", "teli"], ["kablo-bulma", "kesit", "ekleme"], null], [["multimetre", "avometre", "volt ölç"], ["multimetre", "elk-temel"], null], [["yemek yok", "yemek bitti", "yemeğ bitti", "yemeğimiz", "yiyecek bitti", "erzak bitti", "açım", "aç kaldık", "yiyecek bul", "yiyecek yok", "ne yiyebilir"], ["seh-su-yiyecek", "yenen-bitki", "oncelik"], null], [["yenir", "yenebilir", "yenen bitki", "bitki yen", "yabani ot", "ot topla", "otlar"], ["yenen-bitki", "bitki-kural", "karisan"], null], [["zehirli bitki", "zehirli ot", "baldıran", "zehirli mi"], ["zehirli-bitki", "karisan", "bitki-kural"], null], [["meyve", "böğürtlen", "yemiş", "alıç", "kuşburnu"], ["yenen-meyve", "bit-kusburnu"], null], [["böcek ye", "solucan ye"], ["bocek", "hayvan-genel"], null], [["balık tut", "olta", "balık"], ["olta", "balik", "cukur-tuzak"], null], [["tuzak"], ["tuzak-ilke", "tuzak", "ilmek-tuzak"], null], [["konserve yap", "kavanoz"], ["konserve", "yiyecek-stok"], null], [["stok", "erzak", "kiler", "konserve"], ["yiyecek-stok", "bes-stok", "konserve"], null], [["buzdolabı yok", "yiyecek bozul", "elektriksiz sakla", "et sakla", "yiyecek sakla"], ["serinleme", "mahzen", "kurutma"], null], [["kurut"], ["kurutma", "kurutucu", "tah-kurutma"], null], [["ekmek", "maya=", "mayala", "un=", "unu"], ["ekmek", "tah-un"], null], [["tarif", "ne pişir", "yemek yap"], ["stok-tarif", "az-yakit", "ates-pisirme"], null], [["pişir", "yemek pişir", "ocak yok", "tüp yok"], ["az-yakit", "ates-pisirme", "gunes-ocagi"], null], [["vitamin", "beslen", "protein", "kalori"], ["bes-ihtiyac", "bes-vitamin", "bes-protein"], null], [["küflü", "küf"], ["tah-kuf", "yiyecek-stok"], null], [["tuvalet", "tuvalet yok", "lavabo"], ["tuvalet", "kuru-tuvalet", "fosseptik"], null], [["el yıka", "sabun yok", "temizlik"], ["el-yikama", "hij-tippy", "sabun"], null], [["banyo", "duş=", "duşa", "duş al", "yıkan"], ["hij-vucut", "hij-sac"], null], [["çöp"], ["cop", "hij-atik"], null], [["fare", "sinek", "haşere"], ["hij-hasere", "tah-zararli"], null], [["sabun yap"], ["sabun", "kul"], null], [["çamaşır"], ["camasir", "hij-grisu"], null], [["bebek boğul", "bebeğim boğul", "çocuk boğul", "çocuğum boğul", "boğuluyor"], ["bogulma", "bogulana-yardim", "kpr"], "112"], [["boğuluyor su", "boğulan", "suda boğul", "denizde boğul", "suda çırpın", "suya düş", "denize düş", "göle düş", "havuza düş", "suda kurtar", "suya düşen kurtar"], ["bogulana-yardim", "yuzme", "kpr"], "112"], [["yüzme bilm", "suda kal", "su üstünde kal", "batıyorum"], ["yuzme", "akinti", "soguk-su"], null], [["akıntı", "dalga çek"], ["akinti", "yuzme"], null], [["buz kırıl", "buza düş", "buzlu göl"], ["buz", "soguk-su"], "112"], [["soğuk su"], ["soguk-su", "hipotermi"], null], [["dere geç", "nehir geç", "ırmak geç", "karşıya geç"], ["dere-gecis", "sal"], null], [["denizanası", "deniz kestane", "trakonya"], ["deniz-canli"], null], [["araç suya", "araba suya", "arabayla suya", "araç batı"], ["suya-dusen"], "112"], [["dağda", "zirve", "tırman", "yükseklik", "baş dönme dağ"], ["yukseklik", "yamac", "dag-giyim"], null], [["çöl", "kurak"], ["col", "sicak-hava"], null], [["kar körlü", "gözler kamaş"], ["kar-korlugu"], null], [["buzda yürü", "kayıyor buz"], ["buz", "kar-hareket"], null], [["arabada kal", "araçta kal", "arabada mahsur", "araba bozul", "araç bozul", "yolda kaldım", "yolda kaldık", "arıza"], ["arac-acil", "arac-bakim", "arac-kit"], null], [["karda mahsur", "karda kaldım", "kar yolda", "karda kaldık"], ["karda-mahsur", "arac-kit"], null], [["lastik pat", "lastik değiş", "patlak lastik"], ["lastik", "lastik-yama"], null], [["akü bitti", "araba çalışmıyor", "takviye"], ["arac-takviye", "aku"], null], [["fren"], ["arac-acil"], "112"], [["benzin", "yakıt", "mazot"], ["yakit", "jenerator"], null], [["düğüm", "ip bağ", "bağ at", "nasıl bağla"], ["dugum-secim", "dugum-camadan", "dugum-izbarco"], null], [["yük bağla", "yükü sabitle", "çadır ipi gerg"], ["dugum-kamyoncu", "dugum-gergi"], null], [["ip yap", "ip bitti", "sicim"], ["ip-yapimi", "dok-lif"], null], [["tamir", "onar", "bozuldu", "yırtıl", "delindi"], ["tamir-canta", "gecici-onarim", "yapistirma"], null], [["yapıştır", "yapıştırıcı", "zamk"], ["yapistirma", "zamk"], null], [["bıçak", "bile"], ["bileme", "bicak-guvenligi", "bicak-secimi"], null], [["telefon ıslan", "telefon suya", "şarj girişi"], ["telefon-bakim"], null], [["cam kırıl", "pencere kırıl"], ["ins-cam", "ins-kapi"], null], [["çatı ak", "damdan su", "su sızıyor"], ["ins-cati-onarim", "ins-sizdirmazlik"], null], [["dikiş", "yama=", "yamala"], ["dikis", "kumas-ekipman"], null], [["ayakkabı"], ["ayakkabi", "ayak"], null], [["bisiklet"], ["bisiklet", "mak-pedal"], null], [["sebze ek", "bahçe", "tohum", "fide", "ne ekeyim", "ekim zaman"], ["bah-kolay", "bah-takvim", "bah-fide"], null], [["tavuk", "kümes", "yumurta"], ["tavuk", "kumes", "yumurta-saklama"], null], [["keçi", "koyun", "inek", "süt sağ"], ["keci-koyun", "inek", "sagim"], null], [["arı=", "arıcı", "kovan", "bal="], ["ari", "bit-bal"], null], [["hayvanım hasta", "koyunum", "ineğim", "hayvan hasta", "veteriner"], ["vet-muayene", "vet-acil", "vet-ciftlik"], null], [["kedim", "köpeğim", "evcil hayvan", "kedi", "köpek"], ["vet-ilk", "evcil-afet"], null], [["bitki çay", "şifalı", "doğal ilaç", "bitkisel"], ["bit-ilke", "bit-uyari", "bit-tablo"], null], [["ağrı kesici yok", "ağrı kesici", "başım ağrı", "baş ağrı"], ["ilac-cantasi", "bit-sogut"], null], [["kart=", "kartı", "acil durum kart", "kan grub"], ["kart-ac", "hab-cocuk"], null], [["kontrol liste", "liste"], ["liste-ev", "liste-5dk", "liste-aylik"], null], [["mahalle", "komşu", "grup"], ["mahalle", "grup", "is-bolumu"], null], [["takas", "para geçmiyor", "değerli eşya"], ["takas-deger", "takas-kural"], null], [["terim", "ne demek", "anlamı"], ["terimler"], null], [["kaynak", "kaynakça"], ["kaynaklar"], null], [["kafasını çarp", "başını çarp", "kafa travma", "kafası yarıl", "başı kanıyor", "başından kan", "beyin sars", "kafası"], ["ilk-kontrol", "koma", "kanama"], "112"], [["yüksekten düş", "çatıdan düş", "merdivenden düş", "kımıldamıyor", "boynu", "omurilik", "belini kıpırdat"], ["ilk-kontrol", "kirik", "koma"], "112"], [["nefes almakta zorlan", "nefes alırken zorlan", "nefesi daral", "nefes zorl", "morardı", "dudakları mor"], ["ilk-alerji", "ilk-kontrol", "kpr"], "112"], [["yıkıl", "altında insan", "altında kalan", "enkaz altında", "göçük"], ["arama-kurtarma", "deprem", "sinyal"], "112"], [["çocuğum kaybol", "çocuk kaybol", "çocuğumu bulamı", "kayıp çocuk"], ["hab-cocuk", "aile-iletisim"], "112"], [["et bul", "avlanmadan", "protein bul", "et yok"], ["hayvan-genel", "bes-protein", "bocek"], null], [["yemek yemedi", "yemek yemedik", "aç kal", "gündür aç", "günlerdir aç", "açlık"], ["oncelik", "seh-su-yiyecek", "bes-ihtiyac"], null], [["bozul", "yiyecek bozul", "yemek bozul", "kokmuş", "ekşimiş"], ["yiyecek-koruma", "serinleme", "kurutma"], null], [["bulaşık"], ["hij-mutfak", "el-yikama"], null], [["hastalık yayıl", "hastalık bulaş", "bulaşmasın", "mikrop kapma", "salgın olmasın"], ["has-korunma", "el-yikama", "has-maske"], null], [["soluk terli", "terli soluk", "soğuk terli", "kan kaybet", "çok kan kaybet"], ["sok", "kanama"], "112"], [["şeker ölç", "şekerim yüksel", "şeker yüksel"], ["kronik", "ilk-nobet"], null], [["ağlıyor", "ağlama", "depresyon", "kötü hissed", "çok mutsuz", "hiçbir şey yapmak istem"], ["psi-beceri", "stres", "psi-uzman"], null], [["kar arabada", "arabada kar", "kar yağıyor araba", "karda araba", "karda araç", "tipi araba"], ["karda-mahsur", "arac-kit"], null], [["şarj uza", "şarjı uza", "pil uza", "pili uza", "şarjı koru", "pili koru", "şarj idare"], ["en-tasarruf", "en-oncelik"], null], [["patlama", "infilak", "bomba patla"], ["sav-patlama", "savas", "ilk-kontrol"], "112"], [["silah ses", "çatışma", "kurşun ses"], ["sav-patlama", "sav-catisma"], null], [["kar erit", "kardan su", "kar ye", "buz erit"], ["su-bulma", "isi-kaybi"], null], [["idrar", "çiş iç"], ["su-bulma", "gunes-damitici"], null], [["çölde su", "çölde"], ["su-bulma", "col", "gunes-damitici"], null], [["hangi odun", "en iyi odun", "iyi yanan odun", "odun seç"], ["odun-sec", "ates-odun"], null], [["ateşi taşı", "ateş taşı", "ateşi sönmeden", "ateşi koru", "köz sakla"], ["ates-tasima", "ates-temel"], null], [["hangi hayvan yen", "hayvan yenir", "hangi hayvanlar"], ["hayvan-genel", "bocek"], null], [["tütsü", "balık tütsü", "et tütsü"], ["tuzlama", "et-urun"], null], [["pirinç böcek", "unda böcek", "bulgurda böcek", "tahıl böce", "erzak böce", "kurtlan"], ["tah-zararli", "tah-ambar"], null], [["insülin yok", "insülin bitti", "şeker hastası"], ["kronik", "ilk-nobet"], null], [["hamile kanama", "hamileyken kanama", "gebelikte kanama"], ["hamile", "dogum"], "112"], [["yosun", "doğadaki işaret", "karınca yuva"], ["kucuk-isaret", "golge"], null], [["hava tahmin", "yağmur yağacak mı", "yağmur gelecek", "bulut"], ["hava", "firtina"], null], [["savaş başladı", "savaş çıktı", "savaş çıkarsa"], ["savas", "oncelik", "siginak-tur"], null], [["göz yaşartıcı", "biber gaz"], ["kim-sizinti", "kim-arinma"], null], [["tsunami deprem", "depremden sonra tsunami", "deprem sonrası tsunami"], ["tsunami", "deprem"], null]], "ES": {"doktor": "tıbbi yardım hastane", "doktora": "tıbbi yardım hastane", "hastane": "tıbbi yardım", "ambulans": "tıbbi yardım 112", "kalp masajı": "kpr", "cpr": "kpr", "heimlich": "boğaza kaçması", "cereyan": "elektrik", "pilim": "pil", "şarjım": "şarj", "kesik": "yara kesik", "sıyrık": "yara", "fırın": "fırın", "su bitti": "su bulma", "enkaz": "enkaz deprem", "tuvaletim": "tuvalet", "doktor yok": "ilk yardım", "çocuğum": "çocuk", "bebeğim": "bebek", "eşim": "yetişkin"}, "ACIL": {"112": "Hayati tehlike varsa önce 112'yi ara.", "114": "Zehirlenmede 114 Ulusal Zehir Danışma Merkezi'ni ara. Kişi bilincini kaybettiyse ya da nefes almakta zorlanıyorsa 112'yi ara."}, "T": {"ph": "Ne olduğunu yaz… (ör. elim yandı)", "send": "Gönder", "hello": "Merhaba! Başına ne geldiğini ya da neyi merak ettiğini günlük dille yaz, rehberde sana en uygun bilgiyi bulayım.", "note": "🔌 İnternetsiz çalışır. Yalnızca rehberdeki kontrol edilmiş bilgileri gösterir, kendi başına bilgi uydurmaz. Doktorun ya da 112'nin yerini tutmaz.", "starters": ["Elim yandı", "Biri boğuluyor, yemek kaçtı", "Deprem oldu ne yapayım", "Suyu nasıl temizlerim", "Ormanda kayboldum", "Elektrik kesildi, telefonum bitiyor", "Yılan soktu", "Kibritsiz ateş nasıl yakılır"], "found": "Rehberde bunu buldum:", "maybe": "Tam emin olamadım, ama şu konu işine yarayabilir:", "basit": "Kısaca:", "more": "Devamı konunun içinde…", "open": "Konunun tamamını aç", "rel": "Bunlar da işine yarayabilir:", "choose": "Tam anlayamadım. Şunlardan biri mi?", "fixed": "Şöyle anladım:", "none": "Bu konuda rehberde bir bilgi bulamadım. Başka kelimelerle yazmayı dene ya da şunlardan birine bak:", "small": {"selam": "Merhaba! Ne oldu, nasıl yardımcı olayım?", "tesekkur": "Rica ederim. Geçmiş olsun, başka bir şey sormak istersen buradayım.", "kim": "Ben rehberin asistanıyım. Yazdığını rehberdeki konuların içinde arıyorum ve en uygun bilgiyi gösteriyorum. İnternet gerekmez. Yapay zekâ gibi cevap uydurmam, sadece rehberde yazanı gösteririm.", "nasil": "İyiyim, teşekkürler. Sen nasılsın, bir sorun var mı?"}}}, SOS=[["instagram", "Instagram", "@hayattakal.app", "https://www.instagram.com/hayattakal.app/", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/><\/svg>"], ["youtube", "YouTube", "@hayattakalmarehberin", "https://www.youtube.com/@hayattakalmarehberin", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"4\"/><path d=\"m10 9 5 3-5 3Z\" fill=\"currentColor\"/><\/svg>"], ["tiktok", "TikTok", "@hayattakal.app", "https://www.tiktok.com/@hayattakal.app", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3.5v11.2a3.7 3.7 0 1 1-3.2-3.7\"/><path d=\"M14 3.5c.5 2.6 2.4 4.3 5 4.5\"/><\/svg>"], ["facebook", "Facebook", "Hayatta Kalma Rehberi", "https://www.facebook.com/people/Hayatta-Kalma-Rehberi/61596986207050/", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.7l.4-3.2h-3.1V8.4c0-.9.3-1.6 1.6-1.6h1.6V4a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.3H8.6v3.2h2.7V21\"/><\/svg>"], ["x", "X (Twitter)", "@hayattakalmaapp", "https://x.com/hayattakalmaapp", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4l16 16M20 4 4 20\"/><\/svg>"]], PLAY="https://play.google.com/store/apps/details?id=com.drozayapps.hayattakal", CRIT=["kpr", "kanama", "bogulma", "deprem", "yanik", "ilk-zehir"], ICON={"home": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11.5 12 4l9 7.5\"/><path d=\"M5.5 10v9.5h13V10\"/><path d=\"M10 19.5v-5h4v5\"/><\/svg>", "chat": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 11.5c0 4.1-3.6 7.5-8 7.5-1.2 0-2.3-.2-3.3-.6L4 20l1.3-3.9C4.5 14.8 4 13.2 4 11.5 4 7.4 7.6 4 12 4s8 3.4 8 7.5Z\"/><\/svg>", "sos": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5v5.5\"/><circle cx=\"12\" cy=\"16.3\" r=\".4\" fill=\"currentColor\"/><\/svg>", "social": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"12\" r=\"2.6\"/><circle cx=\"17\" cy=\"6.5\" r=\"2.6\"/><circle cx=\"17\" cy=\"17.5\" r=\"2.6\"/><path d=\"m9.3 10.8 5.4-3M9.3 13.2l5.4 3\"/><\/svg>", "set": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.6 7.6 0 0 0-2.6-1.5L14.1 2.5h-4l-.4 2.5a7.6 7.6 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-.9a7.6 7.6 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.6 7.6 0 0 0 2.6-1.5l2.3.9 2-3.4-2-1.5Z\"/><\/svg>"}, VER="1.1.3";
+var STEPS={"deprem": "<div class=\"asstep\"><figure><img src=\"img/anim/deprem-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Çök<\/figcaption><\/figure><figure><img src=\"img/anim/deprem-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Masanın altına kapan, başını koru<\/figcaption><\/figure><figure><img src=\"img/anim/deprem-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Masanın ayağına tutun<\/figcaption><\/figure><\/div>", "yag-yangini": "<div class=\"asstep\"><figure><img src=\"img/anim/yag-yangini-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Asla su dökme!<\/figcaption><\/figure><figure><img src=\"img/anim/yag-yangini-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Kapağı yandan kaydırarak kapat<\/figcaption><\/figure><figure><img src=\"img/anim/yag-yangini-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Ocağı kapat, kapağı açma<\/figcaption><\/figure><\/div>", "tsunami": "<div class=\"asstep\"><figure><img src=\"img/anim/tsunami-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Deniz çekilirse tehlike var demektir<\/figcaption><\/figure><figure><img src=\"img/anim/tsunami-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Hemen yüksek yere koş<\/figcaption><\/figure><figure><img src=\"img/anim/tsunami-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Yüksekte bekle<\/figcaption><\/figure><\/div>", "nuk-serpinti": "<div class=\"asstep\"><figure><img src=\"img/anim/nuk-serpinti-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Flaşa sırtını dön, gözünü koru<\/figcaption><\/figure><figure><img src=\"img/anim/nuk-serpinti-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Sağlam binanın bodrumuna in<\/figcaption><\/figure><figure><img src=\"img/anim/nuk-serpinti-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> İçeride bekle, su ve radyo yanında<\/figcaption><\/figure><\/div>", "gunes": "<div class=\"asstep\"><figure><img src=\"img/anim/gunes-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Panel → şarj kontrol → akü<\/figcaption><\/figure><figure><img src=\"img/anim/gunes-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Gündüz akü dolar<\/figcaption><\/figure><figure><img src=\"img/anim/gunes-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Gece lamba ve telefon çalışır<\/figcaption><\/figure><\/div>", "ates-temel": "<div class=\"asstep\"><figure><img src=\"img/anim/ates-temel-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Kavı tutuştur<\/figcaption><\/figure><figure><img src=\"img/anim/ates-temel-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Üstüne çıra çadırı kur<\/figcaption><\/figure><figure><img src=\"img/anim/ates-temel-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Odun ekle<\/figcaption><\/figure><\/div>", "dere-gecis": "<div class=\"asstep\"><figure><img src=\"img/anim/dere-gecis-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Bel kemerini aç, sopa al<\/figcaption><\/figure><figure><img src=\"img/anim/dere-gecis-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Akıntıya dön, çapraz aşağı yürü<\/figcaption><\/figure><figure><img src=\"img/anim/dere-gecis-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Karşıya aşağıdan çık<\/figcaption><\/figure><\/div>", "yuzme": "<div class=\"asstep\"><figure><img src=\"img/anim/yuzme-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Başını geriye yasla<\/figcaption><\/figure><figure><img src=\"img/anim/yuzme-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Yıldız gibi açıl, gevşe<\/figcaption><\/figure><figure><img src=\"img/anim/yuzme-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Kolunu sallayıp yardım iste<\/figcaption><\/figure><\/div>", "ilk-sargi": "<div class=\"asstep\"><figure><img src=\"img/anim/ilk-sargi-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Üçgen sargıyı kolun altına koy<\/figcaption><\/figure><figure><img src=\"img/anim/ilk-sargi-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Alt ucu omza kaldır<\/figcaption><\/figure><figure><img src=\"img/anim/ilk-sargi-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Boynun yanında bağla<\/figcaption><\/figure><\/div>", "ins-hasar": "<div class=\"asstep\"><figure><img src=\"img/anim/ins-hasar-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> İnce sıva çatlağı: genelde yüzeysel<\/figcaption><\/figure><figure><img src=\"img/anim/ins-hasar-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> X çatlak: girme, uzmana göster<\/figcaption><\/figure><figure><img src=\"img/anim/ins-hasar-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Kolon/kiriş çatlağı: hemen uzaklaş<\/figcaption><\/figure><\/div>", "kar-barinagi": "<div class=\"asstep\"><figure><img src=\"img/anim/kar-barinagi-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Alçak giriş tüneli kaz<\/figcaption><\/figure><figure><img src=\"img/anim/kar-barinagi-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Yukarı doğru kubbe oy<\/figcaption><\/figure><figure><img src=\"img/anim/kar-barinagi-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Havalandırma deliği aç, sekide otur<\/figcaption><\/figure><\/div>", "kpr": "<div class=\"asstep\"><figure><img src=\"img/anim/kpr-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Ellerini göğsün ortasına koy<\/figcaption><\/figure><figure><img src=\"img/anim/kpr-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Sert ve hızlı bastır, dakikada 100-120<\/figcaption><\/figure><figure><img src=\"img/anim/kpr-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Başı geri yatır, 2 nefes ver<\/figcaption><\/figure><\/div>", "bogulma": "<div class=\"asstep\"><figure><img src=\"img/anim/bogulma-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Eller boğazda: boğuluyor<\/figcaption><\/figure><figure><img src=\"img/anim/bogulma-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Öne eğ, sırtına 5 vuruş<\/figcaption><\/figure><figure><img src=\"img/anim/bogulma-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Göbeğin üstünden içe ve yukarı 5 bastırma<\/figcaption><\/figure><\/div>", "kanama": "<div class=\"asstep\"><figure><img src=\"img/anim/kanama-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Temiz bezle sıkıca bastır<\/figcaption><\/figure><figure><img src=\"img/anim/kanama-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Üstüne sıkı sargı sar<\/figcaption><\/figure><figure><img src=\"img/anim/kanama-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Durmazsa yaranın üstüne turnike<\/figcaption><\/figure><\/div>", "ev-yangini": "<div class=\"asstep\"><figure><img src=\"img/anim/ev-yangini-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Pimi çek<\/figcaption><\/figure><figure><img src=\"img/anim/ev-yangini-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Hortumu alevin dibine tut<\/figcaption><\/figure><figure><img src=\"img/anim/ev-yangini-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Tetiğe bas, sağa sola süpür<\/figcaption><\/figure><\/div>", "ates-yontem": "<div class=\"asstep\"><figure><img src=\"img/anim/ates-yontem-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Yayı ileri geri çek<\/figcaption><\/figure><figure><img src=\"img/anim/ates-yontem-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Közü yaprakla al<\/figcaption><\/figure><figure><img src=\"img/anim/ates-yontem-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Kav yuvasında üfle<\/figcaption><\/figure><\/div>", "su-aritma": "<div class=\"asstep\"><figure><img src=\"img/anim/su-aritma-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Bezden süz<\/figcaption><\/figure><figure><img src=\"img/anim/su-aritma-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Fokur fokur kaynat<\/figcaption><\/figure><figure><img src=\"img/anim/su-aritma-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Soğuyunca temiz kaba doldur<\/figcaption><\/figure><\/div>", "gunes-damitici": "<div class=\"asstep\"><figure><img src=\"img/anim/gunes-damitici-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Çukur, kap ve naylon<\/figcaption><\/figure><figure><img src=\"img/anim/gunes-damitici-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Naylonun altında damlalar birikir<\/figcaption><\/figure><figure><img src=\"img/anim/gunes-damitici-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Damlalar kaba akar<\/figcaption><\/figure><\/div>", "yildiz": "<div class=\"asstep\"><figure><img src=\"img/anim/yildiz-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Büyükayı'nın iki uç yıldızını bul<\/figcaption><\/figure><figure><img src=\"img/anim/yildiz-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Aralarını 5 kat uzat<\/figcaption><\/figure><figure><img src=\"img/anim/yildiz-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Yıldızın altı kuzeydir<\/figcaption><\/figure><\/div>", "pusula-yap": "<div class=\"asstep\"><figure><img src=\"img/anim/pusula-yap-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> İğneyi mıknatısa tek yönde sür<\/figcaption><\/figure><figure><img src=\"img/anim/pusula-yap-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Suda yüzen yaprağa koy<\/figcaption><\/figure><figure><img src=\"img/anim/pusula-yap-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> İğne kuzey-güney yönünde durur<\/figcaption><\/figure><\/div>", "akinti": "<div class=\"asstep\"><figure><img src=\"img/anim/akinti-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Panik yapma, akıntıyla süzül<\/figcaption><\/figure><figure><img src=\"img/anim/akinti-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Kıyıya paralel yüz<\/figcaption><\/figure><figure><img src=\"img/anim/akinti-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Akıntıdan çıkınca kıyıya dön<\/figcaption><\/figure><\/div>", "bogulana-yardim": "<div class=\"asstep\"><figure><img src=\"img/anim/bogulana-yardim-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Yakınsa uzat<\/figcaption><\/figure><figure><img src=\"img/anim/bogulana-yardim-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Uzaksa at<\/figcaption><\/figure><figure><img src=\"img/anim/bogulana-yardim-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Çok uzaksa tekneyle git, yüzerek girme<\/figcaption><\/figure><\/div>"};
+/* alt bar */
+var bar=document.createElement('div'); bar.id='altbar';
+var items=[['','home',L.bar[0],''],['asistan','chat',L.bar[1],''],['acil','sos',L.bar[2],'acil'],['takipet','social',L.bar[3],''],['ayarlar','set',L.bar[4],'']];
+bar.innerHTML='<nav>'+items.map(function(it){return '<a href="#'+it[0]+'" data-h="'+it[0]+'" class="'+it[3]+'">'+ICON[it[1]]+'<span>'+it[2]+'</span></a>';}).join('')+'</nav>';
+document.body.appendChild(bar);
+bar.querySelector('[data-h=""]').addEventListener('click',function(e){e.preventDefault(); var q=document.getElementById('q'); if(q) q.value=''; if(location.hash&&location.hash!=='#') location.hash=''; else { window.scrollTo({top:0,behavior:'smooth'}); }});
+function mark(){var h=location.hash.slice(1), k='';
+ if(h==='asistan')k='asistan'; else if(h==='acil')k='acil'; else if(h==='takipet')k='takipet'; else if(h==='ayarlar')k='ayarlar'; else if(!h)k='';else k=null;
+ bar.querySelectorAll('a').forEach(function(a){a.classList.toggle('on',k!==null&&a.dataset.h===k);});}
+function sizes(){var hd=document.querySelector('header'), nb=bar.querySelector('nav');
+ document.documentElement.style.setProperty('--hh',(hd?hd.getBoundingClientRect().height:64)+'px');
+ document.documentElement.style.setProperty('--bh',(bar.getBoundingClientRect().height-4)+'px');}
+window.addEventListener('resize',sizes);
+var settings=document.getElementById('settings'), sHome=settings?settings.parentNode:null, sNext=settings?settings.nextSibling:null;
+function restoreSettings(){ if(settings&&settings.parentNode!==sHome) sHome.insertBefore(settings,sNext); document.body.classList.remove('asmode'); }
+/* asistan */
+var asNode=null, asReady=false;
+function viewAsistan(){
+ setTitle(L.tAs,false); document.body.classList.add('asmode'); sizes();
+ if(!asReady){ ASISTAN.init({A:A,BASIT:(typeof BASIT!=='undefined'?BASIT:{}),N:AS.N,ES:AS.ES,ACIL:AS.ACIL,skipCat:{kaynak:1}}); asReady=true; }
+ if(!asNode){ asNode=document.createElement('div'); asNode.id='asv';
+  ASISTAN_UI.mount(asNode,{T:AS.T,steps:STEPS,open:function(id){location.hash='a-'+id;}}); }
+ main.innerHTML=''; main.appendChild(asNode);
+ window.scrollTo(0,0); setTimeout(function(){sizes(); var lg=asNode.querySelector('.aslog'); if(lg) lg.scrollTop=lg.scrollHeight;},30);
+}
+/* acil */
+function viewAcil(){
+ setTitle(L.tAcil,false);
+ var crit=CRIT.map(function(id){return A.find(function(a){return a.id===id;});}).filter(Boolean);
+ var tools=(typeof TOOLS1!=='undefined'?TOOLS1.filter(function(t){return t[0]!=='mors';}):[]).concat([L.kart]);
+ main.innerHTML='<a class="acall" href="tel:112"><span class="n">112</span><span><b>'+L.call112+'</b><small>'+L.call112s+'</small></span><span class="ph">📞</span></a>'+
+  '<a class="acall z" href="tel:114"><span class="n">114</span><span><b>'+L.call114+'</b><small>'+L.call114s+'</small></span><span class="ph">📞</span></a>'+
+  '<p class="foot" style="margin:4px 2px 14px">'+L.acilNote+'</p>'+
+  '<div class="sec">'+L.crit+'</div><div class="acrit">'+crit.map(function(a){return '<a href="#a-'+a.id+'">'+esc(a.t.split(/[(:]/)[0].trim())+'</a>';}).join('')+'</div>'+
+  '<div class="sec" style="margin-top:12px">'+L.tools+'</div><div class="grid">'+tools.map(function(t){return '<a class="tile" href="#'+t[0]+'"><div class="e">'+t[1]+'</div><b>'+t[2]+'</b><small>'+t[3]+'</small></a>';}).join('')+'</div>'+
+  '<p style="text-align:center;margin-top:12px"><a href="#acilarac">'+L.allTools+'</a></p>';
+}
+/* sosyal */
+function viewSosyal(){
+ setTitle(L.tSos,false);
+ main.innerHTML='<p>'+L.sosInfo+'</p><div class="sosl">'+SOS.map(function(s){return '<a href="'+s[3]+'" target="_blank" rel="noopener">'+s[4]+'<span><b>'+s[1]+'</b><small>'+esc(s[2])+'</small></span><span class="go">›</span></a>';}).join('')+'</div>'+
+  '<div class="sosb"><button id="shr">'+L.share+'</button><a href="'+PLAY+'" target="_blank" rel="noopener">'+L.rate+'</a></div><p class="foot">'+L.net+'</p>';
+ document.getElementById('shr').onclick=function(){
+  if(navigator.share){navigator.share({title:document.title,text:L.shareText,url:PLAY}).catch(function(){});}
+  else { try{navigator.clipboard.writeText(L.shareText+' '+PLAY); this.textContent=L.copied;}catch(e){} }
+ };
+}
+/* ayarlar */
+function viewAyarlar(){
+ setTitle(L.tSet,false);
+ main.innerHTML='<div class="setpage" id="setpg"></div>';
+ var pg=document.getElementById('setpg'); if(settings){ pg.appendChild(settings); }
+ pg.insertAdjacentHTML('beforeend','<div class="sec" style="margin-top:16px">'+L.about+'</div><div class="setabout"><div>'+L.ver+'<span>'+VER+'</span></div><a href="#a-terimler">'+L.gloss+'<span>›</span></a><a href="#a-kaynaklar">'+L.lic+'<span>›</span></a></div>');
+}
+var _r0=_route;
+_route=function(){
+ var h=decodeURIComponent(location.hash.slice(1));
+ restoreSettings();
+ if(h==='asistan'){ closeMap(); viewAsistan(); }
+ else if(h==='acil'){ closeMap(); viewAcil(); }
+ else if(h==='takipet'){ closeMap(); viewSosyal(); }
+ else if(h==='ayarlar'){ closeMap(); viewAyarlar(); }
+ else _r0();
+ mark();
+};
+mark(); sizes();
+if(['asistan','acil','takipet','ayarlar'].indexOf(location.hash.slice(1))>=0) route();
 })();
 </script></body>
 </html>

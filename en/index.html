@@ -281,6 +281,62 @@ dl.sozluk dd{margin:2px 0 0 0;line-height:1.5}
 @keyframes anff{0%{opacity:0}4%{opacity:1}33%{opacity:1}37%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.anf img,.anfc span{animation-duration:21s}}
 .animbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;margin:-4px 0 14px}
+
+#altbar{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:6px 10px calc(env(safe-area-inset-bottom) + 8px);background:linear-gradient(to top,var(--bg) 62%,transparent);pointer-events:none}
+#altbar nav{pointer-events:auto;max-width:560px;margin:0 auto;display:flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:5px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#altbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px 6px;border-radius:24px;color:var(--mut);text-decoration:none;font-size:11.5px;font-weight:600;line-height:1.1;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s}
+#altbar a.on{background:var(--card2);color:var(--tx)}
+#altbar a.acil{color:var(--bad)}#altbar a.acil.on{background:rgba(229,83,75,.16);color:var(--bad)}
+#altbar a.acil svg{stroke-width:2.2}
+body.light #altbar nav{box-shadow:0 6px 20px rgba(0,0,0,.12)}
+main{padding-bottom:calc(env(safe-area-inset-bottom) + 110px)!important}
+#home,#setb{display:none!important}
+body.asmode main{max-width:760px;padding:0!important}
+body.asmode #q{display:none}
+body.asmode{overflow:hidden;height:100dvh}
+#asv{height:calc(100dvh - var(--hh,64px) - var(--bh,86px));display:flex;flex-direction:column}
+#asv .asbox{display:flex;flex-direction:column;height:100%}
+#asv .aslog{flex:1;overflow-y:auto;padding:12px 12px 6px;display:flex;flex-direction:column;gap:10px;position:relative}
+.asm{display:flex}.asm.me{justify-content:flex-end}
+.asm .asbub{max-width:88%;padding:10px 12px;border-radius:16px;line-height:1.45;font-size:calc(var(--fs) - 1.5px)}
+.asm.me .asbub{background:var(--acc);color:#1a1205;border-bottom-right-radius:5px;font-weight:500}
+.asm.bot .asbub{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px;max-width:94%}
+.asnote{margin-top:8px;font-size:13px;color:var(--mut);background:var(--card2);border-radius:10px;padding:8px 10px}
+.aschips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.aschips.col{flex-direction:column;align-items:stretch}
+.asc{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:8px 11px;font:inherit;font-size:14px;text-align:left;cursor:pointer}
+.asc.q{border-radius:18px;padding:6px 11px;font-size:13.5px}
+.asttl{font-size:13px;color:var(--mut);margin:2px 0 6px}
+.ascard{background:var(--card2);border-radius:12px;padding:11px 12px;margin-bottom:10px;border:1px solid var(--line)}
+.ash{font-weight:700;font-size:16px;margin-bottom:6px}
+.asbasit{background:rgba(242,163,58,.12);border-left:3px solid var(--acc);padding:7px 9px;border-radius:6px;font-size:14.5px;margin:6px 0 8px}.asbasit b{color:var(--acc)}
+.assec{font-weight:600;color:var(--acc);font-size:14px;margin:8px 0 2px}
+.asli{margin:4px 0;padding-left:20px;font-size:14.5px}.asli li{margin:4px 0}
+.asmore{color:var(--mut);font-size:13px;font-style:italic}
+.asopen{display:block;width:100%;margin-top:10px;background:var(--acc);color:#1a1205;border:0;border-radius:10px;padding:10px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.asacil{display:flex;align-items:center;gap:10px;justify-content:space-between;background:rgba(229,83,75,.14);border:1px solid var(--bad);border-radius:12px;padding:9px 10px;margin-bottom:10px;font-size:14px;font-weight:600}
+.asacil a{flex:none;background:var(--bad);color:#fff;text-decoration:none;border-radius:10px;padding:7px 11px;font-weight:700}
+.asfix{font-size:12.5px;color:var(--mut);margin-bottom:6px}.asfix b{color:var(--tx)}
+.asstep{display:flex;gap:5px;margin:8px 0 2px}.asstep figure{flex:1;margin:0}.asstep img{width:100%;border-radius:7px;display:block}
+.asstep figcaption{font-size:11px;line-height:1.25;color:var(--mut);margin-top:3px}.asstep b{color:var(--acc)}
+.asform{display:flex;gap:8px;padding:8px 10px;border-top:1px solid var(--line);background:var(--bg)}
+.asform input{flex:1;min-width:0;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:22px;padding:11px 15px;font:inherit;font-size:16px;outline:none}
+.asform input:focus{border-color:var(--acc)}
+.asform button{width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#1a1205;font-size:19px;cursor:pointer;flex:none}
+.typing{display:flex;gap:4px;padding:13px 14px!important}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:astp 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes astp{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.acall{display:flex;align-items:center;gap:14px;padding:16px;border-radius:16px;text-decoration:none;color:#fff;background:var(--bad);margin-bottom:10px}
+.acall.z{background:#8e4bb0}.acall .n{font-size:34px;font-weight:800;line-height:1}.acall b{display:block;font-size:17px}.acall small{opacity:.9;font-size:13.5px}
+.acall .ph{margin-left:auto;font-size:26px}
+.acrit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.acrit a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--tx);text-decoration:none;font-weight:600;font-size:15px}
+.sosl{display:flex;flex-direction:column;gap:8px}
+.sosl a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:var(--tx);text-decoration:none}
+.sosl a svg{flex:none;color:var(--acc)}.sosl b{display:block}.sosl small{color:var(--mut)}.sosl .go{margin-left:auto;color:var(--mut);font-size:20px}
+.sosb{display:flex;gap:8px;margin-top:12px}.sosb button,.sosb a{flex:1;background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:15px;text-align:center;text-decoration:none;cursor:pointer}
+.setpage #settings{display:block!important;margin-top:0}
+.setabout{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 12px}
+.setabout a,.setabout div{display:flex;justify-content:space-between;padding:11px 0;color:var(--tx);text-decoration:none;border-bottom:1px solid var(--line)}
+.setabout>*:last-child{border-bottom:0}.setabout span{color:var(--mut)}
 </style>
 </head>
 <body>
@@ -1119,6 +1175,396 @@ var _v=viewArt; viewArt=function(id){ _v(id); try{
   b.onclick=function(){ var on=box.style.display==="none"; if(on){ box.innerHTML=AN[id]; box.style.display=""; b.textContent=T2; } else { box.innerHTML=""; box.style.display="none"; b.textContent=T1; } };
   f.after(b); b.after(box);
  }catch(e){} };
+})();
+</script><script>/* Hayatta Kalma Rehberi – internetsiz asistan
+   Soruyu rehberdeki konular içinde arar, en uygun konunun ilgili kısmını gösterir.
+   Yapay zekâ modeli kullanmaz, metin uydurmaz: yalnızca rehberdeki metni gösterir. */
+var DBG; var ASISTAN = (function () {
+  var TRC = /[çğıöşüâîû]/;
+  var FM = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
+  function low(s) { return String(s).replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase(); }
+  function fold(s) { return s.replace(/[çğıöşüâîû]/g, function (c) { return FM[c]; }); }
+  function toks(s) { return low(s).replace(/([a-z])['’](t|m|s|re|ve|ll|d)\b/g, '$1$2').replace(/['’`]/g, ' ').replace(/[^a-z0-9çğıöşüâîû]+/g, ' ').split(' ').filter(Boolean); }
+  function strip(h) { return String(h).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim(); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  var STOP = ('ve veya ile bir bu şu o ne neden nasıl niye nerede nereye hangi hangisi kaç kadar için icin gibi mi mı mu mü misin musun mısın miyim ' +
+    'ben sen biz siz onlar bana beni benim bize bizim sana seni senin ona onu onun var yok çok cok daha en de da ki ya ise ama fakat şey sey ' +
+    'help yardim oldum olduk olmuş olmus söylüyor soyluyor söyledi diyor dedi şimdi simdi lütfen lutfen acaba yapmalıyım yapmaliyim yapayım yapayim yapılır yapilir yapmak yapılmalı yapilmali olur olursa oldu oluyor ' +
+    'ediyor etmek etmeliyim lazım lazim gerek gerekir gerekiyor nedir neler mümkün mumkun peki hemen biraz tane kere ' +
+    'the a an and or of to in on for what how is are was were be been do does did i my me it its im ive we our us you your he she his her they them their this that these those there here should can could would will shall must need get got have has had at with from about into just so if but please which who whom whose why where when then than also very really some any one something someone somebody thing things way ok okay').split(' ');
+  var STOPS = {}; STOP.forEach(function (w) { STOPS[fold(w)] = 1; });
+
+  var A = [], BYID = {}, BASIT = {}, N = [], ACIL = {}, OPT = {};
+  var PRE5 = {}, DF = {}, POST = [], AVGL = {}, VOC = {}, NDOC = 0, SKIPCAT = {};
+  var FIELDS = [['t', 3.2], ['tags', 2.4], ['basit', 1.4], ['body', 1]];
+  function term(w) { var f = fold(w); return f.length > 6 ? f.slice(0, 6) : f; }
+
+  function init(o) {
+    A = o.A; BASIT = o.BASIT || {}; ACIL = o.ACIL || {}; OPT = o;
+    SKIPCAT = o.skipCat || {};
+    A.forEach(function (a) { BYID[a.id] = a; });
+    N = (o.N || []).map(function (n) {
+      return { cues: n[0].map(function (c) { return toks(c.replace(/=/g, ' =')).reduce(function (r, w) { if (w === '=') { if (r.length) r[r.length - 1] += '='; } else r.push(w); return r; }, []); }),
+        ids: n[1].filter(function (id) { return BYID[id]; }), acil: n[2] };
+    });
+    // BM25 dizini
+    var tot = {}; NDOC = A.length;
+    A.forEach(function (a, i) {
+      var doc = {}, len = {};
+      var src = { t: a.t, tags: a.tags || '', basit: BASIT[a.id] || '', body: strip(a.body) };
+      FIELDS.forEach(function (f) {
+        var tf = {}, n = 0;
+        toks(src[f[0]]).forEach(function (w) {
+          var fw = fold(w); if (STOPS[fw] || fw.length < 2) return;
+          var t = term(w); tf[t] = (tf[t] || 0) + 1; n++;
+          if (f[0] !== 'body' || fw.length > 3) VOC[fw] = (VOC[fw] || 0) + (f[0] === 'body' ? 1 : 5);
+        });
+        doc[f[0]] = tf; len[f[0]] = n; tot[f[0]] = (tot[f[0]] || 0) + n;
+      });
+      var seen = {};
+      FIELDS.forEach(function (f) { for (var t in doc[f[0]]) if (!seen[t]) { seen[t] = 1; DF[t] = (DF[t] || 0) + 1; } });
+      POST[i] = { doc: doc, len: len };
+    });
+    FIELDS.forEach(function (f) { AVGL[f[0]] = tot[f[0]] / NDOC; });
+    for (var v in VOC) if (v.length >= 5) PRE5[v.slice(0, 5)] = 1;
+  }
+
+  function lev(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var p = [], c, i, j;
+    for (j = 0; j <= b.length; j++) p[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      c = [i]; var mn = i;
+      for (j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+        if (c[j] < mn) mn = c[j];
+      }
+      if (mn > max) return max + 1;
+      pp = p; p = c;
+    }
+    return p[b.length];
+  }
+  var pp = [];
+
+  // Yazım hatası düzeltme: dizinde olmayan kelimeyi en yakın bilinen kelimeyle değiştir
+  function fix(w) {
+    var fw = fold(w);
+    if (fw.length < 6 || STOPS[fw] || /^(anne|baba|kiz|ogl|esim|esin|dede|nine|karde|arkad|komsu|cocug|bebeg|kocam|karim)/.test(fw) || DF[term(w)] || PRE5[fw.slice(0, 5)]) return null;
+    var max = fw.length >= 8 ? 2 : 1, best = null, bs = 99, bf = 0;
+    for (var v in VOC) {
+      if (VOC[v] < 5 || (v[0] !== fw[0] && max === 1)) continue;
+      var d = lev(fw, v, max);
+      if (d <= max && (d < bs || (d === bs && VOC[v] > bf))) { best = v; bs = d; bf = VOC[v]; }
+    }
+    return best;
+  }
+
+  function stemHit(stem, tokens) {
+    var ex = stem.slice(-1) === '=', s = ex ? stem.slice(0, -1) : stem, fs = fold(s);
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      if (ex ? (t === s || (!TRC.test(t) && fold(t) === fs)) :
+        (t.indexOf(s) === 0 || (!TRC.test(t) && (fs.length >= 4 || fs === s) && fold(t).indexOf(fs) === 0))) return i;
+    }
+    return -1;
+  }
+
+  function intents(tokens, used) {
+    var hits = [];
+    N.forEach(function (n) {
+      var best = 0, ix = null;
+      n.cues.forEach(function (c) {
+        var got = c.map(function (s) { return stemHit(s, tokens); });
+        var w = c.filter(function (x) { return !STOPS[fold(x.replace('=', ''))]; }).join('').replace(/=/g, '').length / 5;
+        if (got.every(function (g) { return g >= 0; }) && w > best) { best = w; ix = got; }
+      });
+      if (best) { hits.push({ n: n, w: best }); if (used) ix.forEach(function (g) { used[g] = 1; }); }
+    });
+    return hits;
+  }
+
+  function bm25(qterms) {
+    var k1 = 1.2, b = 0.72, sc = new Float32Array(NDOC);
+    qterms.forEach(function (qt) {
+      var df = DF[qt]; if (!df) return;
+      var idf = Math.log(1 + (NDOC - df + 0.5) / (df + 0.5));
+      for (var i = 0; i < NDOC; i++) {
+        var P = POST[i], s = 0;
+        for (var f = 0; f < FIELDS.length; f++) {
+          var fn = FIELDS[f][0], tf = P.doc[fn][qt]; if (!tf) continue;
+          s += FIELDS[f][1] * tf * (k1 + 1) / (tf + k1 * (1 - b + b * P.len[fn] / AVGL[fn]));
+        }
+        if (s) sc[i] += idf * s;
+      }
+    });
+    return sc;
+  }
+
+  // Konunun soruya en uygun kısmını bul (başlık altındaki bölümler)
+  function sections(body) {
+    var parts = body.split(/(?=<h3>)/), out = [];
+    parts.forEach(function (p, i) {
+      var m = p.match(/^<h3>(.*?)<\/h3>/), h = m ? strip(m[1]) : '';
+      out.push({ h: h, html: m ? p.slice(m[0].length) : p, i: i });
+    });
+    return out;
+  }
+  function items(html, n) {
+    var tb = html.match(/<table[^>]*>([\s\S]*?)<\/table>/), li0 = html.search(/<(ol|ul)[\s>]/);
+    if (tb && (li0 < 0 || html.indexOf(tb[0]) < li0)) {
+      var rows = (tb[1].match(/<tr[^>]*>[\s\S]*?<\/tr>/g) || []).filter(function (r) { return !/<th/.test(r); });
+      return { list: 'ul', li: rows.slice(0, n).map(function (r) { var c = (r.match(/<td[^>]*>[\s\S]*?<\/td>/g) || []).map(strip); return '<b>' + esc(c[0] || '') + '</b>' + (c[1] ? ': ' + esc(c[1]) : ''); }), more: rows.length > n };
+    }
+    var m = html.match(/<(ol|ul)[^>]*>([\s\S]*?)<\/\1>/);
+    if (m) {
+      var li = m[2].match(/<li[^>]*>[\s\S]*?<\/li>/g) || [];
+      return { list: m[1], li: li.slice(0, n).map(function (x) { return x.replace(/^<li[^>]*>|<\/li>$/g, '').replace(/<(?!\/?(b|strong)\b)[^>]+>/g, ''); }), more: li.length > n };
+    }
+    var p = html.match(/<p[^>]*>([\s\S]*?)<\/p>/);
+    var txt = strip(p ? p[1] : html);
+    return { list: null, txt: txt.length > 320 ? txt.slice(0, 320).replace(/\s\S*$/, '') + '…' : txt };
+  }
+  function pickSection(a, qterms) {
+    var S = sections(a.body), d0 = S[0];
+    var hasL = function (x) { return /<(ol|ul|table)[\s>]/.test(x.html); };
+    if (!hasL(d0) && S.length > 1) {
+      var n1 = S.filter(function (x) { return /^1[.)]/.test(x.h); })[0], fl = S.filter(hasL)[0];
+      d0 = n1 || fl || S[1];
+    }
+    d0.def = true;
+    if (S.length < 2 || !qterms.length) return d0;
+    var tw = toks(a.t).filter(function (w) { return !STOPS[fold(w)]; }), own = {};
+    var t0 = tw.length ? fold(tw[0]).slice(0, 4) : '#', tp = {};
+    if (tw.length) tp[fold(tw[0]).slice(0, 4)] = 1;
+    var dq = qterms.filter(function (q, i) { return qterms.indexOf(q) === i && q.slice(0, 4) !== t0 && q.length > 2 && ((DF[q] || 0) < 90 || /^(sirasi|anind|sonra|olursa|during|after)$/.test(q)); });
+    if (!dq.length) return d0;
+    function score(s) {
+      var ht = {}; toks(s.h).forEach(function (w) { var t = term(w); ht[t] = 1; if (t.length >= 4) ht['#' + t.slice(0, 4)] = 1; });
+      var hks = Object.keys(ht);
+      var hh = dq.filter(function (q) { return ht[q] || (q.length >= 4 && hks.some(function (k) { return k[0] !== '#' && k.indexOf(q) === 0; })); }).length;
+      if (!hh) hh = 0.45 * dq.filter(function (q) { return q.length >= 4 && !tp[q.slice(0, 4)] && ht['#' + q.slice(0, 4)]; }).length;
+      if (!hh) return 0;
+      var tt = {}; toks(strip(s.html)).forEach(function (w) { tt[term(w)] = 1; });
+      return 2 * hh + 0.5 * dq.filter(function (q) { return tt[q]; }).length;
+    }
+    var best = d0, bs = score(d0) + 1;
+    S.forEach(function (s) {
+      if (s === d0 || !strip(s.html)) return;
+      var sc = score(s);
+      if (sc > bs) { bs = sc; best = s; }
+    });
+    return best;
+  }
+
+  var SMALL = [
+    [/(teşekkür|tesekkur|sağ ?ol|sag ?ol|eyvallah|harika|süper|super|eline sağlık|thanks|thank you|thx|cheers|great|awesome)/, 'tesekkur'],
+    [/^(merhaba|selam|selamlar|sa|slm|günaydın|gunaydin|iyi akşamlar|iyi aksamlar|hey|hello|hi|hiya|good morning|good evening)([\s!.,]|$)/, 'selam'],
+    [/(sen kimsin|kimsin|ne yapabilirsin|nasıl çalışıyorsun|nasil calisiyorsun|neler yapabilirsin|ne işe yarıyorsun|yapay zeka mısın|yapay zeka misin|who are you|what can you do|what are you|are you an ai|are you a bot|how do you work)/, 'kim'],
+    [/^(nasılsın|nasilsin|naber|ne haber|how are you|how r u)/, 'nasil']
+  ];
+  var MORE = /^(devam|devamı|devami|daha fazla|tamamı|tamami|hepsi|ayrıntı|ayrinti|detay)/;
+
+  var last = null, lastQ = '';
+  var FOLLOW = /^(what about|and if|what if|and for|for a baby|for a child|and a baby|and a child|and kids|peki|ya |ya\?|ama |bebek(se|te|lerde)|çocuk(sa|ta|larda)|cocuk(sa|ta)|yaşlı(ysa|da)|ya bebek|ya çocuk|ya yaşlı)/;
+  function ask(q) {
+    var r = ask1(q, false);
+    var fol = FOLLOW.test(low(q));
+    if (lastQ && r && (fol || ((r.type === 'choose' || (r.type === 'answer' && r.unsure)) && toks(q).length <= 3))) {
+      var r2 = ask1(lastQ + ' ' + q, true);
+      if (r2 && r2.type === 'answer' && !r2.unsure && (r.type !== 'answer' || fol)) { r2.ctx = true; r = r2; }
+    }
+    if (r && r.type === 'answer' && !r.ctx) lastQ = q;
+    return r;
+  }
+  function ask1(q, isCtx) {
+    var raw = String(q).trim(), lq = low(raw);
+    if (!raw) return null;
+    var nt = toks(raw).length;
+    for (var i = 0; i < SMALL.length; i++) if (SMALL[i][0].test(lq) && (nt <= 3 || SMALL[i][1] === 'kim')) return { type: 'small', key: SMALL[i][1] };
+    if (last && MORE.test(lq)) return { type: 'open', id: last };
+    var tokens = toks(raw), used = {};
+    if (OPT.ES) tokens.slice().forEach(function (w) { var e = OPT.ES[w] || OPT.ES[fold(w)]; if (e) toks(e).forEach(function (x) { tokens.push(x); }); });
+    var ih = intents(tokens, used);
+    var fixes = [], qt = [], extra = [];
+    tokens.forEach(function (w, i) {
+      var fw = fold(w); if (STOPS[fw] || fw.length < 2) return;
+      var f = used[i] ? null : fix(w);
+      if (f) { fixes.push([w, f]); qt.push(term(f)); extra.push(f); } else qt.push(term(w));
+    });
+    if (extra.length) { tokens = tokens.concat(extra); ih = intents(tokens); }
+    var known = 0; tokens.forEach(function (w, i) { var fw = fold(w); if (!STOPS[fw] && fw.length > 2 && DF[term(w)]) known++; });
+    var unk = 0; tokens.forEach(function (w) { var fw = fold(w); if (!STOPS[fw] && fw.length > 2 && !DF[term(w)]) unk++; });
+    if (!ih.length && ((extra.length && known <= extra.length) || (unk && known <= unk))) return { type: 'none', fixes: [] };
+    var sc = bm25(qt), boost = {}, acil = null;
+    ih.forEach(function (h) {
+      if (h.n.acil && (!acil || h.n.acil === '114')) acil = h.n.acil === '114' ? '114' : (acil || '112');
+      h.n.ids.forEach(function (id, k) { var v = [14, 6, 3.5, 2][k] * Math.pow(h.w, 1.3), o = boost[id] || [0, 0]; boost[id] = [Math.max(o[0], v), o[1] + v]; });
+    });
+    for (var bk in boost) boost[bk] = boost[bk][0] + 0.35 * (boost[bk][1] - boost[bk][0]);
+    var maxb = 0; for (var i2 = 0; i2 < NDOC; i2++) if (sc[i2] > maxb) maxb = sc[i2];
+    var res = A.map(function (a, i) {
+      var s = sc[i] + (boost[a.id] || 0) * Math.max(1, maxb / 6);
+      if (SKIPCAT[a.cat] && !boost[a.id]) s *= 0.3;
+      return { a: a, s: s, b: boost[a.id] || 0 };
+    }).filter(function (r) { return r.s > 0; }).sort(function (x, y) { return y.s - x.s; });
+    if (!res.length) return { type: 'none', fixes: fixes };
+    var top = res[0], conf = top.b > 0 || (res.length === 1) || (top.s > 6 && top.s > 1.25 * (res[1] ? res[1].s : 0));
+    if (!conf && top.s < 3.5) return { type: 'choose', list: res.slice(0, 5).map(function (r) { return r.a.id; }), fixes: fixes, acil: acil };
+    last = top.a.id;
+    var sq = qt.slice();
+    var aft = /(^| )(bitti|geçti|gecti|sonra|sonrası|sonrasi|durdu|after|over|stopped|ended|afterwards)( |$)/.test(lq);
+    if (!aft && /(^| )(oldu|oluyor|sallanıyor|sallaniyor|şu an|su an|şimdi|simdi|başladı|basladi|geliyor|çıktı|cikti|now|happening|just happened|is shaking|right now|started|coming)( |$)/.test(lq)) sq.push('sirasi', 'anind', 'olursa', 'during');
+    if (aft) sq.push('sonra', 'after');
+    var sec = pickSection(top.a, sq);
+    return {
+      type: 'answer', id: top.a.id, sec: sec, it: items(sec.html, 6), basit: BASIT[top.a.id] || '',
+      rel: res.slice(1, 8).filter(function (r) { return r.b > 0 || r.s > top.s * 0.5; }).sort(function (x, y) { return (y.b > 0) - (x.b > 0); }).slice(0, 3).map(function (r) { return r.a.id; }),
+      fixes: fixes, acil: acil, unsure: !conf
+    };
+  }
+  return { init: init, ask: ask, byId: function (id) { return BYID[id]; }, esc: esc, ACIL: function () { return ACIL; }, reset: function () { last = null; lastQ = ''; } };
+})();
+
+/* Sohbet ekranı */
+var ASISTAN_UI = (function () {
+  var box, log, inp, opt, T;
+  function el(h) { var d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; }
+  function add(node) { log.appendChild(node); setTimeout(function () { log.scrollTo({ top: node.offsetTop - log.offsetTop - 8, behavior: 'smooth' }); }, 30); return node; }
+  function me(t) { add(el('<div class="asm me"><div class="asbub">' + ASISTAN.esc(t) + '</div></div>')); }
+  function bot(h) { return add(el('<div class="asm bot"><div class="asbub">' + h + '</div></div>')); }
+  function chip(id, label) { var a = ASISTAN.byId(id); return '<button class="asc" data-open="' + id + '">' + ASISTAN.esc(label || a.t) + '</button>'; }
+  function qchip(q) { return '<button class="asc q" data-ask="' + ASISTAN.esc(q) + '">' + ASISTAN.esc(q) + '</button>'; }
+  function acil(k) {
+    if (!k) return '';
+    var m = ASISTAN.ACIL()[k], num = k === '114' ? '114' : '112';
+    return '<div class="asacil"><span>⚠️ ' + ASISTAN.esc(m) + '</span><a href="tel:' + num + '">📞 ' + num + '</a></div>';
+  }
+  function fixes(f) {
+    if (!f || !f.length) return '';
+    return '<div class="asfix">' + T.fixed + ' ' + f.map(function (x) { return '<b>' + ASISTAN.esc(x[1]) + '</b>'; }).join(', ') + '</div>';
+  }
+  function render(r, q) {
+    if (!r) return;
+    if (r.type === 'small') {
+      var h = T.small[r.key];
+      if (r.key === 'selam' || r.key === 'kim') h += '<div class="aschips">' + T.starters.slice(0, 4).map(qchip).join('') + '</div>';
+      return bot(h);
+    }
+    if (r.type === 'open') { opt.open(r.id); return; }
+    if (r.type === 'none') {
+      return bot(fixes(r.fixes) + T.none + '<div class="aschips">' + T.starters.slice(0, 6).map(qchip).join('') + '</div>');
+    }
+    if (r.type === 'choose') {
+      return bot(acil(r.acil) + fixes(r.fixes) + T.choose + '<div class="aschips col">' + r.list.map(function (id) { return chip(id); }).join('') + '</div>');
+    }
+    var a = ASISTAN.byId(r.id), it = r.it, h2 = '';
+    h2 += acil(r.acil) + fixes(r.fixes);
+    h2 += '<div class="asttl">' + (r.unsure ? T.maybe : T.found) + '</div>';
+    h2 += '<div class="ascard"><div class="ash">' + ASISTAN.esc(a.t) + '</div>';
+    var showBasit = r.basit && r.sec.def;
+    if (showBasit) h2 += '<div class="asbasit"><b>' + T.basit + '</b> ' + ASISTAN.esc(r.basit) + '</div>';
+    if (r.sec.h && !(r.sec.def && r.sec.i > 0 && false)) h2 += '<div class="assec">' + ASISTAN.esc(r.sec.h) + '</div>';
+    if (it.list) h2 += '<' + it.list + ' class="asli">' + it.li.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</' + it.list + '>' + (it.more ? '<div class="asmore">' + T.more + '</div>' : '');
+    else if (it.txt && !showBasit) h2 += '<p>' + ASISTAN.esc(it.txt) + '</p>';
+    if (opt.steps && opt.steps[r.id]) h2 += opt.steps[r.id];
+    h2 += '<button class="asopen" data-open="' + r.id + '">' + T.open + ' ›</button></div>';
+    if (r.rel.length) h2 += '<div class="asttl">' + T.rel + '</div><div class="aschips col">' + r.rel.map(function (id) { return chip(id); }).join('') + '</div>';
+    return bot(h2);
+  }
+  function send(q) {
+    q = (q || inp.value).trim(); if (!q) return;
+    inp.value = ''; me(q);
+    var r = ASISTAN.ask(q);
+    var tp = add(el('<div class="asm bot"><div class="asbub typing"><i></i><i></i><i></i></div></div>'));
+    setTimeout(function () { tp.remove(); render(r, q); }, 380);
+  }
+  function mount(container, o) {
+    opt = o; T = o.T; box = container;
+    box.innerHTML = '<div class="asbox"><div class="aslog"></div><form class="asform"><input type="text" placeholder="' + T.ph + '" autocomplete="off" enterkeyhint="send"><button type="submit" aria-label="' + T.send + '">➤</button></form></div>';
+    log = box.querySelector('.aslog'); inp = box.querySelector('input');
+    box.querySelector('form').onsubmit = function (e) { e.preventDefault(); send(); };
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-open],[data-ask]'); if (!b) return;
+      if (b.dataset.open) opt.open(b.dataset.open); else send(b.dataset.ask);
+    });
+    bot(T.hello + '<div class="asnote">' + T.note + '</div><div class="aschips">' + T.starters.map(qchip).join('') + '</div>');
+  }
+  return { mount: mount, send: send };
+})();
+
+
+(function(){
+var L={"bar": ["Home", "Assistant", "SOS", "Follow", "Settings"], "tAs": "💬 Assistant", "tAcil": "🆘 Emergency", "tSos": "📱 Follow us", "tSet": "⚙️ Settings", "call112": "Emergency call", "call114": "Poison centre (TR)", "call112s": "Works in Europe, Türkiye and many countries", "call114s": "Türkiye only", "tools": "Emergency tools", "crit": "Open right away", "allTools": "All emergency tools ›", "kart": ["kartim", "🪪", "My emergency card", "Blood type, medicines, contacts"], "acilNote": "Emergency calls work even on a locked phone. Outside Europe and Türkiye the number may differ (911 in the US). The world map shows each country’s numbers.", "sosInfo": "We share survival tips in short videos. Tap an account to follow us. Most of our posts are in Turkish.", "net": "🌐 These links need the internet. The rest of the guide works offline.", "share": "📤 Share the app", "rate": "⭐ Rate the app", "shareText": "Survival Guide: a free survival guide that works offline.", "copied": "Link copied", "about": "About", "ver": "Version", "lic": "Sources, copyright and license", "gloss": "Glossary"}, AS={"N": [[["hand is on fire", "my hand on fire", "hot coffee", "hot tea", "hot drink", "spilled hot", "burned", "burnt", "burn=", "burns", "scald", "boiling water", "hot oil", "hot grease", "grease splash", "oil splash", "splashed", "hot water spill"], ["yanik", "gunes-yanigi", "carpma"], null], [["clothes on fire", "on fire clothes", "hair on fire"], ["yanik", "ev-yangini"], "112"], [["choking", "choke", "food stuck", "something stuck throat", "heimlich", "cannot breathe food", "swallowed wrong"], ["bogulma", "kpr"], "112"], [["isnt breathing", "stopped breathing", "not breathing", "cpr", "heart stopped", "no pulse", "chest compression", "rescue breath", "resuscitat"], ["kpr", "ilk-kontrol", "koma"], "112"], [["fainted", "passed out", "unconscious", "not responding", "unresponsive", "collapsed", "wont wake"], ["ilk-kontrol", "koma", "kpr"], "112"], [["cut my finger", "cut my hand", "cut myself", "cut his", "cut her", "knife cut", "bleeding", "blood", "cut my", "deep cut", "tourniquet", "wont stop bleeding", "gash"], ["kanama", "yara", "yara-kapatma"], null], [["spurting", "heavy bleeding", "lot of blood", "severed", "amputat"], ["kanama", "sok"], "112"], [["gunshot wound", "bullet wound", "shrapnel", "shot wound", "got shot", "been shot"], ["sav-yarali", "kanama"], "112"], [["glass in my", "glass in his", "glass in her", "splinter", "something stuck in my", "wound", "scrape", "infected", "infection", "pus", "stitch", "butterfly"], ["yara", "yara-kapatma", "has-tetanoz"], null], [["wrist hurts", "fell and hurt", "fell on my", "bent the wrong", "looks bent", "deformed", "broke my", "broke his", "broke her", "broken arm", "broken leg", "broken", "fracture", "dislocat", "sprain", "twisted ankle", "splint", "swollen", "swelling"], ["kirik", "ilk-sargi"], null], [["sling", "bandage", "dressing"], ["ilk-sargi", "kirik"], null], [["pale and sweaty", "pale sweaty", "sweaty and pale", "shock", "pale", "cold sweat", "clammy", "lost blood"], ["sok", "kanama"], "112"], [["heart attack", "chest pain", "chest hurts", "arm numb"], ["ilk-kalp", "kpr"], "112"], [["stroke", "face droop", "slurred", "cant speak", "one side weak"], ["ilk-kalp"], "112"], [["seizure", "fit=", "convuls", "epilep", "shaking uncontroll"], ["ilk-nobet", "cocuk-ates"], "112"], [["low sugar", "hypoglyc", "diabet", "insulin", "blood sugar"], ["ilk-nobet", "kronik"], null], [["allergic", "allergy", "anaphyla", "hives", "throat swell", "tongue swell", "face swell", "epipen"], ["ilk-alerji", "sokma"], "112"], [["cant breathe", "cannot breathe", "unable to breathe", "asthma", "wheez", "inhaler", "short of breath", "struggling to breathe", "hard to breathe"], ["ilk-alerji", "psi-nefes"], "112"], [["poisoned", "poisoning", "drank poison", "swallowed", "drank bleach", "ate pills", "overdose", "drank chemical", "detergent"], ["ilk-zehir", "kim-ev", "bit-komur"], "114"], [["carbon monoxide", "stove fumes", "generator indoors", "gas heater headache"], ["ilk-zehir", "ins-baca", "jenerator"], "112"], [["ate mushroom", "mushroom poison", "poisonous mushroom"], ["mantar", "ilk-zehir"], "114"], [["mushroom"], ["mantar", "yenen-bitki"], null], [["snake", "viper", "scorpion", "bee sting", "wasp", "stung", "spider", "tick", "insect bite", "bitten by"], ["sokma", "ilk-alerji"], null], [["dog bite", "dog bit", "animal bite", "rabies", "bear", "wolf", "wild boar", "dog attack"], ["sav-hayvan", "has-tetanoz", "yara"], null], [["diarrh", "vomit", "throwing up", "dehydrat", "ors", "stomach ache"], ["ishal", "has-sro", "has-kolera"], null], [["burning up", "fever", "high temperature", "temperature of"], ["has-ates", "cocuk-ates", "ilk-vital"], null], [["baby is burning", "baby burning up", "baby fever", "child fever", "kid fever", "toddler fever"], ["cocuk-ates", "has-ates"], null], [["eye", "chemical in eye", "something in eye"], ["goz", "goz-kulak"], null], [["ear", "glasses broke", "lost glasses"], ["goz-kulak", "gozluk"], null], [["tooth", "toothache", "dental", "filling fell"], ["dis", "bit-karanfil", "hij-dis"], null], [["blister", "feet hurt", "foot care"], ["ayak", "goc-yuruyus"], null], [["pulse", "blood pressure", "take temperature", "breathing rate"], ["ilk-vital", "kronik"], null], [["first aid kit", "medicine kit", "what medicine"], ["ilac-cantasi", "ilac-omur"], null], [["expired", "expiry", "shelf life"], ["ilac-omur", "yiyecek-stok"], null], [["many injured", "triage", "who first"], ["triyaj", "ilk-kontrol"], "112"], [["recovery position", "roll on side"], ["koma", "ilk-kontrol"], null], [["first aid"], ["ilk-kontrol", "ilac-cantasi"], null], [["injured", "accident", "car crash"], ["ilk-kontrol", "triyaj"], "112"], [["electric shock", "electrocut"], ["carpma", "kpr"], "112"], [["head injury", "hit head", "hit his head", "hit her head", "concussion", "head bleeding"], ["ilk-kontrol", "koma", "kanama"], "112"], [["fell from height", "fell off roof", "fell down stairs", "cant move", "neck injury", "spine"], ["ilk-kontrol", "kirik", "koma"], "112"], [["hypotherm", "freezing", "very cold", "shivering", "cold=", "im cold"], ["hipotermi", "isi-kaybi", "donma-onleme"], null], [["frostbite", "numb fingers"], ["donma-onleme", "hipotermi"], null], [["heat stroke", "heatstroke", "heat exhaust", "too hot", "very hot", "hot and dizzy", "dizzy", "overheat", "hot weather"], ["sicak", "sicak-hava", "serinleme"], null], [["sunburn"], ["gunes-yanigi", "yanik"], null], [["giving birth", "labor", "labour", "contractions", "water broke"], ["dogum", "hamile"], "112"], [["pregnant"], ["hamile", "dogum"], null], [["baby food", "formula", "breastfeed"], ["bebek-beslenme", "bebek-bez"], null], [["diaper", "nappy"], ["bebek-bez"], null], [["period", "menstrua", "pads"], ["regl", "hij-vucut"], null], [["elderly", "old people", "bedridden"], ["yasli", "kronik"], null], [["disabled", "wheelchair", "deaf", "blind="], ["engelli", "hab-isitme"], null], [["ran out of medic", "chronic", "heart medic"], ["kronik", "ilac-omur"], null], [["died", "dead body", "funeral"], ["cenaze", "psi-yas"], null], [["tetanus", "rusty nail", "stepped on nail"], ["has-tetanoz", "yara"], null], [["flu", "cough", "sore throat", "pneumonia", "cold and flu"], ["has-solunum", "has-ates"], null], [["make a mask", "face mask", "homemade mask"], ["has-maske", "has-korunma"], null], [["isolate", "isolation room", "sick person at home", "care for a sick", "look after a sick"], ["has-izolasyon", "has-bakim"], null], [["epidemic", "outbreak", "contagious", "cholera", "quarantine", "isolation", "mask"], ["has-korunma", "has-bakim", "has-maske"], null], [["scabies", "lice", "fleas", "itch"], ["has-uyuz", "bit"], null], [["panic", "anxiety", "scared", "calm down", "heart racing"], ["panik", "psi-nefes", "stres"], null], [["cant sleep", "insomnia", "sleep"], ["psi-uyku", "uyku-duzen"], null], [["grief", "lost someone", "mourning"], ["psi-yas", "psi-uzman"], null], [["trauma", "nightmare", "flashback"], ["travma", "psi-uzman"], null], [["explain to child", "child scared", "kids are scared", "kids scared", "children scared", "children are scared", "talk to kids"], ["cocukla-konusmak", "psi-cocuk-tepki"], null], [["stress", "hopeless", "depress", "crying"], ["stres", "psi-beceri", "psi-uzman"], null], [["house is shaking", "house shaking", "ground shaking", "building shaking", "everything is shaking", "earthquake", "quake", "tremor", "aftershock"], ["deprem", "ins-hasar", "seh-bina"], null], [["trapped", "under rubble", "collapsed building", "buried"], ["arama-kurtarma", "deprem", "sinyal"], "112"], [["has cracks", "cracks in", "house has cracks", "building damage", "crack", "safe to go back", "go back inside", "enter the house"], ["ins-hasar", "seh-bina", "ins-destek"], null], [["house fire", "fire in", "smoke in the house", "smoke everywhere", "room full of smoke", "flames"], ["ev-yangini", "orman-yangini"], "112"], [["grease fire", "oil fire", "pan on fire", "pan fire", "pan caught fire", "oil caught fire", "oil in the pan", "frying pan"], ["yag-yangini", "ev-yangini"], null], [["extinguisher"], ["ev-yangini", "yag-yangini"], null], [["wildfire", "forest fire", "bushfire"], ["orman-yangini"], "112"], [["flood", "flooding", "flash flood"], ["sel", "arac-acil"], null], [["storm", "tornado", "hail", "hurricane"], ["firtina", "yildirim"], null], [["lightning", "thunder"], ["yildirim", "firtina"], null], [["landslide", "rockfall", "mudslide"], ["heyelan", "yamac"], null], [["tsunami after", "tsunami earthquake", "tsunami", "sea pulled back", "sea receding"], ["tsunami", "deprem"], null], [["avalanche"], ["cig", "kar-hareket"], null], [["war", "bomb", "air raid", "siren", "missile", "drone", "shelling"], ["savas", "siginak-tur", "sav-patlama"], null], [["shelter", "where to hide", "take cover"], ["siginak-tur", "siginak-ev", "siginak-bodrum"], null], [["build shelter", "make shelter", "shelter room", "prepare shelter"], ["siginak-ev", "siginak-bodrum", "siginak-liste"], null], [["nuclear", "atomic", "radiation", "fallout", "radioactive", "mushroom cloud"], ["nuk-an", "nuk-serpinti", "radyasyon"], null], [["iodine", "potassium iodide"], ["nuk-iyot", "nuk-santral"], null], [["chemical", "gas leak chemical", "chlorine", "ammonia", "toxic gas"], ["kim-sizinti", "kim-guvenli-oda", "kim-klor"], "112"], [["smell gas", "gas leak", "gas smell", "propane", "lpg"], ["kim-dogalgaz"], "112"], [["mercury", "broken thermometer"], ["kim-civa"], null], [["landmine", "mine=", "unexploded"], ["sav-mayin"], "112"], [["checkpoint", "armed men"], ["sav-kontrol", "sav-catisma"], null], [["gunfire", "gunshots", "shooting", "explosion"], ["sav-patlama", "sav-catisma"], null], [["evacuat", "leave home", "leave the house", "flee"], ["sav-tahliye", "liste-5dk", "canta"], null], [["5 minutes", "five minutes"], ["liste-5dk", "sav-tahliye"], null], [["walk far", "migration", "on foot", "long walk"], ["goc-plan", "goc-yuruyus", "goc-yuk"], null], [["border", "refugee", "camp="], ["goc-sinir", "goc-kamp"], null], [["documents", "passport", "id card", "papers"], ["goc-belge", "kart-ac"], null], [["go bag", "bug out", "emergency bag", "emergency kit", "72 hour", "what to pack"], ["canta", "liste-ev", "arac-kit"], null], [["prepare", "preparedness", "what to buy", "stockpile"], ["liste-ev", "canta", "yiyecek-stok"], null], [["priority", "what first", "where to start", "rule of three", "rule of 3"], ["oncelik", "ilk-kontrol"], null], [["looting", "burglar", "home security"], ["sav-ev", "sav-farkindalik"], null], [["purify water", "clean water", "drinking water", "boil water", "is water safe", "tap water", "river water", "safe to drink"], ["su-aritma", "filtre", "su-saklama"], null], [["no water", "find water", "out of water", "thirsty", "where water"], ["su-bulma", "seh-gizli-su", "gunes-damitici"], null], [["filter"], ["filtre", "su-aritma"], null], [["rainwater", "collect water", "catch rain"], ["yagmur-depo", "su-saklama"], null], [["store water", "water storage"], ["su-saklama", "yiyecek-stok"], null], [["well="], ["kuyu", "pompa"], null], [["seawater", "sea water", "salt water"], ["gunes-damitici", "kmy-tuz", "bot"], null], [["start a fire", "make fire", "light a fire", "build a fire", "campfire"], ["ates-temel", "ates-dizilim", "ates-kav"], null], [["lighter is empty", "lighter empty", "lighter broke", "without matches", "no matches", "no lighter", "bow drill", "friction fire", "ferro rod", "flint"], ["ates-yontem", "ates-kav"], null], [["raining fire", "rain fire", "wet wood", "fire in rain", "fire in snow", "damp wood"], ["ates-islak", "tuy-cubuk"], null], [["heat the house", "keep warm", "no heating", "house is cold"], ["ev-isinma", "isi-kaybi", "soba"], null], [["stove"], ["soba", "ins-baca", "odun-sec"], null], [["shelter in the forest", "shelter in the woods", "shelter outdoors", "shelter outside", "tent", "tarp", "sleep outside", "build a shelter", "survival shelter"], ["barinak-kurma", "branda-sekil", "goc-kamp"], null], [["snow cave", "snow shelter", "igloo", "quinzhee"], ["kar-barinagi", "barinak-kurma"], null], [["sleeping bag", "sleep in cold"], ["uyku-duzen", "yatak-rulosu"], null], [["what to wear", "layers", "clothing"], ["dag-giyim", "giysi"], null], [["lost", "cant find my way", "got lost", "lost in"], ["orman-kaybolma", "kayip-karar", "sinyal"], null], [["find north", "direction", "which way", "navigate"], ["golge", "yildiz", "pusula-kullan", "kucuk-isaret"], null], [["watch direction", "with a watch", "using a watch"], ["saat", "yildiz"], null], [["compass"], ["pusula-kullan", "pusula-yap"], null], [["north at night", "north night", "direction at night", "at night direction", "north star", "polaris", "stars"], ["yildiz"], null], [["map"], ["harita-okuma", "harita-tr", "harita-dunya"], null], [["coordinates", "gps", "my location"], ["hab-konum", "sinyal"], null], [["sos with", "sos light", "flash sos", "signal for help", "helicopter", "get rescued", "sos", "call for help"], ["sinyal", "arama-kurtarma", "hab-ses"], null], [["no signal", "no network", "cant call", "phone not working", "network down"], ["hab-sebeke", "hab-mesh", "telsiz"], null], [["no internet", "offline messag", "bluetooth", "mesh"], ["hab-mesh", "hab-sebeke"], null], [["radio", "walkie", "pmr", "channel", "frequency", "ham"], ["telsiz", "hab-telsiz-kural", "amator"], null], [["crystal radio", "build a radio", "make a radio"], ["radyo", "radyo-dinleme"], null], [["morse"], ["mors", "isik-haber"], null], [["how do we meet", "meet my family", "meet up", "meeting place", "family in another", "find my family", "reach family", "meeting point", "family plan"], ["aile-iletisim", "hab-cocuk"], null], [["lost child", "child is missing", "my child lost"], ["hab-cocuk", "aile-iletisim"], "112"], [["fake news", "scam", "rumor"], ["hab-yanlis", "radyo-dinleme"], null], [["whistle"], ["hab-ses", "sinyal"], null], [["power cut", "power outage", "blackout", "no electricity", "no power"], ["elektrik-kesinti", "en-oncelik", "isik"], null], [["charge my phone", "charge phone", "phone dying", "battery low", "phone battery", "powerbank", "power bank"], ["en-oncelik", "sarj", "en-tasarruf"], null], [["save battery", "battery last longer", "make battery last"], ["en-tasarruf", "en-oncelik"], null], [["solar"], ["en-gunes", "gunes", "gunes-bakim"], null], [["electricity with a bike", "bike generator", "pedal power", "pedal generator", "hand crank"], ["en-insan", "dinamo", "mak-pedal"], null], [["generate electricity", "make electricity", "dynamo", "alternator"], ["en-secim", "dinamo", "jenerator"], null], [["generator"], ["jenerator", "en-secim"], null], [["car battery", "jump start"], ["arac-takviye", "aku"], null], [["battery"], ["aku", "en-pil", "en-mal-aku"], null], [["wind turbine", "wind power"], ["en-ruzgar", "ruzgar"], null], [["lemon battery", "potato battery"], ["limon"], null], [["flashlight", "torch", "candle", "no light", "lamp"], ["isik", "mum", "siginak-isik"], null], [["cable", "wire"], ["kablo-bulma", "kesit", "ekleme"], null], [["multimeter"], ["multimetre", "elk-temel"], null], [["without hunting", "get meat", "find meat", "meat without"], ["hayvan-genel", "bes-protein", "bocek"], null], [["disease spread", "stop disease", "spreading disease", "stop the spread", "germs spread", "prevent infection"], ["has-korunma", "el-yikama", "has-maske"], null], [["no food", "hungry", "starving", "find food", "food ran out", "havent eaten"], ["seh-su-yiyecek", "yenen-bitki", "oncelik"], null], [["edible", "can i eat", "wild plants", "foraging", "forage"], ["yenen-bitki", "bitki-kural", "karisan"], null], [["poisonous plant", "toxic plant", "is it poisonous", "hemlock"], ["zehirli-bitki", "karisan", "bitki-kural"], null], [["berries", "wild fruit", "nuts"], ["yenen-meyve", "bit-kusburnu"], null], [["eat insects", "eat bugs", "eat worms"], ["bocek", "hayvan-genel"], null], [["fishing", "catch fish", "fish="], ["olta", "balik", "cukur-tuzak"], null], [["trap"], ["tuzak-ilke", "tuzak", "ilmek-tuzak"], null], [["canning", "jar"], ["konserve", "yiyecek-stok"], null], [["food storage", "food stock", "pantry"], ["yiyecek-stok", "bes-stok", "konserve"], null], [["no fridge", "food spoil", "keep food", "food going bad"], ["yiyecek-koruma", "serinleme", "kurutma"], null], [["dry food", "drying", "dehydrate food"], ["kurutma", "kurutucu", "tah-kurutma"], null], [["bread", "yeast", "flour"], ["ekmek", "tah-un"], null], [["recipe", "what to cook"], ["stok-tarif", "az-yakit", "ates-pisirme"], null], [["cook without", "no gas cook", "cooking"], ["az-yakit", "ates-pisirme", "gunes-ocagi"], null], [["vitamin", "nutrition", "protein", "calorie"], ["bes-ihtiyac", "bes-vitamin", "bes-protein"], null], [["mould", "mold", "moldy"], ["tah-kuf", "yiyecek-stok"], null], [["toilet", "bathroom", "sanitation"], ["tuvalet", "kuru-tuvalet", "fosseptik"], null], [["wash hands", "no soap", "hygiene"], ["el-yikama", "hij-tippy", "sabun"], null], [["shower", "bathe", "wash body"], ["hij-vucut", "hij-sac"], null], [["dishes", "wash dishes"], ["hij-mutfak", "el-yikama"], null], [["rubbish", "garbage", "trash"], ["cop", "hij-atik"], null], [["rats", "mice", "flies", "pests"], ["hij-hasere", "tah-zararli"], null], [["make soap"], ["sabun", "kul"], null], [["laundry"], ["camasir", "hij-grisu"], null], [["drowning", "someone in the water", "person in the water", "someone fell into", "someone fell in", "save someone in water"], ["bogulana-yardim", "yuzme", "kpr"], "112"], [["cant swim", "stay afloat", "float"], ["yuzme", "akinti", "soguk-su"], null], [["rip current", "current pulling"], ["akinti", "yuzme"], null], [["fell through ice", "thin ice"], ["buz", "soguk-su"], "112"], [["cold water"], ["soguk-su", "hipotermi"], null], [["cross river", "cross a stream", "river crossing", "ford"], ["dere-gecis", "sal"], null], [["jellyfish", "sea urchin", "weever"], ["deniz-canli"], null], [["car in water", "car sinking", "car into water", "car went into", "car into a river", "car in a river", "car in the river", "drove into water", "car into the lake"], ["suya-dusen"], "112"], [["altitude", "mountain sickness"], ["yukseklik", "yamac", "dag-giyim"], null], [["desert"], ["col", "sicak-hava"], null], [["snow blind"], ["kar-korlugu"], null], [["walking on ice", "icy"], ["buz", "kar-hareket"], null], [["car broke", "breakdown", "stranded on road"], ["arac-acil", "arac-bakim", "arac-kit"], null], [["stuck in snow", "snowed in car", "car in snow", "stranded in snow"], ["karda-mahsur", "arac-kit"], null], [["flat tire", "flat tyre", "change tire", "change tyre", "puncture"], ["lastik", "lastik-yama"], null], [["brakes"], ["arac-acil"], "112"], [["fuel", "petrol", "gasoline", "diesel"], ["yakit", "jenerator"], null], [["knot", "tie a rope", "tie rope"], ["dugum-secim", "dugum-camadan", "dugum-izbarco"], null], [["tie two ropes", "join two ropes", "join ropes", "connect two ropes"], ["dugum-iskota", "dugum-secim"], null], [["knot for a tarp", "tarp knot", "tie down", "secure a load", "tighten rope", "guy line"], ["dugum-kamyoncu", "dugum-gergi"], null], [["make rope", "cordage"], ["ip-yapimi", "dok-lif"], null], [["repair", "fix", "broken item", "torn"], ["tamir-canta", "gecici-onarim", "yapistirma"], null], [["glue", "stick together"], ["yapistirma", "zamk"], null], [["knife", "sharpen"], ["bileme", "bicak-guvenligi", "bicak-secimi"], null], [["wet phone", "phone in water", "phone fell", "phone got wet", "dropped my phone in", "charging port"], ["telefon-bakim"], null], [["broken window", "broken glass"], ["ins-cam", "ins-kapi"], null], [["roof leak", "leaking roof"], ["ins-cati-onarim", "ins-sizdirmazlik"], null], [["patch a tent", "tent repair", "tear in tent", "repair tent", "sleeping bag repair", "fix jacket"], ["kumas-ekipman", "dikis"], null], [["sewing", "patch"], ["dikis", "kumas-ekipman"], null], [["shoes", "boots"], ["ayakkabi", "ayak"], null], [["bicycle", "bike"], ["bisiklet", "mak-pedal"], null], [["when to plant", "planting calendar", "what month plant", "sowing time"], ["bah-takvim", "bah-kolay"], null], [["vegetable", "garden", "seeds", "what to plant"], ["bah-kolay", "bah-takvim", "bah-fide"], null], [["chicken", "coop", "eggs"], ["tavuk", "kumes", "yumurta-saklama"], null], [["goat", "sheep", "cow", "milking"], ["keci-koyun", "inek", "sagim"], null], [["bees", "honey", "beekeeping"], ["ari", "bit-bal"], null], [["sick animal", "goat sick", "goat is sick", "sheep sick", "sheep is sick", "cow sick", "cow is sick", "animal is sick", "vet", "livestock sick"], ["vet-muayene", "vet-acil", "vet-ciftlik"], null], [["my cat", "my dog", "pet", "pets"], ["vet-ilk", "evcil-afet"], null], [["herbal", "herbs", "natural remedy"], ["bit-ilke", "bit-uyari", "bit-tablo"], null], [["painkiller", "headache"], ["ilac-cantasi", "bit-sogut"], null], [["emergency card", "blood type"], ["kart-ac", "hab-cocuk"], null], [["checklist"], ["liste-ev", "liste-5dk", "liste-aylik"], null], [["neighbours", "neighbors", "community", "group"], ["mahalle", "grup", "is-bolumu"], null], [["barter", "trade"], ["takas-deger", "takas-kural"], null], [["glossary", "what does the word", "meaning of the word", "technical term"], ["terimler"], null], [["sources", "references"], ["kaynaklar"], null], [["nosebleed", "nose bleed", "nose is bleeding", "bleeding nose", "bloody nose"], ["kanama"], null], [["water per day", "how much water", "survive without water", "without water how long", "how long without water"], ["oncelik", "su-saklama", "su-bulma"], null], [["keep warm outside", "warm at night", "stay warm", "keep warm at night"], ["isi-kaybi", "barinak-kurma", "uyku-duzen"], null], [["need a fire", "need fire", "make a fire now"], ["ates-temel", "ates-yontem"], null], [["keep meat", "store meat", "preserve meat", "meat without a fridge"], ["tuzlama", "et-pisirme", "kurutma"], null], [["dry fruit", "drying fruit", "dried fruit"], ["kurutma", "pekmez", "kurutucu"], null], [["clean a rabbit", "skin a rabbit", "gut a", "clean the animal", "skin an animal"], ["temizleme", "deri-yuzme"], null], [["without a pot", "no pot", "boil without"], ["tas-isitma", "su-aritma"], null], [["car battery phone", "charge phone from car", "phone from car battery", "car battery to charge"], ["sarj", "en-mal-aku", "aku"], null], [["dust on clothes", "decontaminat", "radioactive dust", "wash off radiation"], ["nuk-arinma", "kim-arinma"], null], [["stay inside after fallout", "how long stay inside", "leave the shelter", "when can we go out", "how long to stay inside"], ["nuk-cikis", "nuk-serpinti"], null], [["stranger in shock", "emotionally", "psychological first aid", "comfort someone", "calm someone down"], ["psi-ilkyardim", "panik"], null], [["water from snow", "melt snow", "eat snow", "drink snow"], ["su-bulma", "isi-kaybi"], null], [["urine", "pee", "drink my own"], ["su-bulma", "gunes-damitici"], null], [["water in the desert", "desert water"], ["su-bulma", "col", "gunes-damitici"], null], [["make a bed", "bed in", "bedding"], ["uyku-duzen", "yatak-rulosu"], null], [["best wood", "which wood", "firewood", "what wood"], ["odun-sec", "ates-odun"], null], [["carry a fire", "carry fire", "transport fire", "keep fire overnight", "keep the fire going"], ["ates-tasima", "ates-temel"], null], [["animals can i eat", "which animals", "eat animals", "animals are edible"], ["hayvan-genel", "bocek"], null], [["smoke fish", "smoke meat", "smoking fish", "smoking meat", "smoked"], ["tuzlama", "et-urun"], null], [["weevil", "bugs in rice", "bugs in flour", "grain bugs", "safe from bugs", "insects in food", "pests in food"], ["tah-zararli", "tah-ambar"], null], [["diabetic", "no insulin", "insulin ran out"], ["kronik", "ilk-nobet"], null], [["pregnant bleeding", "pregnant and bleeding", "bleeding while pregnant"], ["hamile", "dogum"], "112"], [["moss", "natural signs", "signs in nature", "anthill"], ["kucuk-isaret", "golge"], null], [["weather", "rain is coming", "predict", "forecast", "clouds"], ["hava", "firtina"], null], [["war started", "war broke out", "war begins", "war has started"], ["savas", "oncelik", "siginak-tur"], null], [["tear gas", "pepper spray"], ["kim-sizinti", "kim-arinma"], null]], "ES": {"wasp": "bee", "wasps": "bee", "hornet": "bee", "stung": "sting", "doctor": "medical help hospital", "hospital": "medical help", "ambulance": "medical help"}, "ACIL": {"112": "If life is in danger, call the emergency number first (112 in Europe and Türkiye).", "114": "For poisoning in Türkiye, call 114 (National Poison Centre). Elsewhere call your local poison centre. Call the emergency number if the person is unconscious or struggling to breathe."}, "T": {"ph": "Type what happened… (e.g. I burned my hand)", "send": "Send", "hello": "Hi! Tell me in your own words what happened or what you want to know, and I will find the best part of the guide for you.", "note": "🔌 Works offline. It only shows checked information from this guide and never makes things up. It does not replace a doctor or the emergency number.", "starters": ["I burned my hand", "Someone is choking", "Earthquake, what do I do", "How do I purify water", "I am lost in the forest", "Power cut, phone dying", "Snake bite", "Start a fire without matches"], "found": "Here is what I found:", "maybe": "I am not completely sure, but this may help:", "basit": "In short:", "more": "More in the full article…", "open": "Open the full article", "rel": "These may also help:", "choose": "I did not quite get that. Is it one of these?", "fixed": "I understood:", "none": "I could not find this in the guide. Try other words or look at one of these:", "small": {"selam": "Hi! What happened, how can I help?", "tesekkur": "You are welcome. Take care, I am here if you need anything else.", "kim": "I am the guide’s assistant. I search what you type in the guide’s articles and show the best match. No internet needed, and I never make up answers.", "nasil": "I am fine, thanks. How are you, is something wrong?"}}}, SOS=[["instagram", "Instagram", "@hayattakal.app", "https://www.instagram.com/hayattakal.app/", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".6\" fill=\"currentColor\"/><\/svg>"], ["youtube", "YouTube", "@hayattakalmarehberin", "https://www.youtube.com/@hayattakalmarehberin", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"4\"/><path d=\"m10 9 5 3-5 3Z\" fill=\"currentColor\"/><\/svg>"], ["tiktok", "TikTok", "@hayattakal.app", "https://www.tiktok.com/@hayattakal.app", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 3.5v11.2a3.7 3.7 0 1 1-3.2-3.7\"/><path d=\"M14 3.5c.5 2.6 2.4 4.3 5 4.5\"/><\/svg>"], ["facebook", "Facebook", "Hayatta Kalma Rehberi", "https://www.facebook.com/people/Hayatta-Kalma-Rehberi/61596986207050/", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14.5 21v-7.5h2.7l.4-3.2h-3.1V8.4c0-.9.3-1.6 1.6-1.6h1.6V4a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.3H8.6v3.2h2.7V21\"/><\/svg>"], ["x", "X (Twitter)", "@hayattakalmaapp", "https://x.com/hayattakalmaapp", "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4l16 16M20 4 4 20\"/><\/svg>"]], PLAY="https://play.google.com/store/apps/details?id=com.drozayapps.hayattakal", CRIT=["kpr", "kanama", "bogulma", "deprem", "yanik", "ilk-zehir"], ICON={"home": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11.5 12 4l9 7.5\"/><path d=\"M5.5 10v9.5h13V10\"/><path d=\"M10 19.5v-5h4v5\"/><\/svg>", "chat": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 11.5c0 4.1-3.6 7.5-8 7.5-1.2 0-2.3-.2-3.3-.6L4 20l1.3-3.9C4.5 14.8 4 13.2 4 11.5 4 7.4 7.6 4 12 4s8 3.4 8 7.5Z\"/><\/svg>", "sos": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5v5.5\"/><circle cx=\"12\" cy=\"16.3\" r=\".4\" fill=\"currentColor\"/><\/svg>", "social": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"12\" r=\"2.6\"/><circle cx=\"17\" cy=\"6.5\" r=\"2.6\"/><circle cx=\"17\" cy=\"17.5\" r=\"2.6\"/><path d=\"m9.3 10.8 5.4-3M9.3 13.2l5.4 3\"/><\/svg>", "set": "<svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.6 7.6 0 0 0-2.6-1.5L14.1 2.5h-4l-.4 2.5a7.6 7.6 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-.9a7.6 7.6 0 0 0 2.6 1.5l.4 2.5h4l.4-2.5a7.6 7.6 0 0 0 2.6-1.5l2.3.9 2-3.4-2-1.5Z\"/><\/svg>"}, VER="1.1.3";
+var STEPS={"deprem": "<div class=\"asstep\"><figure><img src=\"../img/anim/deprem-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Drop<\/figcaption><\/figure><figure><img src=\"../img/anim/deprem-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Take cover under the table, protect your head<\/figcaption><\/figure><figure><img src=\"../img/anim/deprem-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Hold on to the table leg<\/figcaption><\/figure><\/div>", "yag-yangini": "<div class=\"asstep\"><figure><img src=\"../img/anim/yag-yangini-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Never pour water on it!<\/figcaption><\/figure><figure><img src=\"../img/anim/yag-yangini-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Slide a lid on from the side<\/figcaption><\/figure><figure><img src=\"../img/anim/yag-yangini-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Turn off the heat, keep the lid on<\/figcaption><\/figure><\/div>", "tsunami": "<div class=\"asstep\"><figure><img src=\"../img/anim/tsunami-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> If the sea pulls back, danger is coming<\/figcaption><\/figure><figure><img src=\"../img/anim/tsunami-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Run to high ground at once<\/figcaption><\/figure><figure><img src=\"../img/anim/tsunami-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Stay up high<\/figcaption><\/figure><\/div>", "nuk-serpinti": "<div class=\"asstep\"><figure><img src=\"../img/anim/nuk-serpinti-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Turn your back to the flash, shield your eyes<\/figcaption><\/figure><figure><img src=\"../img/anim/nuk-serpinti-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Go down to a solid basement<\/figcaption><\/figure><figure><img src=\"../img/anim/nuk-serpinti-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Wait inside with water and a radio<\/figcaption><\/figure><\/div>", "gunes": "<div class=\"asstep\"><figure><img src=\"../img/anim/gunes-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Panel → charge controller → battery<\/figcaption><\/figure><figure><img src=\"../img/anim/gunes-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> The battery charges by day<\/figcaption><\/figure><figure><img src=\"../img/anim/gunes-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> At night it runs the lamp and phone<\/figcaption><\/figure><\/div>", "ates-temel": "<div class=\"asstep\"><figure><img src=\"../img/anim/ates-temel-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Light the tinder<\/figcaption><\/figure><figure><img src=\"../img/anim/ates-temel-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Build a kindling tepee over it<\/figcaption><\/figure><figure><img src=\"../img/anim/ates-temel-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Add fuel wood<\/figcaption><\/figure><\/div>", "dere-gecis": "<div class=\"asstep\"><figure><img src=\"../img/anim/dere-gecis-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Undo the hip belt, take a stick<\/figcaption><\/figure><figure><img src=\"../img/anim/dere-gecis-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Face upstream, move diagonally down<\/figcaption><\/figure><figure><img src=\"../img/anim/dere-gecis-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Climb out downstream<\/figcaption><\/figure><\/div>", "yuzme": "<div class=\"asstep\"><figure><img src=\"../img/anim/yuzme-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Tilt your head back<\/figcaption><\/figure><figure><img src=\"../img/anim/yuzme-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Spread out like a star and relax<\/figcaption><\/figure><figure><img src=\"../img/anim/yuzme-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Wave an arm for help<\/figcaption><\/figure><\/div>", "ilk-sargi": "<div class=\"asstep\"><figure><img src=\"../img/anim/ilk-sargi-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Place the triangle under the arm<\/figcaption><\/figure><figure><img src=\"../img/anim/ilk-sargi-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Bring the lower end up to the shoulder<\/figcaption><\/figure><figure><img src=\"../img/anim/ilk-sargi-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Tie at the side of the neck<\/figcaption><\/figure><\/div>", "ins-hasar": "<div class=\"asstep\"><figure><img src=\"../img/anim/ins-hasar-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Hairline plaster crack: usually surface only<\/figcaption><\/figure><figure><img src=\"../img/anim/ins-hasar-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> X crack: stay out, get it checked<\/figcaption><\/figure><figure><img src=\"../img/anim/ins-hasar-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Column or beam crack: move away now<\/figcaption><\/figure><\/div>", "kar-barinagi": "<div class=\"asstep\"><figure><img src=\"../img/anim/kar-barinagi-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Dig a low entrance tunnel<\/figcaption><\/figure><figure><img src=\"../img/anim/kar-barinagi-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Hollow out a dome going upward<\/figcaption><\/figure><figure><img src=\"../img/anim/kar-barinagi-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Poke an air hole, sit on the raised bench<\/figcaption><\/figure><\/div>", "kpr": "<div class=\"asstep\"><figure><img src=\"../img/anim/kpr-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Hands on the centre of the chest<\/figcaption><\/figure><figure><img src=\"../img/anim/kpr-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Push hard and fast, 100-120 a minute<\/figcaption><\/figure><figure><img src=\"../img/anim/kpr-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Tilt the head back, give 2 breaths<\/figcaption><\/figure><\/div>", "bogulma": "<div class=\"asstep\"><figure><img src=\"../img/anim/bogulma-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Hands at the throat: choking<\/figcaption><\/figure><figure><img src=\"../img/anim/bogulma-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Lean them forward, 5 back blows<\/figcaption><\/figure><figure><img src=\"../img/anim/bogulma-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> 5 inward and upward thrusts above the navel<\/figcaption><\/figure><\/div>", "kanama": "<div class=\"asstep\"><figure><img src=\"../img/anim/kanama-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Press firmly with a clean pad<\/figcaption><\/figure><figure><img src=\"../img/anim/kanama-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Wrap a tight bandage over it<\/figcaption><\/figure><figure><img src=\"../img/anim/kanama-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> If it will not stop, tourniquet above the wound<\/figcaption><\/figure><\/div>", "ev-yangini": "<div class=\"asstep\"><figure><img src=\"../img/anim/ev-yangini-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Pull the pin<\/figcaption><\/figure><figure><img src=\"../img/anim/ev-yangini-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Aim at the base of the fire<\/figcaption><\/figure><figure><img src=\"../img/anim/ev-yangini-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Squeeze and sweep side to side<\/figcaption><\/figure><\/div>", "ates-yontem": "<div class=\"asstep\"><figure><img src=\"../img/anim/ates-yontem-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Saw the bow back and forth<\/figcaption><\/figure><figure><img src=\"../img/anim/ates-yontem-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Lift the ember on a leaf<\/figcaption><\/figure><figure><img src=\"../img/anim/ates-yontem-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Blow into the tinder nest<\/figcaption><\/figure><\/div>", "su-aritma": "<div class=\"asstep\"><figure><img src=\"../img/anim/su-aritma-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Strain through a cloth<\/figcaption><\/figure><figure><img src=\"../img/anim/su-aritma-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Bring to a rolling boil<\/figcaption><\/figure><figure><img src=\"../img/anim/su-aritma-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Pour into a clean bottle once cool<\/figcaption><\/figure><\/div>", "gunes-damitici": "<div class=\"asstep\"><figure><img src=\"../img/anim/gunes-damitici-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Hole, cup and plastic sheet<\/figcaption><\/figure><figure><img src=\"../img/anim/gunes-damitici-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Drops form under the plastic<\/figcaption><\/figure><figure><img src=\"../img/anim/gunes-damitici-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Drops run down into the cup<\/figcaption><\/figure><\/div>", "yildiz": "<div class=\"asstep\"><figure><img src=\"../img/anim/yildiz-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Find the two end stars of the Big Dipper<\/figcaption><\/figure><figure><img src=\"../img/anim/yildiz-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Extend the gap five times<\/figcaption><\/figure><figure><img src=\"../img/anim/yildiz-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Below that star is north<\/figcaption><\/figure><\/div>", "pusula-yap": "<div class=\"asstep\"><figure><img src=\"../img/anim/pusula-yap-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Stroke the needle on a magnet, one way<\/figcaption><\/figure><figure><img src=\"../img/anim/pusula-yap-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Lay it on a floating leaf<\/figcaption><\/figure><figure><img src=\"../img/anim/pusula-yap-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> It settles north-south<\/figcaption><\/figure><\/div>", "akinti": "<div class=\"asstep\"><figure><img src=\"../img/anim/akinti-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Stay calm, float with it<\/figcaption><\/figure><figure><img src=\"../img/anim/akinti-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Swim parallel to the shore<\/figcaption><\/figure><figure><img src=\"../img/anim/akinti-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Once out of it, swim back to shore<\/figcaption><\/figure><\/div>", "bogulana-yardim": "<div class=\"asstep\"><figure><img src=\"../img/anim/bogulana-yardim-0.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>1<\/b> Close: reach<\/figcaption><\/figure><figure><img src=\"../img/anim/bogulana-yardim-1.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>2<\/b> Farther: throw<\/figcaption><\/figure><figure><img src=\"../img/anim/bogulana-yardim-2.webp\" alt=\"\" loading=\"lazy\"><figcaption><b>3<\/b> Far: go by boat, never swim in<\/figcaption><\/figure><\/div>"};
+/* alt bar */
+var bar=document.createElement('div'); bar.id='altbar';
+var items=[['','home',L.bar[0],''],['asistan','chat',L.bar[1],''],['acil','sos',L.bar[2],'acil'],['takipet','social',L.bar[3],''],['ayarlar','set',L.bar[4],'']];
+bar.innerHTML='<nav>'+items.map(function(it){return '<a href="#'+it[0]+'" data-h="'+it[0]+'" class="'+it[3]+'">'+ICON[it[1]]+'<span>'+it[2]+'</span></a>';}).join('')+'</nav>';
+document.body.appendChild(bar);
+bar.querySelector('[data-h=""]').addEventListener('click',function(e){e.preventDefault(); var q=document.getElementById('q'); if(q) q.value=''; if(location.hash&&location.hash!=='#') location.hash=''; else { window.scrollTo({top:0,behavior:'smooth'}); }});
+function mark(){var h=location.hash.slice(1), k='';
+ if(h==='asistan')k='asistan'; else if(h==='acil')k='acil'; else if(h==='takipet')k='takipet'; else if(h==='ayarlar')k='ayarlar'; else if(!h)k='';else k=null;
+ bar.querySelectorAll('a').forEach(function(a){a.classList.toggle('on',k!==null&&a.dataset.h===k);});}
+function sizes(){var hd=document.querySelector('header'), nb=bar.querySelector('nav');
+ document.documentElement.style.setProperty('--hh',(hd?hd.getBoundingClientRect().height:64)+'px');
+ document.documentElement.style.setProperty('--bh',(bar.getBoundingClientRect().height-4)+'px');}
+window.addEventListener('resize',sizes);
+var settings=document.getElementById('settings'), sHome=settings?settings.parentNode:null, sNext=settings?settings.nextSibling:null;
+function restoreSettings(){ if(settings&&settings.parentNode!==sHome) sHome.insertBefore(settings,sNext); document.body.classList.remove('asmode'); }
+/* asistan */
+var asNode=null, asReady=false;
+function viewAsistan(){
+ setTitle(L.tAs,false); document.body.classList.add('asmode'); sizes();
+ if(!asReady){ ASISTAN.init({A:A,BASIT:(typeof BASIT!=='undefined'?BASIT:{}),N:AS.N,ES:AS.ES,ACIL:AS.ACIL,skipCat:{kaynak:1}}); asReady=true; }
+ if(!asNode){ asNode=document.createElement('div'); asNode.id='asv';
+  ASISTAN_UI.mount(asNode,{T:AS.T,steps:STEPS,open:function(id){location.hash='a-'+id;}}); }
+ main.innerHTML=''; main.appendChild(asNode);
+ window.scrollTo(0,0); setTimeout(function(){sizes(); var lg=asNode.querySelector('.aslog'); if(lg) lg.scrollTop=lg.scrollHeight;},30);
+}
+/* acil */
+function viewAcil(){
+ setTitle(L.tAcil,false);
+ var crit=CRIT.map(function(id){return A.find(function(a){return a.id===id;});}).filter(Boolean);
+ var tools=(typeof TOOLS1!=='undefined'?TOOLS1.filter(function(t){return t[0]!=='mors';}):[]).concat([L.kart]);
+ main.innerHTML='<a class="acall" href="tel:112"><span class="n">112</span><span><b>'+L.call112+'</b><small>'+L.call112s+'</small></span><span class="ph">📞</span></a>'+
+  '<a class="acall z" href="tel:114"><span class="n">114</span><span><b>'+L.call114+'</b><small>'+L.call114s+'</small></span><span class="ph">📞</span></a>'+
+  '<p class="foot" style="margin:4px 2px 14px">'+L.acilNote+'</p>'+
+  '<div class="sec">'+L.crit+'</div><div class="acrit">'+crit.map(function(a){return '<a href="#a-'+a.id+'">'+esc(a.t.split(/[(:]/)[0].trim())+'</a>';}).join('')+'</div>'+
+  '<div class="sec" style="margin-top:12px">'+L.tools+'</div><div class="grid">'+tools.map(function(t){return '<a class="tile" href="#'+t[0]+'"><div class="e">'+t[1]+'</div><b>'+t[2]+'</b><small>'+t[3]+'</small></a>';}).join('')+'</div>'+
+  '<p style="text-align:center;margin-top:12px"><a href="#acilarac">'+L.allTools+'</a></p>';
+}
+/* sosyal */
+function viewSosyal(){
+ setTitle(L.tSos,false);
+ main.innerHTML='<p>'+L.sosInfo+'</p><div class="sosl">'+SOS.map(function(s){return '<a href="'+s[3]+'" target="_blank" rel="noopener">'+s[4]+'<span><b>'+s[1]+'</b><small>'+esc(s[2])+'</small></span><span class="go">›</span></a>';}).join('')+'</div>'+
+  '<div class="sosb"><button id="shr">'+L.share+'</button><a href="'+PLAY+'" target="_blank" rel="noopener">'+L.rate+'</a></div><p class="foot">'+L.net+'</p>';
+ document.getElementById('shr').onclick=function(){
+  if(navigator.share){navigator.share({title:document.title,text:L.shareText,url:PLAY}).catch(function(){});}
+  else { try{navigator.clipboard.writeText(L.shareText+' '+PLAY); this.textContent=L.copied;}catch(e){} }
+ };
+}
+/* ayarlar */
+function viewAyarlar(){
+ setTitle(L.tSet,false);
+ main.innerHTML='<div class="setpage" id="setpg"></div>';
+ var pg=document.getElementById('setpg'); if(settings){ pg.appendChild(settings); }
+ pg.insertAdjacentHTML('beforeend','<div class="sec" style="margin-top:16px">'+L.about+'</div><div class="setabout"><div>'+L.ver+'<span>'+VER+'</span></div><a href="#a-terimler">'+L.gloss+'<span>›</span></a><a href="#a-kaynaklar">'+L.lic+'<span>›</span></a></div>');
+}
+var _r0=_route;
+_route=function(){
+ var h=decodeURIComponent(location.hash.slice(1));
+ restoreSettings();
+ if(h==='asistan'){ closeMap(); viewAsistan(); }
+ else if(h==='acil'){ closeMap(); viewAcil(); }
+ else if(h==='takipet'){ closeMap(); viewSosyal(); }
+ else if(h==='ayarlar'){ closeMap(); viewAyarlar(); }
+ else _r0();
+ mark();
+};
+mark(); sizes();
+if(['asistan','acil','takipet','ayarlar'].indexOf(location.hash.slice(1))>=0) route();
 })();
 </script></body>
 </html>

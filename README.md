@@ -36,7 +36,7 @@ Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuz
 
 ## Araçlar
 
-El feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, dünya haritası (ülke bilgi kartları, şehirler, nehirler, dağlar), Türkiye haritası (illere göre ürünler, bölgelere göre yabani yenebilir bitkiler), teknik kelimeler için terimler sözlüğü, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 822 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
+Günlük dille sorulan soruya rehberden cevap bulan internetsiz asistan, alt bardan tek dokunuşla açılan acil ekranı (112 ve 114 araması, en kritik konular), el feneri ve SOS, Mors çevirici, düdük, KPR ritmi, pusula ve GPS, dünya haritası (ülke bilgi kartları, şehirler, nehirler, dağlar), Türkiye haritası (illere göre ürünler, bölgelere göre yabani yenebilir bitkiler), teknik kelimeler için terimler sözlüğü, hesaplayıcılar, stok ve ilaç takibi, günlük, gün doğumu ve ay evresi, acil durum kartı, sözlük (EN, DE, FR, AR, FA, RU), 822 soruluk "Kendini Dene" soru bankası (doğru bildiğin sorular uzun süre tekrar gelmez, yanlışların birkaç test sonra yeniden sorulur), konu sınavları, senaryolar ve sesli okuma.
 
 ## Çocuk köşesi
 
@@ -110,7 +110,7 @@ A handbook you can open on your phone with no connection during an earthquake, w
 
 ## Tools
 
-Flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, a world map (country fact cards, cities, rivers, mountains), a Türkiye map (crops by province, edible wild plants by region), a glossary of technical words, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 822-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
+An offline assistant that finds the answer in the guide for questions typed in everyday words, an emergency screen one tap away in the bottom bar (call buttons and the most critical articles), flashlight and SOS, Morse translator, whistle, CPR rhythm, compass and GPS, a world map (country fact cards, cities, rivers, mountains), a Türkiye map (crops by province, edible wild plants by region), a glossary of technical words, calculators, supply and medicine trackers, log, sunrise and moon phase, emergency card, phrasebook (Turkish, German, French, Arabic, Persian, Russian), a 822-question "Test Yourself" bank (questions you got right stay away for a long time, wrong ones come back a few tests later), topic quizzes, scenarios and read-aloud.
 
 ## Kids' Corner
 
