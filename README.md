@@ -1,12 +1,18 @@
 # Hayatta Kalma Rehberi
 
-**İnternet olmadan çalışan, Türkçe, ücretsiz hayatta kalma ve afet rehberi.**
+**İnternet olmadan çalışan, beş dilli (Türkçe, İngilizce, İspanyolca, Portekizce, Fransızca), ücretsiz hayatta kalma ve afet rehberi.**
 
 Deprem, savaş, sel, uzun süreli elektrik kesintisi gibi durumlarda telefonunuzda, internete ihtiyaç duymadan açabileceğiniz bir el kitabı. Bir HTML dosyası ve resim klasöründen oluşur, kurulum gerektirmez, reklam ve takip içermez.
 
 👉 **Uygulamayı açın:** https://hayattakal.github.io/hayatta-kalma-rehberi/
 
 🇬🇧 **English version:** https://hayattakal.github.io/hayatta-kalma-rehberi/en/ ([jump to English](#english))
+
+🇪🇸 **Español:** https://hayattakal.github.io/hayatta-kalma-rehberi/es/
+
+🇧🇷 **Português:** https://hayattakal.github.io/hayatta-kalma-rehberi/pt/
+
+🇫🇷 **Français:** https://hayattakal.github.io/hayatta-kalma-rehberi/fr/
 
 <p>
 <img src="ekran/anasayfa.png" width="180" alt="Ana sayfa">
@@ -52,7 +58,7 @@ Rehber hiçbir kişisel veri toplamaz. Hesap, reklam, analiz ya da takip aracı 
 
 ## Kaynaklar ve teşekkür
 
-İçerik, kamuya açık kaynaklardaki bilgiler esas alınarak sade Türkçeyle yeniden yazılmıştır. Tam liste uygulamadaki **Bu rehberin dayandığı kaynaklar** konusunda yer alır ve her güncellemede yenilenir (son güncelleme: 29 Kasım 2026).
+İçerik, kamuya açık kaynaklardaki bilgiler esas alınarak sade Türkçeyle yeniden yazılmıştır. Tam liste uygulamadaki **Bu rehberin dayandığı kaynaklar** konusunda yer alır ve her güncellemede yenilenir (son güncelleme: 23 Aralık 2026).
 
 - **Genel hayatta kalma:** ABD Kara Kuvvetleri ATP 3-50.21, FM 21-76 ve FM 21-76-1; FEMA "Are You Ready?" ve Ready.gov
 - **Doğada hayatta kalma ve bushcraft:** FM 21-76 (1957, 1992), ABD Hava Kuvvetleri Basic Survival Training ders notları (1950–51), FAA CAMI Basic Survival Skills for Aviation, SAS Survival Handbook (Wiseman), Northern Bushcraft (Kochanski), Essential Survival (Towell), 365 Essential Survival Skills (Stewart), U.S. Navy SEAL Survival Handbook, Australian Bushcraft ve The Ten Bushcraft Books (Graves), Bushcraft 101 (Canterbury), Jack Mountain Bushcraft (Smith), Scouting America Wilderness Survival (2026), You Alone in the Maine Woods (2020), Envirothon 2022, Portland Polisi Emergency Survival Handbook (2012)

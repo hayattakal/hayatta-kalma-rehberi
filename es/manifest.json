@@ -1,0 +1,1 @@
+{"name": "Guía de supervivencia", "short_name": "Supervivencia", "start_url": "./index.html", "display": "standalone", "background_color": "#14171a", "theme_color": "#14171a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "lang": "es"}
