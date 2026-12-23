@@ -1,0 +1,83 @@
+<tr-TR>
+• Uygulama artık İspanyolca, Portekizce ve Fransızca da konuşuyor. Dili Ayarlar'dan değiştirebilirsin.
+• Bebekte kalp masajı ve boğulma bilgisi güncel kılavuza göre yenilendi.
+• 100'den fazla metin düzeltmesi yapıldı.
+• Asistan sorularını daha doğru anlıyor.
+• Dünya haritasındaki yanlış adlar düzeltildi.
+• Ayarlar ekranı daha rahat kullanılıyor.
+</tr-TR>
+<en-US>
+• The app now speaks Spanish, Portuguese and French too. Change the language in Settings.
+• Infant CPR and choking advice updated to the latest guidelines.
+• More than 100 text corrections.
+• The assistant understands your questions better.
+• Wrong names on the world map and compass letters fixed.
+• A tidier Settings screen.
+</en-US>
+<es-419>
+• ¡La aplicación ya está en español! Más de 560 temas, 822 preguntas y todas las herramientas, sin internet.
+• RCP y atragantamiento en bebés, según las guías más recientes.
+• El asistente entiende mejor tus preguntas.
+• Corregidos nombres del mapa del mundo.
+• Puedes cambiar el idioma en Ajustes.
+</es-419>
+<es-ES>
+• ¡La aplicación ya está en español! Más de 560 temas, 822 preguntas y todas las herramientas, sin internet.
+• RCP y atragantamiento en bebés, según las guías más recientes.
+• El asistente entiende mejor tus preguntas.
+• Corregidos nombres del mapa del mundo.
+• Puedes cambiar el idioma en Ajustes.
+</es-ES>
+<pt-BR>
+• O aplicativo agora está em português! Mais de 560 temas, 822 perguntas e todas as ferramentas, sem internet.
+• RCP e engasgo em bebês conforme as diretrizes mais recentes.
+• O assistente entende melhor suas perguntas.
+• Nomes corrigidos no mapa-múndi.
+• Você pode trocar o idioma em Ajustes.
+</pt-BR>
+<ar>
+أُضيفت الإسبانية والبرتغالية والفرنسية، وصُحّح أكثر من 100 نص، وتحسّن المساعد وخريطة العالم.
+</ar>
+<id>
+Bahasa Spanyol, Portugis, dan Prancis ditambahkan. Lebih dari 100 teks diperbaiki. Asisten dan peta dunia lebih baik.
+</id>
+<ru-RU>
+Добавлены испанский, португальский и французский языки. Исправлено более 100 текстов. Улучшены помощник и карта мира.
+</ru-RU>
+<uk>
+Додано іспанську, португальську та французьку мови. Виправлено понад 100 текстів. Покращено помічника та карту світу.
+</uk>
+<az-AZ>
+İspan, portuqal və fransız dilləri əlavə olundu. 100-dən çox mətn düzəldildi. Köməkçi və dünya xəritəsi yaxşılaşdırıldı.
+</az-AZ>
+<hi-IN>
+स्पेनिश, पुर्तगाली और फ़्रेंच भाषाएँ जोड़ी गईं। 100 से ज़्यादा पाठ सुधारे गए। सहायक और विश्व मानचित्र बेहतर हुए।
+</hi-IN>
+<fr-FR>
+• L’application est maintenant en français ! Plus de 560 fiches, 822 questions et tous les outils, sans internet.
+• Massage cardiaque et étouffement du nourrisson selon les recommandations récentes.
+• L’assistant comprend mieux vos questions.
+• Noms corrigés sur la carte du monde.
+• La langue se change dans Réglages.
+</fr-FR>
+<fr-CA>
+• L’application est maintenant en français ! Plus de 560 fiches, 822 questions et tous les outils, sans internet.
+• Massage cardiaque et étouffement du nourrisson selon les recommandations récentes.
+• L’assistant comprend mieux vos questions.
+• Noms corrigés sur la carte du monde.
+• La langue se change dans Réglages.
+</fr-CA>
+<pt-PT>
+• O aplicativo agora está em português! Mais de 560 temas, 822 perguntas e todas as ferramentas, sem internet.
+• RCP e engasgo em bebês conforme as diretrizes mais recentes.
+• O assistente entende melhor suas perguntas.
+• Nomes corrigidos no mapa-múndi.
+• Você pode trocar o idioma em Ajustes.
+</pt-PT>
+<es-US>
+• ¡La aplicación ya está en español! Más de 560 temas, 822 preguntas y todas las herramientas, sin internet.
+• RCP y atragantamiento en bebés, según las guías más recientes.
+• El asistente entiende mejor tus preguntas.
+• Corregidos nombres del mapa del mundo.
+• Puedes cambiar el idioma en Ajustes.
+</es-US>
