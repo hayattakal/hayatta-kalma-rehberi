@@ -41,7 +41,7 @@
     } else go();
   }
 
-  var voices = [{ lang: 'tr-TR', name: 'Android', localService: true, default: M.lang === 'tr-TR' }, { lang: 'en-US', name: 'Android', localService: true, default: M.lang === 'en-US' }];
+  var voices = ['tr-TR', 'en-US', 'es-ES', 'pt-BR', 'fr-FR'].map(function (l) { return { lang: l, name: 'Android', localService: true, default: M.lang === l }; });
   var synth = {
     speak: function (u) { queue.push(u); if (!busy) next(gen); },
     cancel: function () { gen++; queue = []; busy = false; try { TTS.stop(); } catch (e) {} },

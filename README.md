@@ -1,11 +1,11 @@
 # Hayatta Kalma Rehberi · Android paketi
 
-Bu klasör, rehberin web sürümünü (index.html ve en/index.html) Capacitor ile Android uygulamasına çevirir. Rehberin bütün içeriği APK'nın içine gömülür, bu yüzden uygulama ilk açılıştan itibaren internetsiz çalışır.
+Bu klasör, rehberin web sürümünü (index.html ile en, es, pt ve fr klasörleri) Capacitor ile Android uygulamasına çevirir. Rehberin bütün içeriği APK'nın içine gömülür, bu yüzden uygulama ilk açılıştan itibaren internetsiz çalışır.
 
 - Paket adı: `com.drozayapps.hayattakal` (Play Store'a ilk yüklemeden sonra değiştirilemez)
 - Hedef: Android 16 (API 36), en düşük Android 7 (API 24)
 - İzinler: yalnızca konum (Pusula ve Konum aracı için, isteğe bağlı)
-- Dil: telefon Türkçe ise Türkçe, değilse İngilizce sürüm açılır. Ayarlardaki dil bağlantısıyla değiştirilebilir ve seçim hatırlanır.
+- Dil: telefon Türkçe, İspanyolca, Portekizce ya da Fransızca ise o sürüm, değilse İngilizce açılır. Ayarlardaki dil bağlantısıyla değiştirilebilir ve seçim hatırlanır.
 
 ## Deneme APK'sı (bilgisayara bir şey kurmadan)
 
