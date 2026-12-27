@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     env:
       HAS_KEY: ${{ secrets.ASC_KEY_ID != '' }}
     steps:
@@ -27,7 +27,10 @@ jobs:
           node-version: 22
 
       - name: Xcode sürümünü seç
-        run: sudo xcode-select -s /Applications/Xcode_16.4.app || true; xcodebuild -version
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          [ -n "$X" ] && sudo xcode-select -s "$X"
+          xcodebuild -version
 
       - name: Paketleri kur ve içeriği kopyala
         run: |
