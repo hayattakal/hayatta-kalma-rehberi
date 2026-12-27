@@ -1,0 +1,82 @@
+name: iOS derleme (App Store)
+
+# ios dalına her gönderimde iOS uygulaması derlenir.
+# App Store Connect API anahtarı GitHub sırlarına eklendiyse (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8)
+# uygulama imzalanır ve App Store Connect'e (TestFlight) yüklenir. Anahtar yoksa sadece derleme denenir.
+on:
+  push:
+    branches: [ios]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    env:
+      HAS_KEY: ${{ secrets.ASC_KEY_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rehberin güncel web sürümünü al (main dalı)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: web
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Xcode sürümünü seç
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app || true; xcodebuild -version
+
+      - name: Paketleri kur ve içeriği kopyala
+        run: |
+          npm ci
+          node hazirla.js web
+          npx cap sync ios
+
+      - name: Derleme numarası
+        run: |
+          cd ios/App
+          sed -i '' "s/CURRENT_PROJECT_VERSION = [0-9]*;/CURRENT_PROJECT_VERSION = ${GITHUB_RUN_NUMBER};/" App.xcodeproj/project.pbxproj
+
+      - name: Simülatör için derle (imzasız deneme)
+        if: env.HAS_KEY != 'true'
+        working-directory: ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -30
+
+      - name: API anahtarını hazırla
+        if: env.HAS_KEY == 'true'
+        run: |
+          mkdir -p ~/private_keys
+          echo "${{ secrets.ASC_KEY_P8 }}" > ~/private_keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8
+
+      - name: Arşivle ve App Store Connect'e yükle
+        if: env.HAS_KEY == 'true'
+        working-directory: ios/App
+        run: |
+          KEY=~/private_keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $KEY -authenticationKeyID ${{ secrets.ASC_KEY_ID }} -authenticationKeyIssuerID ${{ secrets.ASC_ISSUER_ID }}"
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/App.xcarchive \
+            DEVELOPMENT_TEAM=F255PD5444 CODE_SIGN_STYLE=Automatic $AUTH archive | tail -30
+          cat > build/ExportOptions.plist <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>F255PD5444</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath build/App.xcarchive \
+            -exportOptionsPlist build/ExportOptions.plist -exportPath build/out $AUTH | tail -30
+
+      - name: Anahtarı sil
+        if: always()
+        run: rm -rf ~/private_keys

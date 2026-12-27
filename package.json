@@ -2,7 +2,7 @@
   "name": "hayatta-kalma-android",
   "version": "1.0.0",
   "private": true,
-  "description": "Hayatta Kalma Rehberi - Android (Capacitor) paketi",
+  "description": "Hayatta Kalma Rehberi - Android ve iOS (Capacitor) paketi",
   "scripts": {
     "hazirla": "node hazirla.js && npx cap sync android"
   },
@@ -11,6 +11,7 @@
     "@capacitor/android": "^8.6.2",
     "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^8.6.2",
+    "@capacitor/ios": "^8.7.2",
     "@capacitor/local-notifications": "^8.3.1"
   },
   "devDependencies": {
