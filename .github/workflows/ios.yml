@@ -61,11 +61,14 @@ jobs:
         if: env.HAS_KEY == 'true'
         working-directory: ios/App
         run: |
+          set -o pipefail
           KEY=~/private_keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8
           AUTH="-allowProvisioningUpdates -authenticationKeyPath $KEY -authenticationKeyID ${{ secrets.ASC_KEY_ID }} -authenticationKeyIssuerID ${{ secrets.ASC_ISSUER_ID }}"
           xcodebuild -project App.xcodeproj -scheme App -configuration Release \
             -destination 'generic/platform=iOS' -archivePath build/App.xcarchive \
-            DEVELOPMENT_TEAM=F255PD5444 CODE_SIGN_STYLE=Automatic $AUTH archive | tail -30
+            DEVELOPMENT_TEAM=F255PD5444 CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO archive | tail -30
+          test -d build/App.xcarchive
+          mkdir -p build
           cat > build/ExportOptions.plist <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
